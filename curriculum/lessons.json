@@ -1,0 +1,962 @@
+{
+  "1:0": {
+    "explanation": "CPU executes instructions using registers and caches; RAM holds active data and storage persists it.",
+    "misconception": "RAM and disk are interchangeable.",
+    "question": "Which statement about Computer architecture is accurate?",
+    "options": [
+      "CPU executes instructions using registers and caches; RAM holds active data and storage persists it.",
+      "RAM and disk are interchangeable."
+    ],
+    "correct": 0
+  },
+  "1:1": {
+    "explanation": "The OS schedules processes, isolates address spaces and manages files and devices; threads share process memory.",
+    "misconception": "Every thread has a separate address space.",
+    "question": "Which statement about Operating systems is accurate?",
+    "options": [
+      "Every thread has a separate address space.",
+      "The OS schedules processes, isolates address spaces and manages files and devices; threads share process memory."
+    ],
+    "correct": 1
+  },
+  "1:2": {
+    "explanation": "IP addresses identify network interfaces; TCP ports identify endpoints; routers forward packets between networks.",
+    "misconception": "A port identifies a physical computer.",
+    "question": "Which statement about Networking is accurate?",
+    "options": [
+      "IP addresses identify network interfaces; TCP ports identify endpoints; routers forward packets between networks.",
+      "A port identifies a physical computer."
+    ],
+    "correct": 0
+  },
+  "1:3": {
+    "explanation": "HTTP requests contain a method, target and headers; responses carry status, headers and optional content.",
+    "misconception": "A successful HTTP request always returns 200.",
+    "question": "Which statement about HTTP is accurate?",
+    "options": [
+      "A successful HTTP request always returns 200.",
+      "HTTP requests contain a method, target and headers; responses carry status, headers and optional content."
+    ],
+    "correct": 1
+  },
+  "1:4": {
+    "explanation": "Arrays provide indexed access; hash tables support expected constant-time lookup; binary search needs sorted input.",
+    "misconception": "Binary search works on unsorted input.",
+    "question": "Which statement about Algorithms and data structures is accurate?",
+    "options": [
+      "Arrays provide indexed access; hash tables support expected constant-time lookup; binary search needs sorted input.",
+      "Binary search works on unsorted input."
+    ],
+    "correct": 0
+  },
+  "1:5": {
+    "explanation": "Big O describes growth as input increases; sequential loops add costs and nested loops may multiply them.",
+    "misconception": "Big O measures exact elapsed seconds.",
+    "question": "Which statement about Complexity is accurate?",
+    "options": [
+      "Big O measures exact elapsed seconds.",
+      "Big O describes growth as input increases; sequential loops add costs and nested loops may multiply them."
+    ],
+    "correct": 1
+  },
+  "2:0": {
+    "explanation": "Semantic elements describe document meaning; headings and landmarks help navigation and assistive technology.",
+    "misconception": "A div conveys the same semantics as every landmark.",
+    "question": "Which statement about Semantic HTML is accurate?",
+    "options": [
+      "Semantic elements describe document meaning; headings and landmarks help navigation and assistive technology.",
+      "A div conveys the same semantics as every landmark."
+    ],
+    "correct": 0
+  },
+  "2:1": {
+    "explanation": "The cascade resolves competing declarations using origin, importance, layers, specificity and order; custom properties inherit by default.",
+    "misconception": "The last declaration always wins.",
+    "question": "Which statement about Modern CSS is accurate?",
+    "options": [
+      "The last declaration always wins.",
+      "The cascade resolves competing declarations using origin, importance, layers, specificity and order; custom properties inherit by default."
+    ],
+    "correct": 1
+  },
+  "2:2": {
+    "explanation": "Flexbox arranges items primarily along one axis; Grid defines rows and columns together.",
+    "misconception": "Grid can only arrange one row.",
+    "question": "Which statement about Flexbox and Grid is accurate?",
+    "options": [
+      "Flexbox arranges items primarily along one axis; Grid defines rows and columns together.",
+      "Grid can only arrange one row."
+    ],
+    "correct": 0
+  },
+  "2:3": {
+    "explanation": "Fluid sizing and media queries adapt layout to available space; test narrow and wide viewports.",
+    "misconception": "Responsive design requires a separate mobile website.",
+    "question": "Which statement about Responsive design is accurate?",
+    "options": [
+      "Responsive design requires a separate mobile website.",
+      "Fluid sizing and media queries adapt layout to available space; test narrow and wide viewports."
+    ],
+    "correct": 1
+  },
+  "2:4": {
+    "explanation": "Accessible interfaces use labels, keyboard navigation, visible focus and sufficient contrast.",
+    "misconception": "Placeholder text is a sufficient accessible label in every form.",
+    "question": "Which statement about Accessibility is accurate?",
+    "options": [
+      "Accessible interfaces use labels, keyboard navigation, visible focus and sufficient contrast.",
+      "Placeholder text is a sufficient accessible label in every form."
+    ],
+    "correct": 0
+  },
+  "2:5": {
+    "explanation": "Visual hierarchy uses typography, spacing and contrast to communicate importance; consistency reduces cognitive load.",
+    "misconception": "Every element should have equal visual emphasis.",
+    "question": "Which statement about UI design is accurate?",
+    "options": [
+      "Every element should have equal visual emphasis.",
+      "Visual hierarchy uses typography, spacing and contrast to communicate importance; consistency reduces cognitive load."
+    ],
+    "correct": 1
+  },
+  "3:0": {
+    "explanation": "JavaScript values include primitives and objects; let and const have block scope; const prevents reassignment, not object mutation.",
+    "misconception": "const makes every object immutable.",
+    "question": "Which statement about Language fundamentals is accurate?",
+    "options": [
+      "JavaScript values include primitives and objects; let and const have block scope; const prevents reassignment, not object mutation.",
+      "const makes every object immutable."
+    ],
+    "correct": 0
+  },
+  "3:1": {
+    "explanation": "Functions accept arguments and return values; closures retain lexical bindings; objects group properties and methods.",
+    "misconception": "A closure loses all outer bindings immediately.",
+    "question": "Which statement about Functions and objects is accurate?",
+    "options": [
+      "A closure loses all outer bindings immediately.",
+      "Functions accept arguments and return values; closures retain lexical bindings; objects group properties and methods."
+    ],
+    "correct": 1
+  },
+  "3:2": {
+    "explanation": "The DOM represents a document as nodes; querySelector finds elements and textContent safely inserts plain text.",
+    "misconception": "textContent interprets HTML markup.",
+    "question": "Which statement about DOM is accurate?",
+    "options": [
+      "The DOM represents a document as nodes; querySelector finds elements and textContent safely inserts plain text.",
+      "textContent interprets HTML markup."
+    ],
+    "correct": 0
+  },
+  "3:3": {
+    "explanation": "Events propagate through capture and bubble phases; delegation handles descendants from a shared ancestor.",
+    "misconception": "Every event requires a separate listener on every child.",
+    "question": "Which statement about Events is accurate?",
+    "options": [
+      "Every event requires a separate listener on every child.",
+      "Events propagate through capture and bubble phases; delegation handles descendants from a shared ancestor."
+    ],
+    "correct": 1
+  },
+  "3:4": {
+    "explanation": "Promises represent eventual outcomes; await suspends an async function, not the whole browser; handle rejection explicitly.",
+    "misconception": "await blocks every browser task.",
+    "question": "Which statement about Async programming is accurate?",
+    "options": [
+      "Promises represent eventual outcomes; await suspends an async function, not the whole browser; handle rejection explicitly.",
+      "await blocks every browser task."
+    ],
+    "correct": 0
+  },
+  "3:5": {
+    "explanation": "ES modules expose explicit imports and exports; fetch returns a response whose status must be checked.",
+    "misconception": "fetch rejects automatically for every HTTP 404.",
+    "question": "Which statement about Modules and APIs is accurate?",
+    "options": [
+      "fetch rejects automatically for every HTTP 404.",
+      "ES modules expose explicit imports and exports; fetch returns a response whose status must be checked."
+    ],
+    "correct": 1
+  },
+  "4:0": {
+    "explanation": "TypeScript checks types before execution and erases most type annotations at runtime.",
+    "misconception": "TypeScript automatically validates every incoming JSON value at runtime.",
+    "question": "Which statement about Static typing is accurate?",
+    "options": [
+      "TypeScript checks types before execution and erases most type annotations at runtime.",
+      "TypeScript automatically validates every incoming JSON value at runtime."
+    ],
+    "correct": 0
+  },
+  "4:1": {
+    "explanation": "Interfaces describe structural object contracts; optional properties may be absent.",
+    "misconception": "An interface creates a runtime object.",
+    "question": "Which statement about Interfaces is accurate?",
+    "options": [
+      "An interface creates a runtime object.",
+      "Interfaces describe structural object contracts; optional properties may be absent."
+    ],
+    "correct": 1
+  },
+  "4:2": {
+    "explanation": "Generics preserve relationships between input and output types without using any.",
+    "misconception": "Generics require all values to be strings.",
+    "question": "Which statement about Generics is accurate?",
+    "options": [
+      "Generics preserve relationships between input and output types without using any.",
+      "Generics require all values to be strings."
+    ],
+    "correct": 0
+  },
+  "4:3": {
+    "explanation": "Union types describe alternatives; discriminated unions use a shared literal field to distinguish variants.",
+    "misconception": "A union requires a value to satisfy all alternatives simultaneously.",
+    "question": "Which statement about Union types is accurate?",
+    "options": [
+      "A union requires a value to satisfy all alternatives simultaneously.",
+      "Union types describe alternatives; discriminated unions use a shared literal field to distinguish variants."
+    ],
+    "correct": 1
+  },
+  "4:4": {
+    "explanation": "Narrowing uses control flow and checks such as typeof to refine a union.",
+    "misconception": "A type assertion validates data at runtime.",
+    "question": "Which statement about Type narrowing is accurate?",
+    "options": [
+      "Narrowing uses control flow and checks such as typeof to refine a union.",
+      "A type assertion validates data at runtime."
+    ],
+    "correct": 0
+  },
+  "4:5": {
+    "explanation": "Mapped and conditional types derive new types from existing contracts; keyof produces property-key unions.",
+    "misconception": "keyof returns the runtime values of properties.",
+    "question": "Which statement about Advanced types is accurate?",
+    "options": [
+      "keyof returns the runtime values of properties.",
+      "Mapped and conditional types derive new types from existing contracts; keyof produces property-key unions."
+    ],
+    "correct": 1
+  },
+  "5:0": {
+    "explanation": "React renders UI from props and state; update state without mutating existing objects.",
+    "misconception": "Changing a plain local variable always triggers a render.",
+    "question": "Which statement about React is accurate?",
+    "options": [
+      "React renders UI from props and state; update state without mutating existing objects.",
+      "Changing a plain local variable always triggers a render."
+    ],
+    "correct": 0
+  },
+  "5:1": {
+    "explanation": "React Router maps URL paths to components and supports parameters and nested routes.",
+    "misconception": "Every route requires a separate HTML file.",
+    "question": "Which statement about React Router is accurate?",
+    "options": [
+      "Every route requires a separate HTML file.",
+      "React Router maps URL paths to components and supports parameters and nested routes."
+    ],
+    "correct": 1
+  },
+  "5:2": {
+    "explanation": "Next.js adds routing and server rendering capabilities to React; server and client components have different responsibilities.",
+    "misconception": "Every Next.js component must run exclusively in the browser.",
+    "question": "Which statement about Next.js is accurate?",
+    "options": [
+      "Next.js adds routing and server rendering capabilities to React; server and client components have different responsibilities.",
+      "Every Next.js component must run exclusively in the browser."
+    ],
+    "correct": 0
+  },
+  "5:3": {
+    "explanation": "Keep state near its consumers; lift shared state when necessary; derive rather than duplicate values.",
+    "misconception": "All state must live in a global store.",
+    "question": "Which statement about State management is accurate?",
+    "options": [
+      "All state must live in a global store.",
+      "Keep state near its consumers; lift shared state when necessary; derive rather than duplicate values."
+    ],
+    "correct": 1
+  },
+  "5:4": {
+    "explanation": "Vue uses reactive state and declarative templates; computed values derive from dependencies.",
+    "misconception": "Vue templates require manual DOM updates for every change.",
+    "question": "Which statement about Vue overview is accurate?",
+    "options": [
+      "Vue uses reactive state and declarative templates; computed values derive from dependencies.",
+      "Vue templates require manual DOM updates for every change."
+    ],
+    "correct": 0
+  },
+  "5:5": {
+    "explanation": "Angular combines components, dependency injection and routing in a structured framework.",
+    "misconception": "Angular is a database engine.",
+    "question": "Which statement about Angular overview is accurate?",
+    "options": [
+      "Angular is a database engine.",
+      "Angular combines components, dependency injection and routing in a structured framework."
+    ],
+    "correct": 1
+  },
+  "6:0": {
+    "explanation": "Python names bind objects; indentation defines blocks; lists are mutable and tuples are immutable containers.",
+    "misconception": "Python requires declaring variable types before assignment.",
+    "question": "Which statement about Python fundamentals is accurate?",
+    "options": [
+      "Python names bind objects; indentation defines blocks; lists are mutable and tuples are immutable containers.",
+      "Python requires declaring variable types before assignment."
+    ],
+    "correct": 0
+  },
+  "6:1": {
+    "explanation": "Classes combine state and behaviour; instances have their own attributes; composition combines objects.",
+    "misconception": "All instances must share every instance attribute.",
+    "question": "Which statement about OOP is accurate?",
+    "options": [
+      "All instances must share every instance attribute.",
+      "Classes combine state and behaviour; instances have their own attributes; composition combines objects."
+    ],
+    "correct": 1
+  },
+  "6:2": {
+    "explanation": "Pure functions avoid observable side effects; comprehensions and higher-order functions transform collections.",
+    "misconception": "A pure function must modify global state.",
+    "question": "Which statement about Functional programming is accurate?",
+    "options": [
+      "Pure functions avoid observable side effects; comprehensions and higher-order functions transform collections.",
+      "A pure function must modify global state."
+    ],
+    "correct": 0
+  },
+  "6:3": {
+    "explanation": "Type hints communicate expected types to tools; Python does not generally enforce them automatically.",
+    "misconception": "Type hints automatically reject every incorrect argument at runtime.",
+    "question": "Which statement about Type hints is accurate?",
+    "options": [
+      "Type hints automatically reject every incorrect argument at runtime.",
+      "Type hints communicate expected types to tools; Python does not generally enforce them automatically."
+    ],
+    "correct": 1
+  },
+  "6:4": {
+    "explanation": "Patterns describe recurring design solutions; Strategy delegates interchangeable behaviour behind a contract.",
+    "misconception": "Every small function needs a design pattern.",
+    "question": "Which statement about Design patterns is accurate?",
+    "options": [
+      "Patterns describe recurring design solutions; Strategy delegates interchangeable behaviour behind a contract.",
+      "Every small function needs a design pattern."
+    ],
+    "correct": 0
+  },
+  "6:5": {
+    "explanation": "Generators produce values lazily; context managers manage resource lifetimes with with.",
+    "misconception": "Generators must materialize all results before yielding.",
+    "question": "Which statement about Advanced Python is accurate?",
+    "options": [
+      "Generators must materialize all results before yielding.",
+      "Generators produce values lazily; context managers manage resource lifetimes with with."
+    ],
+    "correct": 1
+  },
+  "7:0": {
+    "explanation": "Relational models use keys and constraints; normalization reduces update anomalies.",
+    "misconception": "Foreign keys guarantee every table has identical columns.",
+    "question": "Which statement about Relational modelling is accurate?",
+    "options": [
+      "Relational models use keys and constraints; normalization reduces update anomalies.",
+      "Foreign keys guarantee every table has identical columns."
+    ],
+    "correct": 0
+  },
+  "7:1": {
+    "explanation": "PostgreSQL supports transactions, constraints and rich SQL; use EXPLAIN to inspect plans.",
+    "misconception": "An index always makes every query faster.",
+    "question": "Which statement about PostgreSQL is accurate?",
+    "options": [
+      "An index always makes every query faster.",
+      "PostgreSQL supports transactions, constraints and rich SQL; use EXPLAIN to inspect plans."
+    ],
+    "correct": 1
+  },
+  "7:2": {
+    "explanation": "SQL Server uses T-SQL and supports views, stored procedures and execution plans.",
+    "misconception": "SQL Server and PostgreSQL have identical dialects in every detail.",
+    "question": "Which statement about SQL Server is accurate?",
+    "options": [
+      "SQL Server uses T-SQL and supports views, stored procedures and execution plans.",
+      "SQL Server and PostgreSQL have identical dialects in every detail."
+    ],
+    "correct": 0
+  },
+  "7:3": {
+    "explanation": "Joins combine rows; window functions compute across related rows without collapsing them like GROUP BY.",
+    "misconception": "Window functions always reduce a result to one row per group.",
+    "question": "Which statement about Advanced SQL is accurate?",
+    "options": [
+      "Window functions always reduce a result to one row per group.",
+      "Joins combine rows; window functions compute across related rows without collapsing them like GROUP BY."
+    ],
+    "correct": 1
+  },
+  "7:4": {
+    "explanation": "Transactions group changes atomically; isolation controls concurrency; indexes trade storage and write cost for lookup speed.",
+    "misconception": "COMMIT automatically reverses changes.",
+    "question": "Which statement about Transactions and indexes is accurate?",
+    "options": [
+      "Transactions group changes atomically; isolation controls concurrency; indexes trade storage and write cost for lookup speed.",
+      "COMMIT automatically reverses changes."
+    ],
+    "correct": 0
+  },
+  "7:5": {
+    "explanation": "MongoDB stores documents; Redis provides fast key-based data structures; choose by access pattern and durability needs.",
+    "misconception": "All Redis configurations guarantee permanent storage of every write.",
+    "question": "Which statement about MongoDB and Redis is accurate?",
+    "options": [
+      "All Redis configurations guarantee permanent storage of every write.",
+      "MongoDB stores documents; Redis provides fast key-based data structures; choose by access pattern and durability needs."
+    ],
+    "correct": 1
+  },
+  "8:0": {
+    "explanation": "FastAPI maps Python functions to HTTP endpoints and validates declared request models.",
+    "misconception": "Every endpoint must use a global database connection.",
+    "question": "Which statement about FastAPI is accurate?",
+    "options": [
+      "FastAPI maps Python functions to HTTP endpoints and validates declared request models.",
+      "Every endpoint must use a global database connection."
+    ],
+    "correct": 0
+  },
+  "8:1": {
+    "explanation": "Django includes an ORM, routing, templates and administration; migrations track schema changes.",
+    "misconception": "Django migrations are only CSS files.",
+    "question": "Which statement about Django is accurate?",
+    "options": [
+      "Django migrations are only CSS files.",
+      "Django includes an ORM, routing, templates and administration; migrations track schema changes."
+    ],
+    "correct": 1
+  },
+  "8:2": {
+    "explanation": "Node runs JavaScript outside the browser; Express composes HTTP routes and middleware.",
+    "misconception": "Node requires a browser DOM to execute JavaScript.",
+    "question": "Which statement about Node and Express is accurate?",
+    "options": [
+      "Node runs JavaScript outside the browser; Express composes HTTP routes and middleware.",
+      "Node requires a browser DOM to execute JavaScript."
+    ],
+    "correct": 0
+  },
+  "8:3": {
+    "explanation": "REST models resources with HTTP semantics; status codes and consistent representations communicate outcomes.",
+    "misconception": "GET should routinely delete resources.",
+    "question": "Which statement about REST APIs is accurate?",
+    "options": [
+      "GET should routinely delete resources.",
+      "REST models resources with HTTP semantics; status codes and consistent representations communicate outcomes."
+    ],
+    "correct": 1
+  },
+  "8:4": {
+    "explanation": "GraphQL lets clients request fields from a typed schema; resolvers supply data and need authorization.",
+    "misconception": "GraphQL removes the need for access control.",
+    "question": "Which statement about GraphQL is accurate?",
+    "options": [
+      "GraphQL lets clients request fields from a typed schema; resolvers supply data and need authorization.",
+      "GraphQL removes the need for access control."
+    ],
+    "correct": 0
+  },
+  "8:5": {
+    "explanation": "Authentication establishes identity; authorization checks permissions; passwords need salted adaptive hashes.",
+    "misconception": "Base64 encoding securely hashes passwords.",
+    "question": "Which statement about Authentication is accurate?",
+    "options": [
+      "Base64 encoding securely hashes passwords.",
+      "Authentication establishes identity; authorization checks permissions; passwords need salted adaptive hashes."
+    ],
+    "correct": 1
+  },
+  "9:0": {
+    "explanation": "Git records snapshots in commits; branches are movable references; remotes synchronize repositories.",
+    "misconception": "git commit automatically pushes to GitHub.",
+    "question": "Which statement about Git and GitHub is accurate?",
+    "options": [
+      "Git records snapshots in commits; branches are movable references; remotes synchronize repositories.",
+      "git commit automatically pushes to GitHub."
+    ],
+    "correct": 0
+  },
+  "9:1": {
+    "explanation": "SOLID principles guide cohesive responsibilities, substitutable abstractions and dependency direction.",
+    "misconception": "SOLID requires a separate class for every line of code.",
+    "question": "Which statement about SOLID is accurate?",
+    "options": [
+      "SOLID requires a separate class for every line of code.",
+      "SOLID principles guide cohesive responsibilities, substitutable abstractions and dependency direction."
+    ],
+    "correct": 1
+  },
+  "9:2": {
+    "explanation": "Readable code uses meaningful names, small cohesive functions and explicit error handling.",
+    "misconception": "Shorter code is always more readable.",
+    "question": "Which statement about Clean code is accurate?",
+    "options": [
+      "Readable code uses meaningful names, small cohesive functions and explicit error handling.",
+      "Shorter code is always more readable."
+    ],
+    "correct": 0
+  },
+  "9:3": {
+    "explanation": "Patterns such as Adapter and Observer address recurring integration and notification problems.",
+    "misconception": "Patterns are mandatory syntax rules.",
+    "question": "Which statement about Design patterns is accurate?",
+    "options": [
+      "Patterns are mandatory syntax rules.",
+      "Patterns such as Adapter and Observer address recurring integration and notification problems."
+    ],
+    "correct": 1
+  },
+  "9:4": {
+    "explanation": "Architecture defines boundaries, dependencies and trade-offs; modules should expose clear contracts.",
+    "misconception": "Architecture is only the visual layout of a website.",
+    "question": "Which statement about Architecture is accurate?",
+    "options": [
+      "Architecture defines boundaries, dependencies and trade-offs; modules should expose clear contracts.",
+      "Architecture is only the visual layout of a website."
+    ],
+    "correct": 0
+  },
+  "9:5": {
+    "explanation": "Agile development delivers increments, gathers feedback and adapts priorities.",
+    "misconception": "Agile prohibits planning and documentation.",
+    "question": "Which statement about Agile is accurate?",
+    "options": [
+      "Agile prohibits planning and documentation.",
+      "Agile development delivers increments, gathers feedback and adapts priorities."
+    ],
+    "correct": 1
+  },
+  "10:0": {
+    "explanation": "Unit tests check small behaviours with controlled dependencies and clear assertions.",
+    "misconception": "A test without assertions always verifies correctness.",
+    "question": "Which statement about Unit testing is accurate?",
+    "options": [
+      "Unit tests check small behaviours with controlled dependencies and clear assertions.",
+      "A test without assertions always verifies correctness."
+    ],
+    "correct": 0
+  },
+  "10:1": {
+    "explanation": "Integration tests check collaborating components such as API and database.",
+    "misconception": "Mocking every dependency verifies real database integration.",
+    "question": "Which statement about Integration testing is accurate?",
+    "options": [
+      "Mocking every dependency verifies real database integration.",
+      "Integration tests check collaborating components such as API and database."
+    ],
+    "correct": 1
+  },
+  "10:2": {
+    "explanation": "End-to-end tests exercise user workflows through the running application.",
+    "misconception": "End-to-end tests only inspect individual helper functions.",
+    "question": "Which statement about End-to-end testing is accurate?",
+    "options": [
+      "End-to-end tests exercise user workflows through the running application.",
+      "End-to-end tests only inspect individual helper functions."
+    ],
+    "correct": 0
+  },
+  "10:3": {
+    "explanation": "TDD cycles through a failing test, minimal passing code and refactoring.",
+    "misconception": "TDD requires writing all production code before tests.",
+    "question": "Which statement about TDD is accurate?",
+    "options": [
+      "TDD requires writing all production code before tests.",
+      "TDD cycles through a failing test, minimal passing code and refactoring."
+    ],
+    "correct": 1
+  },
+  "10:4": {
+    "explanation": "pytest discovers tests, supports fixtures and parameterization, and reports assertion failures.",
+    "misconception": "Fixtures must always be global mutable variables.",
+    "question": "Which statement about pytest is accurate?",
+    "options": [
+      "pytest discovers tests, supports fixtures and parameterization, and reports assertion failures.",
+      "Fixtures must always be global mutable variables."
+    ],
+    "correct": 0
+  },
+  "10:5": {
+    "explanation": "Vitest tests JavaScript units; Playwright drives real browser workflows.",
+    "misconception": "Playwright is a Python database ORM.",
+    "question": "Which statement about Vitest and Playwright is accurate?",
+    "options": [
+      "Playwright is a Python database ORM.",
+      "Vitest tests JavaScript units; Playwright drives real browser workflows."
+    ],
+    "correct": 1
+  },
+  "11:0": {
+    "explanation": "Linux shells run commands; paths locate files; pipes connect standard output to standard input.",
+    "misconception": "A pipe permanently deletes its input file.",
+    "question": "Which statement about Linux commands is accurate?",
+    "options": [
+      "Linux shells run commands; paths locate files; pipes connect standard output to standard input.",
+      "A pipe permanently deletes its input file."
+    ],
+    "correct": 0
+  },
+  "11:1": {
+    "explanation": "Linux permissions distinguish owner, group and others; directory execute permits traversal.",
+    "misconception": "Read permission alone always permits directory traversal.",
+    "question": "Which statement about Permissions is accurate?",
+    "options": [
+      "Read permission alone always permits directory traversal.",
+      "Linux permissions distinguish owner, group and others; directory execute permits traversal."
+    ],
+    "correct": 1
+  },
+  "11:2": {
+    "explanation": "Bash scripts combine commands, variables and conditions; quote expansions to avoid unintended splitting.",
+    "misconception": "Unquoted variables are always safe for filenames containing spaces.",
+    "question": "Which statement about Bash is accurate?",
+    "options": [
+      "Bash scripts combine commands, variables and conditions; quote expansions to avoid unintended splitting.",
+      "Unquoted variables are always safe for filenames containing spaces."
+    ],
+    "correct": 0
+  },
+  "11:3": {
+    "explanation": "SSH authenticates encrypted remote sessions; private keys stay on the client.",
+    "misconception": "Private SSH keys should be uploaded to public repositories.",
+    "question": "Which statement about SSH is accurate?",
+    "options": [
+      "Private SSH keys should be uploaded to public repositories.",
+      "SSH authenticates encrypted remote sessions; private keys stay on the client."
+    ],
+    "correct": 1
+  },
+  "11:4": {
+    "explanation": "TCP provides ordered reliable streams; DNS resolves names to records including IP addresses.",
+    "misconception": "DNS encrypts all application traffic by itself.",
+    "question": "Which statement about TCP/IP and DNS is accurate?",
+    "options": [
+      "TCP provides ordered reliable streams; DNS resolves names to records including IP addresses.",
+      "DNS encrypts all application traffic by itself."
+    ],
+    "correct": 0
+  },
+  "11:5": {
+    "explanation": "Web servers accept HTTP requests, serve files or proxy requests to application servers.",
+    "misconception": "A reverse proxy must store every application record.",
+    "question": "Which statement about Web servers is accurate?",
+    "options": [
+      "A reverse proxy must store every application record.",
+      "Web servers accept HTTP requests, serve files or proxy requests to application servers."
+    ],
+    "correct": 1
+  },
+  "12:0": {
+    "explanation": "Docker images package filesystem layers and configuration; containers are running isolated processes.",
+    "misconception": "A container is always a complete virtual machine.",
+    "question": "Which statement about Docker is accurate?",
+    "options": [
+      "Docker images package filesystem layers and configuration; containers are running isolated processes.",
+      "A container is always a complete virtual machine."
+    ],
+    "correct": 0
+  },
+  "12:1": {
+    "explanation": "Compose declares services, networks and volumes for multi-container applications.",
+    "misconception": "Compose volumes disappear whenever a container stops.",
+    "question": "Which statement about Docker Compose is accurate?",
+    "options": [
+      "Compose volumes disappear whenever a container stops.",
+      "Compose declares services, networks and volumes for multi-container applications."
+    ],
+    "correct": 1
+  },
+  "12:2": {
+    "explanation": "GitHub Actions runs workflows on events using jobs and steps; secrets should not be printed.",
+    "misconception": "CI secrets belong in committed source files.",
+    "question": "Which statement about GitHub Actions is accurate?",
+    "options": [
+      "GitHub Actions runs workflows on events using jobs and steps; secrets should not be printed.",
+      "CI secrets belong in committed source files."
+    ],
+    "correct": 0
+  },
+  "12:3": {
+    "explanation": "AWS EC2 provides virtual servers; security groups filter traffic; IAM grants permissions.",
+    "misconception": "An Elastic IP grants permission to access every server port.",
+    "question": "Which statement about AWS is accurate?",
+    "options": [
+      "An Elastic IP grants permission to access every server port.",
+      "AWS EC2 provides virtual servers; security groups filter traffic; IAM grants permissions."
+    ],
+    "correct": 1
+  },
+  "12:4": {
+    "explanation": "Infrastructure as code declares resources reproducibly; review plans and protect state.",
+    "misconception": "Infrastructure state files never contain sensitive data.",
+    "question": "Which statement about Infrastructure is accurate?",
+    "options": [
+      "Infrastructure as code declares resources reproducibly; review plans and protect state.",
+      "Infrastructure state files never contain sensitive data."
+    ],
+    "correct": 0
+  },
+  "12:5": {
+    "explanation": "Kubernetes schedules pods; deployments manage replicas; services provide stable access.",
+    "misconception": "A pod always retains its local files after replacement.",
+    "question": "Which statement about Kubernetes is accurate?",
+    "options": [
+      "A pod always retains its local files after replacement.",
+      "Kubernetes schedules pods; deployments manage replicas; services provide stable access."
+    ],
+    "correct": 1
+  },
+  "13:0": {
+    "explanation": "OWASP identifies common web application risks; use threat modelling and verification to prioritize controls.",
+    "misconception": "Passing one scanner guarantees complete security.",
+    "question": "Which statement about OWASP is accurate?",
+    "options": [
+      "OWASP identifies common web application risks; use threat modelling and verification to prioritize controls.",
+      "Passing one scanner guarantees complete security."
+    ],
+    "correct": 0
+  },
+  "13:1": {
+    "explanation": "TLS authenticates endpoints using certificates and protects data in transit.",
+    "misconception": "HTTPS automatically encrypts every database backup.",
+    "question": "Which statement about HTTPS and TLS is accurate?",
+    "options": [
+      "HTTPS automatically encrypts every database backup.",
+      "TLS authenticates endpoints using certificates and protects data in transit."
+    ],
+    "correct": 1
+  },
+  "13:2": {
+    "explanation": "SQL injection occurs when untrusted input changes query structure; parameterized queries separate values from SQL.",
+    "misconception": "Escaping only spaces prevents SQL injection.",
+    "question": "Which statement about SQL injection is accurate?",
+    "options": [
+      "SQL injection occurs when untrusted input changes query structure; parameterized queries separate values from SQL.",
+      "Escaping only spaces prevents SQL injection."
+    ],
+    "correct": 0
+  },
+  "13:3": {
+    "explanation": "XSS executes untrusted script in a browser; CSRF abuses authenticated requests; use context-aware output handling and CSRF controls.",
+    "misconception": "CORS alone prevents every CSRF attack.",
+    "question": "Which statement about XSS and CSRF is accurate?",
+    "options": [
+      "CORS alone prevents every CSRF attack.",
+      "XSS executes untrusted script in a browser; CSRF abuses authenticated requests; use context-aware output handling and CSRF controls."
+    ],
+    "correct": 1
+  },
+  "13:4": {
+    "explanation": "OAuth delegates authorization; JWT is a token format that may be signed; validate issuer, audience and expiry.",
+    "misconception": "Every JWT is encrypted by default.",
+    "question": "Which statement about OAuth and JWT is accurate?",
+    "options": [
+      "OAuth delegates authorization; JWT is a token format that may be signed; validate issuer, audience and expiry.",
+      "Every JWT is encrypted by default."
+    ],
+    "correct": 0
+  },
+  "13:5": {
+    "explanation": "Secure development uses least privilege, dependency updates, secret management and review.",
+    "misconception": "Security can safely be postponed until after public deployment.",
+    "question": "Which statement about Secure development is accurate?",
+    "options": [
+      "Security can safely be postponed until after public deployment.",
+      "Secure development uses least privilege, dependency updates, secret management and review."
+    ],
+    "correct": 1
+  },
+  "14:0": {
+    "explanation": "ML learns patterns from data; split training and evaluation data to estimate generalization.",
+    "misconception": "Training accuracy alone proves generalization.",
+    "question": "Which statement about ML fundamentals is accurate?",
+    "options": [
+      "ML learns patterns from data; split training and evaluation data to estimate generalization.",
+      "Training accuracy alone proves generalization."
+    ],
+    "correct": 0
+  },
+  "14:1": {
+    "explanation": "LLM APIs generate probabilistic outputs; validate responses and manage token budgets and failures.",
+    "misconception": "LLM output is guaranteed factual.",
+    "question": "Which statement about LLM APIs is accurate?",
+    "options": [
+      "LLM output is guaranteed factual.",
+      "LLM APIs generate probabilistic outputs; validate responses and manage token budgets and failures."
+    ],
+    "correct": 1
+  },
+  "14:2": {
+    "explanation": "Prompts specify task, context and output constraints; evaluate changes against representative examples.",
+    "misconception": "A longer prompt always produces a better answer.",
+    "question": "Which statement about Prompt engineering is accurate?",
+    "options": [
+      "Prompts specify task, context and output constraints; evaluate changes against representative examples.",
+      "A longer prompt always produces a better answer."
+    ],
+    "correct": 0
+  },
+  "14:3": {
+    "explanation": "Embeddings represent items as vectors; similarity measures support retrieval but do not guarantee factual equivalence.",
+    "misconception": "Identical vector dimensions imply identical meaning.",
+    "question": "Which statement about Embeddings is accurate?",
+    "options": [
+      "Identical vector dimensions imply identical meaning.",
+      "Embeddings represent items as vectors; similarity measures support retrieval but do not guarantee factual equivalence."
+    ],
+    "correct": 1
+  },
+  "14:4": {
+    "explanation": "RAG retrieves relevant evidence and supplies it to a generator; measure retrieval and answer quality separately.",
+    "misconception": "RAG guarantees that every generated claim is true.",
+    "question": "Which statement about RAG is accurate?",
+    "options": [
+      "RAG retrieves relevant evidence and supplies it to a generator; measure retrieval and answer quality separately.",
+      "RAG guarantees that every generated claim is true."
+    ],
+    "correct": 0
+  },
+  "14:5": {
+    "explanation": "AI evaluation uses representative test cases, explicit metrics and error analysis; track cost and latency too.",
+    "misconception": "A single successful demo proves reliability.",
+    "question": "Which statement about AI evaluation is accurate?",
+    "options": [
+      "A single successful demo proves reliability.",
+      "AI evaluation uses representative test cases, explicit metrics and error analysis; track cost and latency too."
+    ],
+    "correct": 1
+  },
+  "15:0": {
+    "explanation": "A monolith deploys application modules together; modular boundaries can still be strong.",
+    "misconception": "A monolith cannot have internal modules.",
+    "question": "Which statement about Monoliths is accurate?",
+    "options": [
+      "A monolith deploys application modules together; modular boundaries can still be strong.",
+      "A monolith cannot have internal modules."
+    ],
+    "correct": 0
+  },
+  "15:1": {
+    "explanation": "Microservices deploy independently but add network failures, coordination and operational complexity.",
+    "misconception": "Microservices eliminate distributed-system failures.",
+    "question": "Which statement about Microservices is accurate?",
+    "options": [
+      "Microservices eliminate distributed-system failures.",
+      "Microservices deploy independently but add network failures, coordination and operational complexity."
+    ],
+    "correct": 1
+  },
+  "15:2": {
+    "explanation": "Caching reuses expensive results; TTL and invalidation manage staleness.",
+    "misconception": "Cached data is always current.",
+    "question": "Which statement about Caching is accurate?",
+    "options": [
+      "Caching reuses expensive results; TTL and invalidation manage staleness.",
+      "Cached data is always current."
+    ],
+    "correct": 0
+  },
+  "15:3": {
+    "explanation": "Queues decouple producers and consumers; retries require idempotent handling and failure policies.",
+    "misconception": "Every queue guarantees exactly-once processing by default.",
+    "question": "Which statement about Message queues is accurate?",
+    "options": [
+      "Every queue guarantees exactly-once processing by default.",
+      "Queues decouple producers and consumers; retries require idempotent handling and failure policies."
+    ],
+    "correct": 1
+  },
+  "15:4": {
+    "explanation": "System design starts with requirements, workload and constraints; compare alternatives and failure modes.",
+    "misconception": "Choose technologies before understanding requirements.",
+    "question": "Which statement about System design is accurate?",
+    "options": [
+      "System design starts with requirements, workload and constraints; compare alternatives and failure modes.",
+      "Choose technologies before understanding requirements."
+    ],
+    "correct": 0
+  },
+  "15:5": {
+    "explanation": "Performance work begins with measurement; profile bottlenecks and track latency distributions and throughput.",
+    "misconception": "Average latency reveals every slow request.",
+    "question": "Which statement about Performance is accurate?",
+    "options": [
+      "Average latency reveals every slow request.",
+      "Performance work begins with measurement; profile bottlenecks and track latency distributions and throughput."
+    ],
+    "correct": 1
+  },
+  "16:0": {
+    "explanation": "Requirements describe stakeholder needs and acceptance criteria; distinguish functional and quality requirements.",
+    "misconception": "Requirements should only list programming languages.",
+    "question": "Which statement about Requirements is accurate?",
+    "options": [
+      "Requirements describe stakeholder needs and acceptance criteria; distinguish functional and quality requirements.",
+      "Requirements should only list programming languages."
+    ],
+    "correct": 0
+  },
+  "16:1": {
+    "explanation": "A frontend portfolio project should demonstrate accessible UI, state, responsive layouts and tests.",
+    "misconception": "A screenshot alone proves all interactive behaviour.",
+    "question": "Which statement about Frontend project is accurate?",
+    "options": [
+      "A screenshot alone proves all interactive behaviour.",
+      "A frontend portfolio project should demonstrate accessible UI, state, responsive layouts and tests."
+    ],
+    "correct": 1
+  },
+  "16:2": {
+    "explanation": "A backend portfolio project should demonstrate API contracts, validation, persistence and authorization.",
+    "misconception": "Returning HTTP 200 for every failure is good API design.",
+    "question": "Which statement about Backend project is accurate?",
+    "options": [
+      "A backend portfolio project should demonstrate API contracts, validation, persistence and authorization.",
+      "Returning HTTP 200 for every failure is good API design."
+    ],
+    "correct": 0
+  },
+  "16:3": {
+    "explanation": "A full-stack project integrates UI, API and database with reproducible setup and end-to-end workflows.",
+    "misconception": "A frontend mock alone demonstrates database persistence.",
+    "question": "Which statement about Full-stack project is accurate?",
+    "options": [
+      "A frontend mock alone demonstrates database persistence.",
+      "A full-stack project integrates UI, API and database with reproducible setup and end-to-end workflows."
+    ],
+    "correct": 1
+  },
+  "16:4": {
+    "explanation": "An AI portfolio project should define a measurable task, evaluate outputs and document limitations.",
+    "misconception": "A chatbot demo needs no evaluation.",
+    "question": "Which statement about AI application is accurate?",
+    "options": [
+      "An AI portfolio project should define a measurable task, evaluate outputs and document limitations.",
+      "A chatbot demo needs no evaluation."
+    ],
+    "correct": 0
+  },
+  "16:5": {
+    "explanation": "Documentation explains setup, architecture, usage, decisions and known limitations; keep it synchronized with code.",
+    "misconception": "Documentation should omit all known limitations.",
+    "question": "Which statement about Documentation is accurate?",
+    "options": [
+      "Documentation should omit all known limitations.",
+      "Documentation explains setup, architecture, usage, decisions and known limitations; keep it synchronized with code."
+    ],
+    "correct": 1
+  }
+}
