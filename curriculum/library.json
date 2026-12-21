@@ -1,0 +1,246 @@
+{
+  "languages": [
+    "Bash",
+    "C",
+    "C#",
+    "C++",
+    "CSS",
+    "Dart",
+    "Go",
+    "HTML",
+    "JavaScript",
+    "Kotlin",
+    "PHP",
+    "PowerShell",
+    "Python",
+    "R",
+    "Ruby",
+    "Rust",
+    "SQL",
+    "Swift",
+    "T-SQL",
+    "TypeScript"
+  ],
+  "featured": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "PostgreSQL",
+    "FastAPI"
+  ],
+  "subjects": [
+    {
+      "id": "frontend",
+      "title": "Frontend Development",
+      "groups": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": [
+        "TypeScript"
+      ],
+      "symbol": "▣",
+      "description": "Explore the technologies and professional concepts behind frontend development."
+    },
+    {
+      "id": "backend",
+      "title": "Backend Development",
+      "groups": [
+        6,
+        7,
+        8,
+        12
+      ],
+      "extra": [
+        "JavaScript",
+        "TypeScript",
+        "C#",
+        "Go",
+        "Ruby"
+      ],
+      "symbol": "▤",
+      "description": "Explore the technologies and professional concepts behind backend development."
+    },
+    {
+      "id": "databases",
+      "title": "Database Engineering",
+      "groups": [
+        9,
+        10,
+        12
+      ],
+      "extra": [
+        "T-SQL",
+        "Supabase"
+      ],
+      "symbol": "▱",
+      "description": "Explore the technologies and professional concepts behind database engineering."
+    },
+    {
+      "id": "planning",
+      "title": "Planning & Prototyping",
+      "groups": [
+        31,
+        32,
+        35,
+        37
+      ],
+      "extra": [],
+      "symbol": "◇",
+      "description": "Explore the technologies and professional concepts behind planning & prototyping."
+    },
+    {
+      "id": "design",
+      "title": "UI/UX Design",
+      "groups": [
+        33,
+        34,
+        36,
+        22
+      ],
+      "extra": [
+        "Figma",
+        "Penpot"
+      ],
+      "symbol": "✦",
+      "description": "Explore the technologies and professional concepts behind ui/ux design."
+    },
+    {
+      "id": "privacy",
+      "title": "Data Security & Privacy",
+      "groups": [
+        15
+      ],
+      "extra": [
+        "Row level security",
+        "Password hashing"
+      ],
+      "symbol": "♧",
+      "description": "Explore the technologies and professional concepts behind data security & privacy."
+    },
+    {
+      "id": "security",
+      "title": "Cybersecurity",
+      "groups": [
+        13,
+        14
+      ],
+      "extra": [],
+      "symbol": "⚿",
+      "description": "Explore the technologies and professional concepts behind cybersecurity."
+    },
+    {
+      "id": "languages",
+      "title": "Programming Foundations",
+      "groups": [
+        5,
+        6
+      ],
+      "extra": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "PHP",
+        "SQL",
+        "Bash"
+      ],
+      "symbol": "⌘",
+      "description": "Explore the technologies and professional concepts behind programming foundations."
+    },
+    {
+      "id": "devops",
+      "title": "DevOps & Cloud",
+      "groups": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        25
+      ],
+      "extra": [],
+      "symbol": "☁",
+      "description": "Explore the technologies and professional concepts behind devops & cloud."
+    },
+    {
+      "id": "ai",
+      "title": "AI & Machine Learning",
+      "groups": [
+        26,
+        27,
+        28
+      ],
+      "extra": [
+        "Python",
+        "R"
+      ],
+      "symbol": "✧",
+      "description": "Explore the technologies and professional concepts behind ai & machine learning."
+    },
+    {
+      "id": "testing",
+      "title": "Software Testing",
+      "groups": [
+        21,
+        22
+      ],
+      "extra": [],
+      "symbol": "✓",
+      "description": "Explore the technologies and professional concepts behind software testing."
+    },
+    {
+      "id": "architecture",
+      "title": "Software Architecture",
+      "groups": [
+        23,
+        24,
+        37
+      ],
+      "extra": [],
+      "symbol": "▦",
+      "description": "Explore the technologies and professional concepts behind software architecture."
+    },
+    {
+      "id": "data",
+      "title": "Data Engineering",
+      "groups": [
+        11,
+        26
+      ],
+      "extra": [
+        "Python",
+        "SQL"
+      ],
+      "symbol": "▱",
+      "description": "Explore the technologies and professional concepts behind data engineering."
+    },
+    {
+      "id": "management",
+      "title": "Product & Project Management",
+      "groups": [
+        38,
+        39,
+        31
+      ],
+      "extra": [],
+      "symbol": "▤",
+      "description": "Explore the technologies and professional concepts behind product & project management."
+    },
+    {
+      "id": "engineering",
+      "title": "Professional Engineering",
+      "groups": [
+        29,
+        30,
+        40
+      ],
+      "extra": [],
+      "symbol": "⌘",
+      "description": "Explore the technologies and professional concepts behind professional engineering."
+    }
+  ]
+}

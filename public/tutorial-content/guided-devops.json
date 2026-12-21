@@ -1,0 +1,445 @@
+{
+  "meta": {
+    "id": "guided-devops",
+    "title": "DevOps & Software Delivery",
+    "description": "An illustrated coursebook on designing, delivering and operating production software. Build one local-first FastAPI lab, then extend it with infrastructure, automation, security and observability.",
+    "status": "guided"
+  },
+  "lessons": [
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/01-from-local-code-to-production/01-from-local-code-to-production.md",
+      "chapter": "01-from-local-code-to-production",
+      "name": "From local code to production"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/02-repeatable-infrastructure/01-repeatable-infrastructure.md",
+      "chapter": "02-repeatable-infrastructure",
+      "name": "Repeatable infrastructure"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/03-running-and-scaling-applications/01-running-and-scaling-applications.md",
+      "chapter": "03-running-and-scaling-applications",
+      "name": "Running and scaling applications"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/04-versioning-builds-and-tests/01-versioning-builds-and-tests.md",
+      "chapter": "04-versioning-builds-and-tests",
+      "name": "Versioning, builds and tests"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/05-continuous-delivery/01-continuous-delivery.md",
+      "chapter": "05-continuous-delivery",
+      "name": "Continuous delivery"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/06-environments-and-team-boundaries/01-environments-and-team-boundaries.md",
+      "chapter": "06-environments-and-team-boundaries",
+      "name": "Environments and team boundaries"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/07-networking-for-deployed-applications/01-networking-for-deployed-applications.md",
+      "chapter": "07-networking-for-deployed-applications",
+      "name": "Networking for deployed applications"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/08-security-across-the-delivery-lifecycle/01-security-across-the-delivery-lifecycle.md",
+      "chapter": "08-security-across-the-delivery-lifecycle",
+      "name": "Security across the delivery lifecycle"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/09-data-services-and-recovery/01-data-services-and-recovery.md",
+      "chapter": "09-data-services-and-recovery",
+      "name": "Data services and recovery"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/10-monitoring-and-incident-response/01-monitoring-and-incident-response.md",
+      "chapter": "10-monitoring-and-incident-response",
+      "name": "Monitoring and incident response"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/11-modern-delivery-and-capstone/01-modern-delivery-and-capstone.md",
+      "chapter": "11-modern-delivery-and-capstone",
+      "name": "Modern delivery and capstone"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/012-what-is-devops.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "What is DevOps?"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/013-the-software-delivery-lifecycle.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "The software delivery lifecycle"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/014-delivery-performance-and-feedback.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Delivery performance and feedback"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/015-prepare-your-local-development-laboratory.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Prepare your local development laboratory"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/016-what-happens-when-you-run-a-web-application.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "What happens when you run a web application?"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/017-choose-an-appropriate-hosting-model.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Choose an appropriate hosting model"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/018-workshop-create-the-delivery-lab-api.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: create the Delivery Lab API"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/019-diagnose-a-failed-deployment-systematically.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Diagnose a failed deployment systematically"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/020-optional-deployment-experiment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Optional deployment experiment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/021-knowledge-check.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/022-independent-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Independent assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/023-from-manual-configuration-to-repeatable-systems.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "From manual configuration to repeatable systems"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/024-workshop-write-a-safe-setup-script.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: write a safe setup script"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/025-configuration-management-with-ansible.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Configuration management with Ansible"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/026-provisioning-and-state-with-opentofu.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Provisioning and state with OpenTofu"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/027-real-cloud-design-and-common-failures.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Real cloud design and common failures"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/028-knowledge-check-and-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/029-processes-and-supervision.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Processes and supervision"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/030-containers-versus-virtual-machines.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Containers versus virtual machines"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/031-workshop-containerize-the-api.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: containerize the API"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/032-scaling-and-orchestration.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Scaling and orchestration"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/033-optional-local-kubernetes-workshop.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Optional local Kubernetes workshop"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/034-serverless-and-troubleshooting.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Serverless and troubleshooting"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/035-knowledge-check-and-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/036-source-control-as-a-delivery-contract.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Source control as a delivery contract"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/037-dependency-management-and-build-identity.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Dependency management and build identity"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/038-test-the-right-boundary.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Test the right boundary"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/039-workshop-introduce-automated-tests.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: introduce automated tests"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/040-troubleshooting-and-review.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Troubleshooting and review"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/041-knowledge-check-and-independent-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and independent assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/042-the-delivery-pipeline.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "The delivery pipeline"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/043-workshop-ci-with-github-actions.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: CI with GitHub Actions"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/044-deployment-strategies.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Deployment strategies"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/045-workshop-local-release-and-rollback.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: local release and rollback"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/046-secure-delivery-and-credentials.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Secure delivery and credentials"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/047-knowledge-check-and-independent-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and independent assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/048-why-environments-exist.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Why environments exist"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/049-workshop-one-image-two-environments.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: one image, two environments"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/050-monoliths-modules-and-services.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Monoliths, modules and services"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/051-compatibility-and-coordination.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Compatibility and coordination"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/052-practical-design-exercise.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Practical design exercise"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/053-knowledge-check-and-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/054-follow-the-request.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Follow the request"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/055-reverse-proxy-load-balancer-and-service-discovery.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Reverse proxy, load balancer and service discovery"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/056-workshop-create-a-private-api-network.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: create a private API network"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/057-diagnose-from-the-outside-inward.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Diagnose from the outside inward"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/058-optional-cloud-design.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Optional cloud design"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/059-knowledge-check-and-independent-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and independent assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/060-security-is-a-system-property.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Security is a system property"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/061-tls-and-trust.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "TLS and trust"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/062-workshop-manage-configuration-without-leaking-secrets.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: manage configuration without leaking secrets"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/063-software-supply-chain-controls.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Software supply-chain controls"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/064-security-review-for-production.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Security review for production"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/065-knowledge-check-and-independent-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and independent assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/066-select-storage-by-access-pattern.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Select storage by access pattern"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/067-workshop-private-postgresql.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: private PostgreSQL"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/068-schema-change-without-breaking-the-old-app.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Schema change without breaking the old app"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/069-workshop-backup-and-restore-not-just-backup-creation.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: backup and restore, not just backup creation"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/070-asynchronous-processing-and-caching.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Asynchronous processing and caching"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/071-knowledge-check-and-independent-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and independent assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/072-observability-and-monitoring.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Observability and monitoring"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/073-service-level-objectives.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Service-level objectives"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/074-workshop-add-structured-request-logs.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: add structured request logs"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/075-workshop-simulate-a-basic-synthetic-monitor.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Workshop: simulate a basic synthetic monitor"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/076-incident-response.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Incident response"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/077-knowledge-check-and-independent-assignment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Knowledge check and independent assignment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/078-engineering-beyond-the-first-deployment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Engineering beyond the first deployment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/079-capstone-architecture.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Capstone architecture"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/080-assemble-the-repository.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Assemble the repository"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/081-required-acceptance-criteria.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Required acceptance criteria"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/082-release-exercise.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Release exercise"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/083-evaluate-architecture-and-costs.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Evaluate architecture and costs"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/084-self-assessment-rubric.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Self-assessment rubric"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/085-final-independent-assessment.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Final independent assessment"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/086-gitops-reconciliation-and-drift.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "GitOps reconciliation and drift"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-devops/99-coursebook-lessons/087-mlops-model-versions-and-serving-contracts.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "MLOps: model versions and serving contracts"
+    }
+  ]
+}

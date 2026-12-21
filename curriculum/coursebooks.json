@@ -1,0 +1,3325 @@
+[
+  {
+    "id": "guided-frontend",
+    "area": "frontend",
+    "title": "Frontend Development — Foundations",
+    "description": "A structured introduction to frontend development. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "The web request and document",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "The web request and document",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Layout and visual systems",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Layout and visual systems",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "JavaScript and interaction",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "JavaScript and interaction",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Type-safe components",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Type-safe components",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Quality and performance",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Quality and performance",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Frontend capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Frontend capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-backend",
+    "area": "backend",
+    "title": "Backend Development — Foundations",
+    "description": "A structured introduction to backend development. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Server and request lifecycle",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Server and request lifecycle",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Data contracts",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Data contracts",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Persistence and transactions",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Persistence and transactions",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Identity and access",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Identity and access",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Reliability and background work",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Reliability and background work",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Backend capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Backend capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-python",
+    "area": "backend",
+    "title": "Python Software Engineering",
+    "description": "Learn Python as an engineering discipline: execution, contracts, program structure, testing, persistence and an independent application.",
+    "level": "Foundation to intermediate",
+    "status": "Developing coursebook",
+    "parts": [
+      {
+        "title": "I · Language foundations",
+        "chapters": [
+          {
+            "title": "Objects and behavior",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Execution, names and objects",
+                "kind": "Study",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What does b = a do when a is a list?",
+                    "choices": [
+                      "Creates a deep copy",
+                      "Binds b to the same list",
+                      "Converts it to a tuple",
+                      "Freezes the list"
+                    ],
+                    "correct": 1,
+                    "explanation": "Assignment binds another name to the same object; copying requires an explicit operation."
+                  }
+                ]
+              },
+              {
+                "index": 1,
+                "title": "Control flow, data contracts and validation",
+                "kind": "Study",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Why is int(raw) alone insufficient?",
+                    "choices": [
+                      "It cannot return integers",
+                      "It does not enforce domain-specific bounds",
+                      "It always raises ValueError",
+                      "It automatically modifies the caller"
+                    ],
+                    "correct": 1,
+                    "explanation": "Conversion establishes representation, while validation checks business requirements."
+                  }
+                ]
+              },
+              {
+                "index": 2,
+                "title": "Functions, interfaces and composition",
+                "kind": "Study",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Which design is easiest to test independently?",
+                    "choices": [
+                      "A subtotal function that reads a live database itself",
+                      "A subtotal function that accepts item values and returns a total",
+                      "A function that only prints totals",
+                      "A function that modifies global data"
+                    ],
+                    "correct": 1,
+                    "explanation": "Explicit inputs and outputs let a test exercise logic without external effects."
+                  }
+                ]
+              },
+              {
+                "index": 3,
+                "title": "Collections, iteration and generators",
+                "kind": "Study",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What happens when an exhausted generator is iterated again?",
+                    "choices": [
+                      "It restarts automatically",
+                      "It produces no further items",
+                      "It deep-copies its input",
+                      "It raises an exception on every loop"
+                    ],
+                    "correct": 1,
+                    "explanation": "Ordinary generators are one-pass iterators; after exhaustion they provide no more values."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Application design",
+        "chapters": [
+          {
+            "title": "Program structure and state",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Modules, packages and project boundaries",
+                "kind": "Study",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Why use the main guard?",
+                    "choices": [
+                      "To make imports execute the CLI prompt",
+                      "To prevent entry-point behavior during ordinary imports",
+                      "To automatically install dependencies",
+                      "To hide source files"
+                    ],
+                    "correct": 1,
+                    "explanation": "The guard separates direct execution from importing reusable functions."
+                  }
+                ]
+              },
+              {
+                "index": 5,
+                "title": "Object-oriented design and data modelling",
+                "kind": "Study",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What is the benefit of composing a service with a repository?",
+                    "choices": [
+                      "It forces all tasks to inherit database operations",
+                      "It separates domain behavior from storage implementation",
+                      "It removes the need for tests",
+                      "It prevents all mutation"
+                    ],
+                    "correct": 1,
+                    "explanation": "Composition permits interchangeable storage implementations and focused tests."
+                  }
+                ]
+              },
+              {
+                "index": 6,
+                "title": "Exceptions, resource management and persistence",
+                "kind": "Study",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What does with path.open(...) guarantee in normal exception handling?",
+                    "choices": [
+                      "The JSON content is valid",
+                      "The context manager closes the file when leaving the block",
+                      "The file cannot be changed by another process",
+                      "All errors are suppressed"
+                    ],
+                    "correct": 1,
+                    "explanation": "The file context manager releases the resource when the block exits, including on exceptions."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Quality and independent practice",
+        "chapters": [
+          {
+            "title": "Testing and concurrency",
+            "lessons": [
+              {
+                "index": 7,
+                "title": "Automated tests and debugging",
+                "kind": "Lab",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Why test a deliberately invalid input?",
+                    "choices": [
+                      "To make tests fail permanently",
+                      "To verify the error contract and prevent regressions",
+                      "To avoid testing successful behavior",
+                      "To make the API slower"
+                    ],
+                    "correct": 1,
+                    "explanation": "Valid and invalid behavior are both parts of the public contract."
+                  }
+                ]
+              },
+              {
+                "index": 8,
+                "title": "Typing, asynchronous work and concurrency boundaries",
+                "kind": "Study",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Does async automatically make CPU-heavy Python code run in parallel?",
+                    "choices": [
+                      "Yes, all await expressions create OS processes",
+                      "No, asynchronous I/O coordination and CPU parallelism are different",
+                      "Yes, only when types are annotated",
+                      "No, because async functions cannot return values"
+                    ],
+                    "correct": 1,
+                    "explanation": "Async coordinates cooperative waiting; CPU-heavy work may need other execution strategies."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Independent application",
+            "lessons": [
+              {
+                "index": 9,
+                "title": "Python application engineering: independent project",
+                "kind": "Project",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Which evidence is strongest that the application is reproducible?",
+                    "choices": [
+                      "It works in the author’s existing global environment",
+                      "A clean environment can install documented dependencies and run the tests",
+                      "It has a large number of files",
+                      "It uses classes for every operation"
+                    ],
+                    "correct": 1,
+                    "explanation": "Reproduction in a clean environment checks that dependencies and instructions are sufficient."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-databases",
+    "area": "databases",
+    "title": "Database Engineering — Foundations",
+    "description": "A structured introduction to database engineering. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Model the domain",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Model the domain",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Query relational data",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Query relational data",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Transactions and correctness",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Transactions and correctness",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Indexes and performance",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Indexes and performance",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Beyond relational storage",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Beyond relational storage",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Database capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Database capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-devops",
+    "area": "devops",
+    "title": "DevOps & Software Delivery",
+    "description": "An illustrated coursebook on designing, delivering and operating production software. Build one local-first FastAPI lab, then extend it with infrastructure, automation, security and observability.",
+    "level": "Foundation to advanced",
+    "status": "Expanded coursebook",
+    "parts": [
+      {
+        "title": "I · Foundations",
+        "chapters": [
+          {
+            "title": "Introduction to DevOps and the study environment",
+            "lessons": [
+              {
+                "index": 11,
+                "title": "What is DevOps?",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which outcome best demonstrates improved DevOps practice?",
+                    "choices": [
+                      "More tools installed",
+                      "Small tested releases with observable recovery",
+                      "All developers receive root access",
+                      "A larger release once a year"
+                    ],
+                    "correct": 1,
+                    "explanation": "Repeatable delivery and recovery improve outcomes. Tool count and elevated access do not establish reliability."
+                  },
+                  {
+                    "question": "A release is delayed by repeatedly asking one operator to perform manual steps. What should the team investigate first?",
+                    "choices": [
+                      "The delivery workflow and its handoffs",
+                      "The programming language syntax",
+                      "Increasing the number of untested changes",
+                      "Removing all approval controls"
+                    ],
+                    "correct": 0,
+                    "explanation": "A documented, repeatable process and shared feedback can remove the handoff bottleneck without removing necessary controls."
+                  },
+                  {
+                    "question": "Which change best removes the undocumented handoff without bypassing security?",
+                    "choices": [
+                      "Give every developer unrestricted production access",
+                      "Replace Python with a different language",
+                      "A reviewed repeatable build and deployment procedure with shared health evidence"
+                    ],
+                    "correct": 2,
+                    "explanation": "A reproducible procedure makes the handoff verifiable. Shared ownership does not imply shared administrative credentials."
+                  }
+                ],
+                "tasks": [
+                  "Sketch the present release workflow and mark the manual handoffs.",
+                  "Propose one automated check and one retained human approval.",
+                  "Explain how the team would detect and recover from a failed release."
+                ]
+              },
+              {
+                "index": 12,
+                "title": "The software delivery lifecycle",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "The tested container is running in production but the feature flag is disabled. What happened?",
+                    "choices": [
+                      "Release only",
+                      "Deployment occurred; release can occur later",
+                      "Neither build nor deployment",
+                      "The tests have proven feature availability"
+                    ],
+                    "correct": 1,
+                    "explanation": "Deployment activates a version; a feature flag can control when users gain access."
+                  },
+                  {
+                    "question": "Why promote an already tested artifact rather than rebuilding from source for production?",
+                    "choices": [
+                      "It removes the need for monitoring",
+                      "It links verification evidence to the exact deployed artifact",
+                      "It guarantees there are no defects",
+                      "It avoids any environment configuration"
+                    ],
+                    "correct": 1,
+                    "explanation": "Artifact identity connects test results to what actually runs. Configuration and monitoring remain necessary."
+                  },
+                  {
+                    "question": "Which record identifies the exact software running after deployment?",
+                    "choices": [
+                      "The deployed image digest linked to the release record",
+                      "The date of the planning meeting",
+                      "The number of tasks on the backlog"
+                    ],
+                    "correct": 0,
+                    "explanation": "A digest identifies image content. A release record connects that identity with an environment, configuration and observed outcome."
+                  }
+                ],
+                "tasks": [
+                  "Draw the lifecycle for a cancellation feature.",
+                  "Label the evidence created at each stage.",
+                  "Explain why feature exposure may occur after deployment."
+                ]
+              },
+              {
+                "index": 13,
+                "title": "Delivery performance and feedback",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "A team has fewer failed deployments after releasing much less often. What should be checked?",
+                    "choices": [
+                      "Only the number of developers",
+                      "Whether throughput and failure-rate definitions changed",
+                      "Only the cloud region",
+                      "The color of the monitoring dashboard"
+                    ],
+                    "correct": 1,
+                    "explanation": "Counts depend on deployment frequency and definitions. Measure both speed and stability, and inspect context."
+                  },
+                  {
+                    "question": "What must be held consistent when comparing change failure rates?",
+                    "choices": [
+                      "The number of lines of code in every commit",
+                      "The definition of a failed deployment and the measurement window",
+                      "The number of programmers on each team"
+                    ],
+                    "correct": 1,
+                    "explanation": "A rate is interpretable only when its events and denominator are consistently defined; small samples and different risks still limit comparison."
+                  }
+                ],
+                "tasks": [
+                  "Calculate the two illustrative proportions.",
+                  "Define a deployment failure for Delivery Lab.",
+                  "Write down a measurement limitation and a process improvement."
+                ]
+              },
+              {
+                "index": 14,
+                "title": "Prepare your local development laboratory",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "Why should you use python -m pip rather than an arbitrary pip executable?",
+                    "choices": [
+                      "It guarantees the newest package release",
+                      "It uses pip associated with the chosen Python interpreter",
+                      "It deploys the application",
+                      "It automatically ignores secrets"
+                    ],
+                    "correct": 1,
+                    "explanation": "Module invocation ties pip to the interpreter selected by python."
+                  },
+                  {
+                    "question": "Why use python -m pip instead of an ambiguous pip command?",
+                    "choices": [
+                      "It guarantees every dependency is vulnerability-free",
+                      "It installs every package into a container",
+                      "It invokes pip through the selected Python interpreter"
+                    ],
+                    "correct": 2,
+                    "explanation": "The interpreter determines the installation environment. Verify the virtual environment path as well."
+                  }
+                ],
+                "tasks": [
+                  "Record Python, Git and Docker availability.",
+                  "Create and activate a lab-only virtual environment.",
+                  "Record the interpreter and pip paths without exposing private paths publicly."
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Application deployment",
+            "lessons": [
+              {
+                "index": 15,
+                "title": "What happens when you run a web application?",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which observation confirms that an HTTP server received the request?",
+                    "choices": [
+                      "An HTTP response with status 404",
+                      "A connection-refused error before HTTP",
+                      "A successful Python installation"
+                    ],
+                    "correct": 0,
+                    "explanation": "A 404 is an HTTP response. A connection refusal happens before a server can return an HTTP status."
+                  }
+                ],
+                "tasks": [
+                  "Draw the path from curl to the FastAPI function.",
+                  "Compare /health and an unknown path.",
+                  "Explain the difference between binding to localhost and a wildcard address."
+                ]
+              },
+              {
+                "index": 16,
+                "title": "Choose an appropriate hosting model",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is the key distinction between a VM and a managed application platform?",
+                    "choices": [
+                      "Whether they need any authentication",
+                      "Which infrastructure and runtime responsibilities the provider handles",
+                      "Whether Python can run on them"
+                    ],
+                    "correct": 1,
+                    "explanation": "Managed platforms abstract some operational work, while the application owner still owns application correctness and data handling."
+                  }
+                ],
+                "tasks": [
+                  "Compare a local machine, VM and managed platform.",
+                  "List who handles patching, TLS and backup for each.",
+                  "Select a lab hosting option and justify it without purchasing resources."
+                ]
+              },
+              {
+                "index": 17,
+                "title": "Workshop: create the Delivery Lab API",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "What does the initial health endpoint actually demonstrate?",
+                    "choices": [
+                      "Every dependency is healthy and data is recoverable",
+                      "The service is ready for unrestricted internet access",
+                      "The application process can respond to that HTTP request"
+                    ],
+                    "correct": 2,
+                    "explanation": "The health implementation returns a constant success result. Broader readiness requires appropriate checks of dependencies and startup state."
+                  }
+                ],
+                "tasks": [
+                  "Create the FastAPI lab and run it locally.",
+                  "Record status and response body for /health and /missing.",
+                  "Stop the server and explain the resulting connection error."
+                ]
+              },
+              {
+                "index": 18,
+                "title": "Diagnose a failed deployment systematically",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Local HTTP succeeds but the reverse proxy returns 502. What is the next useful check?",
+                    "choices": [
+                      "The proxy upstream address and connectivity to the application",
+                      "Rewrite every endpoint",
+                      "Delete the application's database"
+                    ],
+                    "correct": 0,
+                    "explanation": "A gateway error commonly indicates trouble communicating with the upstream; the local success narrows the search."
+                  }
+                ],
+                "tasks": [
+                  "Prepare a failure matrix for process, socket and HTTP errors.",
+                  "Reproduce a wrong-port request locally.",
+                  "Record the minimal correction and verification result."
+                ]
+              },
+              {
+                "index": 19,
+                "title": "Optional deployment experiment",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which action comes before provisioning an optional cloud lab?",
+                    "choices": [
+                      "Store cloud credentials in the repository",
+                      "Review charges, access restrictions and the deletion procedure",
+                      "Publish every port to the internet"
+                    ],
+                    "correct": 1,
+                    "explanation": "Budget and exposure are engineering constraints; credentials should remain outside source control and cleanup must be planned."
+                  }
+                ],
+                "tasks": [
+                  "Prepare a deployment and cleanup plan without creating resources.",
+                  "Identify public and private endpoints.",
+                  "If deploying, record the artifact version and confirm resources are removed afterwards."
+                ]
+              },
+              {
+                "index": 20,
+                "title": "Knowledge check",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Which observation indicates the HTTP server is reachable but the path does not exist?",
+                    "choices": [
+                      "Connection refused",
+                      "HTTP 404",
+                      "DNS lookup failure",
+                      "No listening socket"
+                    ],
+                    "correct": 1,
+                    "explanation": "An HTTP response proves a server accepted the request; 404 identifies a missing resource or route."
+                  },
+                  {
+                    "question": "Which evidence chain best supports a claim of repeatable delivery?",
+                    "choices": [
+                      "A screenshot of an editor only",
+                      "A list of installed cloud products",
+                      "Commit identifier, test report, deployed artifact and observed service health"
+                    ],
+                    "correct": 2,
+                    "explanation": "A complete evidence chain connects development and operation. It does not guarantee future reliability, but makes the current delivery inspectable."
+                  }
+                ],
+                "tasks": [
+                  "Answer the written questions without looking at the lesson.",
+                  "Draw the evidence chain and label its outputs.",
+                  "Review missing concepts after completing the questions."
+                ]
+              },
+              {
+                "index": 21,
+                "title": "Independent assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What is the strongest submission for the version endpoint task?",
+                    "choices": [
+                      "Source change, acceptance criteria, observed responses and an explanation of limitations",
+                      "A screenshot that shows only the terminal prompt",
+                      "A statement that all possible failures are solved"
+                    ],
+                    "correct": 0,
+                    "explanation": "The deliverable must be reproducible and explain both what was verified and what remains unknown."
+                  }
+                ],
+                "tasks": [
+                  "Implement and test /version without breaking /health.",
+                  "Record a deliberate failure and its diagnosis.",
+                  "Write a short independent explanation of the request path."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Infrastructure and runtime",
+        "chapters": [
+          {
+            "title": "Infrastructure as code",
+            "lessons": [
+              {
+                "index": 22,
+                "title": "From manual configuration to repeatable systems",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What distinguishes declarative desired state from a list of shell commands?",
+                    "choices": [
+                      "It makes access controls unnecessary",
+                      "It describes the intended result, leaving reconciliation to the tool",
+                      "It guarantees every change is reversible"
+                    ],
+                    "correct": 1,
+                    "explanation": "Declarative tools compare desired and actual state, but their provider operations can still be destructive or fail."
+                  }
+                ],
+                "tasks": [
+                  "Describe a manually configured service as desired state.",
+                  "Separate provisioning from configuration steps.",
+                  "Identify a destructive change requiring review."
+                ]
+              },
+              {
+                "index": 23,
+                "title": "Workshop: write a safe setup script",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "What evidence demonstrates the setup script is repeatable?",
+                    "choices": [
+                      "The script has many lines",
+                      "The script suppresses every error",
+                      "Two runs produce the intended state without unintended duplicate changes"
+                    ],
+                    "correct": 2,
+                    "explanation": "Repeatability is a property of the observed state and behavior, not of syntax or silent execution."
+                  }
+                ],
+                "tasks": [
+                  "Run the lab setup twice in a disposable directory.",
+                  "Compare resulting files and permissions.",
+                  "Deliberately omit a prerequisite and inspect the error."
+                ]
+              },
+              {
+                "index": 24,
+                "title": "Configuration management with Ansible",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What should a repeatable Ansible configuration normally do on a second unchanged run?",
+                    "choices": [
+                      "Report no unnecessary changes for idempotent tasks",
+                      "Reinstall all packages regardless of state",
+                      "Discard the inventory"
+                    ],
+                    "correct": 0,
+                    "explanation": "State-aware modules can converge without repeating an already satisfied action. Not every task supports check mode or idempotence."
+                  }
+                ],
+                "tasks": [
+                  "Identify inventory, tasks and handlers in the example.",
+                  "Run the lab twice and inspect changed counts if available.",
+                  "Explain how a missing variable or unreachable host would be reported."
+                ]
+              },
+              {
+                "index": 25,
+                "title": "Provisioning and state with OpenTofu",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What should you review before applying an infrastructure plan?",
+                    "choices": [
+                      "Whether the terminal uses a dark theme",
+                      "Resource additions, updates and replacements, plus their impact",
+                      "Only the number of characters in the configuration"
+                    ],
+                    "correct": 1,
+                    "explanation": "A plan is evidence of proposed changes, not a guarantee of harmlessness. Review destructive operations and protect state."
+                  }
+                ],
+                "tasks": [
+                  "Inspect a local-only plan.",
+                  "Identify its resource addresses and proposed operations.",
+                  "Explain how state and locking help avoid conflicting changes."
+                ]
+              },
+              {
+                "index": 26,
+                "title": "Real cloud design and common failures",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "A plan proposes replacing a database resource. What should happen next?",
+                    "choices": [
+                      "Apply immediately because the plan is declarative",
+                      "Remove all state files to hide the change",
+                      "Stop and review data retention, migration and recovery before apply"
+                    ],
+                    "correct": 2,
+                    "explanation": "Replacement may destroy or detach data. A plan is an opportunity to prevent the change, not authorization to proceed."
+                  }
+                ],
+                "tasks": [
+                  "Draw a cloud lab network and data boundary.",
+                  "Review a hypothetical replacement operation.",
+                  "List resource cost and cleanup checks."
+                ]
+              },
+              {
+                "index": 27,
+                "title": "Knowledge check and assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What makes an infrastructure change idempotent?",
+                    "choices": [
+                      "Running it repeatedly converges on the same desired state",
+                      "It always creates a new server",
+                      "It requires manual edits after each run",
+                      "It never checks current state"
+                    ],
+                    "correct": 0,
+                    "explanation": "Idempotent operations avoid unnecessary repeated changes when the target state is already satisfied."
+                  },
+                  {
+                    "question": "Which submission best demonstrates infrastructure automation competence?",
+                    "choices": [
+                      "Reviewed configuration, repeatability evidence, failure diagnosis and state-handling explanation",
+                      "A screenshot of a cloud console only",
+                      "A list of commands without observations"
+                    ],
+                    "correct": 0,
+                    "explanation": "The assessment requires evidence that configuration achieves a defined outcome and that the learner understands its risks."
+                  }
+                ],
+                "tasks": [
+                  "Explain provisioning, configuration and image building.",
+                  "Record two comparable runs and their outcomes.",
+                  "Document a state protection and recovery decision."
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Runtime and orchestration",
+            "lessons": [
+              {
+                "index": 28,
+                "title": "Processes and supervision",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Why use a process supervisor for a long-running service?",
+                    "choices": [
+                      "To make all application ports public",
+                      "To manage lifecycle, logs and restart behavior independently of a terminal",
+                      "To replace application tests"
+                    ],
+                    "correct": 1,
+                    "explanation": "Supervision improves process management. Application health, authorization and network exposure still need separate controls."
+                  }
+                ],
+                "tasks": [
+                  "Compare manual process startup with supervised startup.",
+                  "Explain working directory, service user and restart policy.",
+                  "Plan how to diagnose repeated exits without blindly restarting."
+                ]
+              },
+              {
+                "index": 29,
+                "title": "Containers versus virtual machines",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which resource is normally shared by Linux containers on the same host?",
+                    "choices": [
+                      "The same writable root filesystem",
+                      "Every application environment variable",
+                      "The host Linux kernel"
+                    ],
+                    "correct": 2,
+                    "explanation": "Namespaces and resource controls separate aspects of execution; containers still share a kernel, unlike conventional guest VMs."
+                  }
+                ],
+                "tasks": [
+                  "Compare the provided VM and container diagram.",
+                  "Identify what is included in an image.",
+                  "Explain one security boundary and one remaining host dependency."
+                ]
+              },
+              {
+                "index": 30,
+                "title": "Workshop: containerize the API",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "Why is EXPOSE 8000 not sufficient for a browser on the host?",
+                    "choices": [
+                      "EXPOSE documents a port but does not publish a host port",
+                      "The Dockerfile must contain a browser",
+                      "EXPOSE disables the application process"
+                    ],
+                    "correct": 0,
+                    "explanation": "Docker networking and explicit publication control reachability. The application must also listen inside the container."
+                  }
+                ],
+                "tasks": [
+                  "Build the lab image and record its image ID.",
+                  "Run the container with local-only port publication.",
+                  "Inspect health, logs and cleanup the lab container."
+                ]
+              },
+              {
+                "index": 31,
+                "title": "Scaling and orchestration",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is the main reason not to store shared session state only in a replica's memory?",
+                    "choices": [
+                      "Every replica always receives every request",
+                      "Requests may reach different replicas and replacement loses local state",
+                      "Containers cannot store any bytes in memory"
+                    ],
+                    "correct": 1,
+                    "explanation": "Replicas are independent processes. A shared state strategy or appropriate affinity is needed when behavior depends on cross-request state."
+                  }
+                ],
+                "tasks": [
+                  "Draw a three-replica request path.",
+                  "Identify state that must survive replacement.",
+                  "Explain readiness separately from the desired replica count."
+                ]
+              },
+              {
+                "index": 32,
+                "title": "Optional local Kubernetes workshop",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "A Service has no endpoints. What should you inspect first?",
+                    "choices": [
+                      "The name of the Git branch only",
+                      "The monitor's screen resolution",
+                      "Pod labels, Service selector and readiness status"
+                    ],
+                    "correct": 2,
+                    "explanation": "Endpoint selection depends on labels and readiness. Inspect controller and pod events to understand the underlying failure."
+                  }
+                ],
+                "tasks": [
+                  "Confirm the disposable context.",
+                  "Apply the lab deployment and inspect rollout and endpoints.",
+                  "Delete the lab resources or cluster when finished."
+                ]
+              },
+              {
+                "index": 33,
+                "title": "Serverless and troubleshooting",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is an important serverless design concern?",
+                    "choices": [
+                      "Execution limits, retries and external side-effect idempotency",
+                      "A guarantee that requests never fail",
+                      "No need to monitor application behavior"
+                    ],
+                    "correct": 0,
+                    "explanation": "Managed execution changes operational responsibilities, not the need to handle failures, observe performance and protect data."
+                  }
+                ],
+                "tasks": [
+                  "Compare serverless, containers and a VM for a sparse workload.",
+                  "Explain one cold-start or timeout trade-off.",
+                  "Design a retry-safe operation without deploying a paid service."
+                ]
+              },
+              {
+                "index": 34,
+                "title": "Knowledge check and assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What is the job of a readiness probe?",
+                    "choices": [
+                      "Build a container image",
+                      "Decide whether an instance should receive traffic",
+                      "Make a VM larger",
+                      "Store user data"
+                    ],
+                    "correct": 1,
+                    "explanation": "Readiness controls service eligibility; liveness can trigger restarts."
+                  },
+                  {
+                    "question": "Which signal best shows that the packaged API responds successfully from the host?",
+                    "choices": [
+                      "An image tag alone",
+                      "An expected HTTP response from the published local endpoint",
+                      "The presence of a Dockerfile"
+                    ],
+                    "correct": 1,
+                    "explanation": "Image creation, process startup and successful network requests are separate verification steps."
+                  }
+                ],
+                "tasks": [
+                  "Demonstrate image build, runtime start and HTTP verification.",
+                  "Explain one failure at each boundary.",
+                  "Compare manual runtime management with orchestration."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Delivery engineering",
+        "chapters": [
+          {
+            "title": "Version control, builds and testing",
+            "lessons": [
+              {
+                "index": 35,
+                "title": "Source control as a delivery contract",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Why inspect the staged diff before committing?",
+                    "choices": [
+                      "To erase the repository history",
+                      "To guarantee the code is already deployed",
+                      "To verify intended changes and detect accidental files or secrets"
+                    ],
+                    "correct": 2,
+                    "explanation": "Staging determines the snapshot to commit. Review helps detect mistakes but does not replace tests or secret scanning."
+                  }
+                ],
+                "tasks": [
+                  "Create a lab branch and a small change.",
+                  "Review staged differences and commit it.",
+                  "Explain the relationship between commit, tag and artifact."
+                ]
+              },
+              {
+                "index": 36,
+                "title": "Dependency management and build identity",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which practice supports reproducible build identification?",
+                    "choices": [
+                      "Record dependency resolution, source revision and artifact digest",
+                      "Use a mutable latest tag as the only evidence",
+                      "Install whatever versions happen to be available each time"
+                    ],
+                    "correct": 0,
+                    "explanation": "Reproducibility requires identifying inputs and outputs. A mutable tag can point to different content later."
+                  }
+                ],
+                "tasks": [
+                  "Inspect the lab requirements file.",
+                  "Identify which inputs can change without a source edit.",
+                  "Record the built image identity and a dependency-update policy."
+                ]
+              },
+              {
+                "index": 37,
+                "title": "Test the right boundary",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which test best checks that the actual HTTP route returns a 404 for an unknown path?",
+                    "choices": [
+                      "A screenshot of the function definition",
+                      "An API integration test through an HTTP client",
+                      "A unit test for an unrelated arithmetic function"
+                    ],
+                    "correct": 1,
+                    "explanation": "The HTTP boundary includes routing and response handling; the test must exercise that boundary to verify it."
+                  }
+                ],
+                "tasks": [
+                  "List risks of /health and /info.",
+                  "Design unit and API integration checks.",
+                  "Explain one case a passing unit test cannot detect."
+                ]
+              },
+              {
+                "index": 38,
+                "title": "Workshop: introduce automated tests",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "What is the difference between the TestClient check and a container smoke test?",
+                    "choices": [
+                      "They always test exactly the same boundaries",
+                      "The TestClient check deploys the service to production",
+                      "The smoke test also exercises the packaged runtime and network path"
+                    ],
+                    "correct": 2,
+                    "explanation": "The test client validates application behavior; the smoke test provides evidence about the running artifact and its configuration."
+                  }
+                ],
+                "tasks": [
+                  "Run pytest and record the baseline result.",
+                  "Create a deliberate failing assertion, explain it, then restore the expected behavior.",
+                  "Run the corresponding HTTP check in the packaged service."
+                ]
+              },
+              {
+                "index": 39,
+                "title": "Troubleshooting and review",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What should be done first with an unexpected test failure?",
+                    "choices": [
+                      "Read the failure details and reproduce the smallest relevant case",
+                      "Delete the entire test directory",
+                      "Change every expected value to the actual output"
+                    ],
+                    "correct": 0,
+                    "explanation": "The failure details narrow the search and help determine whether implementation, test or setup is wrong."
+                  }
+                ],
+                "tasks": [
+                  "Choose a failing lab test and classify its failure.",
+                  "Reduce the reproduction to the smallest case.",
+                  "Verify the correction with the original test."
+                ]
+              },
+              {
+                "index": 40,
+                "title": "Knowledge check and independent assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What does an integration test verify that an isolated unit test may not?",
+                    "choices": [
+                      "Interactions between real components",
+                      "Only variable names",
+                      "Whether code is committed",
+                      "The cloud invoice"
+                    ],
+                    "correct": 0,
+                    "explanation": "Integration tests exercise component boundaries and real contracts."
+                  },
+                  {
+                    "question": "Which evidence most directly links tests to a released artifact?",
+                    "choices": [
+                      "A screenshot of a green editor theme",
+                      "The tested revision and artifact identity recorded together",
+                      "The developer's username alone"
+                    ],
+                    "correct": 1,
+                    "explanation": "Traceability allows later investigation and rollback. It is not a substitute for testing the relevant behavior."
+                  }
+                ],
+                "tasks": [
+                  "Submit a commit identifier and a meaningful diff.",
+                  "Record test output and artifact identity.",
+                  "Identify a risk not covered by the current tests."
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Continuous integration and delivery",
+            "lessons": [
+              {
+                "index": 41,
+                "title": "The delivery pipeline",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What differentiates continuous delivery from continuous deployment?",
+                    "choices": [
+                      "Continuous delivery never builds software",
+                      "Continuous deployment does not need testing",
+                      "Continuous deployment automatically promotes eligible changes to production; delivery can require approval"
+                    ],
+                    "correct": 2,
+                    "explanation": "Both depend on reliable automated verification. The distinction concerns how production promotion happens."
+                  }
+                ],
+                "tasks": [
+                  "Draw the pipeline from commit to verified artifact.",
+                  "Label each stage's evidence and failure behavior.",
+                  "Choose where a production approval belongs and justify it."
+                ]
+              },
+              {
+                "index": 42,
+                "title": "Workshop: CI with GitHub Actions",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "Why should a smoke test have a bounded retry and timeout?",
+                    "choices": [
+                      "To allow startup while still failing predictably when the service never becomes healthy",
+                      "To guarantee every build succeeds",
+                      "To keep a failed workflow running forever"
+                    ],
+                    "correct": 0,
+                    "explanation": "Bounded waits distinguish a startup delay from persistent failure and keep feedback timely."
+                  }
+                ],
+                "tasks": [
+                  "Create a workflow in the separate lab repository.",
+                  "Inspect results for a passing and deliberately failing change.",
+                  "Explain permissions, timeout and cleanup in your own words."
+                ]
+              },
+              {
+                "index": 43,
+                "title": "Deployment strategies",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What must be considered before rolling back an application after a migration?",
+                    "choices": [
+                      "Whether the application image has a friendly name",
+                      "Whether the older application is compatible with the current schema",
+                      "Whether the previous commit used tabs or spaces"
+                    ],
+                    "correct": 1,
+                    "explanation": "A rollback restores a version, not necessarily all external state. Schema compatibility and recovery must be planned."
+                  }
+                ],
+                "tasks": [
+                  "Compare rolling, blue-green and canary strategies.",
+                  "Identify the state compatibility constraint.",
+                  "Define a stop or rollback signal for the lab release."
+                ]
+              },
+              {
+                "index": 44,
+                "title": "Workshop: local release and rollback",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "When is a rollback drill complete?",
+                    "choices": [
+                      "As soon as a rollback command is typed",
+                      "When the new image is deleted regardless of service state",
+                      "After the previous version is restored and expected behavior is verified"
+                    ],
+                    "correct": 2,
+                    "explanation": "Recovery is an observed outcome. Verify the service and record elapsed time and residual risks."
+                  }
+                ],
+                "tasks": [
+                  "Record known-good and candidate version identities.",
+                  "Switch to the candidate and simulate a failure.",
+                  "Restore and verify the original version with evidence."
+                ]
+              },
+              {
+                "index": 45,
+                "title": "Secure delivery and credentials",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What makes OIDC-based delivery credentials safer when configured properly?",
+                    "choices": [
+                      "Short-lived scoped credentials issued for a verified workload identity",
+                      "All users share the same permanent administrator password",
+                      "The identity token can be committed publicly without consequence"
+                    ],
+                    "correct": 0,
+                    "explanation": "Federation avoids many long-lived secrets; its trust conditions and role permissions still determine security."
+                  }
+                ],
+                "tasks": [
+                  "Draw the workload identity exchange.",
+                  "Define a narrow deployment role in words.",
+                  "Identify one unsafe trust policy and how to restrict it."
+                ]
+              },
+              {
+                "index": 46,
+                "title": "Knowledge check and independent assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Why should a production pipeline use short-lived scoped credentials?",
+                    "choices": [
+                      "To avoid authorization",
+                      "To limit the impact of leaked credentials",
+                      "To skip tests",
+                      "To disable audit logs"
+                    ],
+                    "correct": 1,
+                    "explanation": "Short-lived least-privilege credentials reduce exposure and support auditable access."
+                  },
+                  {
+                    "question": "Which pipeline policy best supports safe delivery?",
+                    "choices": [
+                      "Commit credentials so every runner can use them",
+                      "Fail closed on required verification errors and promote a reviewed artifact",
+                      "Ignore every failing test and deploy latest"
+                    ],
+                    "correct": 1,
+                    "explanation": "Required verification and constrained promotion make failure visible and reduce unintended changes."
+                  }
+                ],
+                "tasks": [
+                  "Explain CI, delivery and deployment distinctions.",
+                  "Sketch a gated release pipeline with evidence.",
+                  "Document the local rollback exercise and its limitations."
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Environments and team boundaries",
+            "lessons": [
+              {
+                "index": 47,
+                "title": "Why environments exist",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What should usually stay the same when promoting from staging to production?",
+                    "choices": [
+                      "The production database password in all environments",
+                      "Every hostname and resource capacity setting",
+                      "The verified artifact identity"
+                    ],
+                    "correct": 2,
+                    "explanation": "The artifact is what was tested. Environment-specific configuration, secrets and scale may legitimately differ."
+                  }
+                ],
+                "tasks": [
+                  "Compare development, staging and production responsibilities.",
+                  "Identify configuration that varies and code that does not.",
+                  "Define a safe non-sensitive test data approach."
+                ]
+              },
+              {
+                "index": 48,
+                "title": "Workshop: one image, two environments",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "What does this two-environment exercise demonstrate?",
+                    "choices": [
+                      "One artifact can run with distinct environment configuration",
+                      "A new image is required whenever any variable changes",
+                      "Both containers automatically share the same private state"
+                    ],
+                    "correct": 0,
+                    "explanation": "Runtime configuration is separate from build content. Application state and credentials must still be isolated appropriately."
+                  }
+                ],
+                "tasks": [
+                  "Run the same image twice with distinct local ports.",
+                  "Compare environment responses and image identity.",
+                  "Stop both containers and explain which values changed."
+                ]
+              },
+              {
+                "index": 49,
+                "title": "Monoliths, modules and services",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "When is an independent service boundary particularly defensible?",
+                    "choices": [
+                      "Because every project must use microservices",
+                      "When independent lifecycle or scaling needs justify additional distributed complexity",
+                      "Whenever a function contains more than five lines"
+                    ],
+                    "correct": 1,
+                    "explanation": "Service boundaries are engineering trade-offs, not a universal maturity target. Internal modules may solve the problem more simply."
+                  }
+                ],
+                "tasks": [
+                  "Sketch a modular version of Delivery Lab.",
+                  "Identify one potential service boundary and its costs.",
+                  "Compare a local function call with a network call."
+                ]
+              },
+              {
+                "index": 50,
+                "title": "Compatibility and coordination",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which API change is generally easier to introduce compatibly?",
+                    "choices": [
+                      "Renaming a required field without notice",
+                      "Changing every response type at once",
+                      "Adding an optional field while preserving existing fields and semantics"
+                    ],
+                    "correct": 2,
+                    "explanation": "Additive changes can preserve older consumers, though actual compatibility depends on their contract and parser behavior."
+                  }
+                ],
+                "tasks": [
+                  "Write the old and new response contract.",
+                  "Identify a backward-compatible change and a breaking one.",
+                  "Specify a consumer test and a rollout order."
+                ]
+              },
+              {
+                "index": 51,
+                "title": "Practical design exercise",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "What is the most useful basis for splitting a component into a service?",
+                    "choices": [
+                      "A requirement and a justified lifecycle or ownership boundary",
+                      "The number of folders in the repository",
+                      "The need to use the newest infrastructure tool"
+                    ],
+                    "correct": 0,
+                    "explanation": "A boundary should solve a real problem and account for communication, data and operations costs."
+                  }
+                ],
+                "tasks": [
+                  "Draw a component and ownership diagram.",
+                  "Describe a failed report job and recovery path.",
+                  "Justify whether to use one deployment or separate services."
+                ]
+              },
+              {
+                "index": 52,
+                "title": "Knowledge check and assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Why use the same artifact in staging and production?",
+                    "choices": [
+                      "To eliminate environment configuration",
+                      "To ensure evidence applies to the promoted version",
+                      "To share production secrets with staging",
+                      "To remove rollback options"
+                    ],
+                    "correct": 1,
+                    "explanation": "Artifact identity preserves the link between verification and deployment."
+                  },
+                  {
+                    "question": "What is the strongest evidence of safe environment promotion?",
+                    "choices": [
+                      "A single shared production password for all developers",
+                      "A verified common artifact plus environment-specific configuration and compatibility checks",
+                      "Different untracked source folders for every environment"
+                    ],
+                    "correct": 1,
+                    "explanation": "Promotion depends on traceability and controlled differences; shared production secrets create unnecessary exposure."
+                  }
+                ],
+                "tasks": [
+                  "Explain the purpose of each environment.",
+                  "Show evidence for the two-environment lab.",
+                  "Document a compatible release or migration sequence."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "IV · Production systems",
+        "chapters": [
+          {
+            "title": "Networking",
+            "lessons": [
+              {
+                "index": 53,
+                "title": "Follow the request",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which observation most directly concerns DNS rather than HTTP routing?",
+                    "choices": [
+                      "The server returns HTTP 404",
+                      "The API returns a JSON validation error",
+                      "The hostname cannot be resolved to an address"
+                    ],
+                    "correct": 2,
+                    "explanation": "DNS resolution precedes the connection and HTTP request. An HTTP response indicates later layers were reached."
+                  }
+                ],
+                "tasks": [
+                  "Trace the given request diagram layer by layer.",
+                  "Identify what local curl verifies and does not verify.",
+                  "Write one diagnostic observation for DNS, TCP and HTTP."
+                ]
+              },
+              {
+                "index": 54,
+                "title": "Reverse proxy, load balancer and service discovery",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is the role of service discovery?",
+                    "choices": [
+                      "Resolve a stable service name to available endpoints",
+                      "Store every user's password",
+                      "Compile application source code"
+                    ],
+                    "correct": 0,
+                    "explanation": "Discovery lets consumers locate changing instances. Traffic routing and application behavior are separate concerns."
+                  }
+                ],
+                "tasks": [
+                  "Label proxy, load balancer and discovery in a request diagram.",
+                  "Identify where TLS terminates.",
+                  "Describe what should happen when an upstream becomes unavailable."
+                ]
+              },
+              {
+                "index": 55,
+                "title": "Workshop: create a private API network",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "Why avoid publishing the backend port when a proxy is the intended ingress?",
+                    "choices": [
+                      "Because private services never need access controls",
+                      "To keep the public entry point controlled and reduce direct exposure",
+                      "To prevent the proxy from reaching the backend"
+                    ],
+                    "correct": 1,
+                    "explanation": "Internal communication can work without a host-published port. Restricting ingress reduces unnecessary exposure."
+                  }
+                ],
+                "tasks": [
+                  "Start the local proxy and API network.",
+                  "Verify the proxy path and inspect published ports.",
+                  "Explain why internal reachability does not mean public access."
+                ]
+              },
+              {
+                "index": 56,
+                "title": "Diagnose from the outside inward",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which diagnostic strategy is most reliable for a failed remote request?",
+                    "choices": [
+                      "Change the application, firewall and DNS together",
+                      "Assume any timeout means the database is corrupt",
+                      "Test boundaries individually, using each result to narrow the next check"
+                    ],
+                    "correct": 2,
+                    "explanation": "Isolating variables makes evidence interpretable. Status and logs must be understood in the context of the request path."
+                  }
+                ],
+                "tasks": [
+                  "Create a table of symptoms and likely layers.",
+                  "Reproduce a safe wrong-port or missing-route error.",
+                  "Document the evidence that supports your diagnosis."
+                ]
+              },
+              {
+                "index": 57,
+                "title": "Optional cloud design",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Does naming a subnet private make resources unreachable from the internet?",
+                    "choices": [
+                      "No; routes, public addressing and security rules determine reachability",
+                      "Yes; the name is the only access control",
+                      "Yes; a VPC disables all external network paths automatically"
+                    ],
+                    "correct": 0,
+                    "explanation": "Network reachability results from configuration. Treat naming as documentation, not enforcement."
+                  }
+                ],
+                "tasks": [
+                  "Draw a VPC with public ingress and private application/data boundaries.",
+                  "List permitted traffic flows and administration access.",
+                  "Identify expected charges and cleanup if implemented."
+                ]
+              },
+              {
+                "index": 58,
+                "title": "Knowledge check and independent assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "A local health request works but a remote client cannot connect. What should be checked next?",
+                    "choices": [
+                      "Routing, binding, firewall and proxy path",
+                      "Only the route implementation",
+                      "Only database schema",
+                      "Delete the application"
+                    ],
+                    "correct": 0,
+                    "explanation": "A working local response shifts investigation toward the network path and access controls."
+                  },
+                  {
+                    "question": "What makes a network diagram operationally useful?",
+                    "choices": [
+                      "A list of unrelated IP addresses without meaning",
+                      "Named endpoints, directional flows, protocols and trust boundaries",
+                      "Only decorative vendor icons"
+                    ],
+                    "correct": 1,
+                    "explanation": "Operational diagrams help teams trace traffic and reason about access. They should describe actual relationships and boundaries."
+                  }
+                ],
+                "tasks": [
+                  "Draw the request path with protocol and port labels.",
+                  "Record proxy and private-network verification.",
+                  "Explain a failure at three different layers."
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Security and DevSecOps",
+            "lessons": [
+              {
+                "index": 59,
+                "title": "Security is a system property",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Where must authorization be enforced for private data?",
+                    "choices": [
+                      "Only by hiding buttons in the browser",
+                      "Only in the CSS stylesheet",
+                      "At the trusted backend or database boundary"
+                    ],
+                    "correct": 2,
+                    "explanation": "Clients can be modified. The trusted system that serves or changes data must enforce access rules."
+                  }
+                ],
+                "tasks": [
+                  "Identify assets, actors and trust boundaries.",
+                  "Select controls for two realistic threats.",
+                  "Explain how an unauthorized request should be rejected."
+                ]
+              },
+              {
+                "index": 60,
+                "title": "TLS and trust",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Why should a client not disable certificate validation to fix a production TLS error?",
+                    "choices": [
+                      "It loses assurance that it is communicating with the intended peer",
+                      "It makes the connection too fast",
+                      "It automatically prevents all HTTP requests"
+                    ],
+                    "correct": 0,
+                    "explanation": "Encryption without trustworthy peer authentication can leave a client vulnerable to interception. Repair certificate or trust configuration."
+                  }
+                ],
+                "tasks": [
+                  "Explain certificate identity, trust chain and encryption.",
+                  "Compare TLS with application authorization.",
+                  "Describe how to investigate a certificate mismatch without disabling verification."
+                ]
+              },
+              {
+                "index": 61,
+                "title": "Workshop: manage configuration without leaking secrets",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "Which value belongs in a public diagnostic response?",
+                    "choices": [
+                      "A private deployment access token",
+                      "A non-secret application version or environment label",
+                      "The database password"
+                    ],
+                    "correct": 1,
+                    "explanation": "Diagnostic metadata can aid troubleshooting without exposing credentials. Sensitive values should never appear in a public endpoint."
+                  }
+                ],
+                "tasks": [
+                  "Use a non-secret local configuration example.",
+                  "Check Git status and ignored files without revealing secret values.",
+                  "Describe how you would rotate a leaked credential."
+                ]
+              },
+              {
+                "index": 62,
+                "title": "Software supply-chain controls",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What does a software bill of materials primarily provide?",
+                    "choices": [
+                      "A guarantee of zero vulnerabilities",
+                      "A replacement for access control",
+                      "An inventory of software components and versions"
+                    ],
+                    "correct": 2,
+                    "explanation": "An SBOM supports inventory and impact analysis. Other controls assess vulnerabilities, provenance and runtime security."
+                  }
+                ],
+                "tasks": [
+                  "List the lab's source, dependencies, CI actions and base image.",
+                  "Describe the purpose of SBOM, scanning and signatures.",
+                  "Plan a reviewed update when a dependency vulnerability is reported."
+                ]
+              },
+              {
+                "index": 63,
+                "title": "Security review for production",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is a useful outcome of a security review?",
+                    "choices": [
+                      "Prioritized findings, evidence, owners and remediation or acceptance decisions",
+                      "A statement that installing Docker makes everything secure",
+                      "Publishing credential values as proof that they exist"
+                    ],
+                    "correct": 0,
+                    "explanation": "Security review supports decisions and follow-up. Evidence should be useful without disclosing secrets."
+                  }
+                ],
+                "tasks": [
+                  "Create a security checklist for Delivery Lab.",
+                  "Record one finding and its evidence.",
+                  "Prioritize a remediation and explain how to verify it."
+                ]
+              },
+              {
+                "index": 64,
+                "title": "Knowledge check and independent assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What protects data in transit between a browser and a verified HTTPS endpoint?",
+                    "choices": [
+                      "TLS",
+                      "A Git tag",
+                      "A container label",
+                      "A backup schedule"
+                    ],
+                    "correct": 0,
+                    "explanation": "TLS provides encrypted communication and authenticates the endpoint when certificates are validated."
+                  },
+                  {
+                    "question": "What should happen if a real deployment secret is accidentally committed?",
+                    "choices": [
+                      "Assume deleting the latest commit makes it harmless",
+                      "Revoke or rotate it, investigate exposure and remove the unsafe reference",
+                      "Only rename the secret in the current file"
+                    ],
+                    "correct": 1,
+                    "explanation": "History and copies may still contain the value. Treat exposure as real and invalidate the credential before relying on cleanup."
+                  }
+                ],
+                "tasks": [
+                  "Explain the controls for two trust boundaries.",
+                  "Design a credential exposure response plan.",
+                  "Document security evidence without exposing private values."
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Data services and recovery",
+            "lessons": [
+              {
+                "index": 65,
+                "title": "Select storage by access pattern",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which store should normally own a booking transaction requiring atomic constraints?",
+                    "choices": [
+                      "An ephemeral cache as the only copy",
+                      "A log line printed to a terminal",
+                      "A transactional primary database"
+                    ],
+                    "correct": 2,
+                    "explanation": "The source of truth must support the consistency and durability required by the domain. Caches generally serve derived or temporary data."
+                  }
+                ],
+                "tasks": [
+                  "List access patterns for bookings, reports and cached responses.",
+                  "Choose a store for each and explain its trade-offs.",
+                  "Identify a source of truth and recovery requirement."
+                ]
+              },
+              {
+                "index": 66,
+                "title": "Workshop: private PostgreSQL",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "What does a successful pg_isready check not prove?",
+                    "choices": [
+                      "That the application's required schema and permissions are correct",
+                      "That PostgreSQL is accepting connections at the checked target",
+                      "That a PostgreSQL process was reachable at the checked endpoint"
+                    ],
+                    "correct": 0,
+                    "explanation": "Connectivity and application readiness are distinct. Run an appropriate schema and authorization check as well."
+                  }
+                ],
+                "tasks": [
+                  "Start the disposable local database.",
+                  "Verify connection and a small SQL query using the lab instructions.",
+                  "Inspect the absence of unintended published ports."
+                ]
+              },
+              {
+                "index": 67,
+                "title": "Schema change without breaking the old app",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Why delay removing an obsolete column during a staged rollout?",
+                    "choices": [
+                      "All columns must exist forever",
+                      "Older running application versions may still depend on it",
+                      "SQL never allows dropping columns"
+                    ],
+                    "correct": 1,
+                    "explanation": "Compatibility across simultaneously running versions matters. Remove obsolete structures only after dependencies are gone and recovery is considered."
+                  }
+                ],
+                "tasks": [
+                  "Write an expand, migrate and contract sequence.",
+                  "Identify which application versions read each schema.",
+                  "Describe a recovery plan for a failed migration."
+                ]
+              },
+              {
+                "index": 68,
+                "title": "Workshop: backup and restore, not just backup creation",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "Which action demonstrates that a backup is usable for recovery?",
+                    "choices": [
+                      "Check only that a file exists",
+                      "Assume a successful compression command guarantees recovery",
+                      "Restore it into a separate target and verify expected data and behavior"
+                    ],
+                    "correct": 2,
+                    "explanation": "A restore test verifies more of the recovery path than backup creation alone. It should protect the source database."
+                  }
+                ],
+                "tasks": [
+                  "Create the lab backup without altering source data.",
+                  "Restore to the separate lab target and compare records.",
+                  "Record recovery duration and limitations; clean up disposable data."
+                ]
+              },
+              {
+                "index": 69,
+                "title": "Asynchronous processing and caching",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Why make a background job idempotent?",
+                    "choices": [
+                      "Retries or redelivery can otherwise repeat an external side effect",
+                      "Queues can never deliver duplicates",
+                      "A job must always use exactly one CPU core"
+                    ],
+                    "correct": 0,
+                    "explanation": "Idempotency helps repeated delivery produce an acceptable outcome. Some side effects require explicit deduplication or transaction design."
+                  }
+                ],
+                "tasks": [
+                  "Design a report job with queued, running and finished states.",
+                  "Describe duplicate message handling.",
+                  "Choose a cache invalidation strategy for a read-only summary."
+                ]
+              },
+              {
+                "index": 70,
+                "title": "Knowledge check and independent assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "What demonstrates that a backup strategy is effective?",
+                    "choices": [
+                      "A backup file exists",
+                      "A restore succeeds and data is verified",
+                      "The backup has a long name",
+                      "Database replication is enabled"
+                    ],
+                    "correct": 1,
+                    "explanation": "Recovery requires a usable backup, a tested restoration process and verified data."
+                  },
+                  {
+                    "question": "What is the most important distinction between a container and a persistent database volume?",
+                    "choices": [
+                      "Persistent data never needs backups",
+                      "A volume may outlive the container and contain data that must be protected",
+                      "Removing any container always deletes every volume"
+                    ],
+                    "correct": 1,
+                    "explanation": "Persistence and recoverability are separate properties. Volumes must be managed and backed up according to the data requirements."
+                  }
+                ],
+                "tasks": [
+                  "Explain the chosen data stores and their roles.",
+                  "Submit backup and restore evidence.",
+                  "Describe a compatible schema change and safe cleanup boundary."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "V · Reliability and advanced practice",
+        "chapters": [
+          {
+            "title": "Monitoring and incident response",
+            "lessons": [
+              {
+                "index": 71,
+                "title": "Observability and monitoring",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which signal is especially helpful for following one request across multiple services?",
+                    "choices": [
+                      "A monthly invoice alone",
+                      "The source file's creation date",
+                      "A distributed trace"
+                    ],
+                    "correct": 2,
+                    "explanation": "A trace represents related spans across a request path. Metrics and logs provide complementary evidence."
+                  }
+                ],
+                "tasks": [
+                  "Match logs, metrics and traces to three diagnostic questions.",
+                  "Define useful non-sensitive request metadata.",
+                  "Explain how correlation identifiers help investigate errors."
+                ]
+              },
+              {
+                "index": 72,
+                "title": "Service-level objectives",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is the difference between an SLI and an SLO?",
+                    "choices": [
+                      "An SLI is a measured indicator; an SLO is its target over a defined window",
+                      "An SLO is always a hardware product",
+                      "An SLI guarantees future availability"
+                    ],
+                    "correct": 0,
+                    "explanation": "An indicator measures an aspect of service behavior; the objective sets an acceptable target and time window."
+                  }
+                ],
+                "tasks": [
+                  "Calculate the illustrative success rate.",
+                  "Define an eligible request and a target for Delivery Lab.",
+                  "Explain how a target affects release decisions."
+                ]
+              },
+              {
+                "index": 73,
+                "title": "Workshop: add structured request logs",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "Which field should be excluded from ordinary request logs?",
+                    "choices": [
+                      "A non-secret correlation identifier",
+                      "Raw authorization tokens",
+                      "The HTTP status code"
+                    ],
+                    "correct": 1,
+                    "explanation": "Tokens can grant access. Status and correlation metadata help diagnosis without exposing secrets when designed appropriately."
+                  }
+                ],
+                "tasks": [
+                  "Add structured logging using the lab example.",
+                  "Generate success and error requests and inspect their records.",
+                  "Review fields for sensitive content and explain your choices."
+                ]
+              },
+              {
+                "index": 74,
+                "title": "Workshop: simulate a basic synthetic monitor",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "What does a successful local synthetic monitor prove?",
+                    "choices": [
+                      "All users in the world can reach the service",
+                      "Every dependency is recoverable",
+                      "The checked endpoint met the defined criteria from that observer at that time"
+                    ],
+                    "correct": 2,
+                    "explanation": "Synthetic checks have scope. Additional signals and different observation points may be needed for broader confidence."
+                  }
+                ],
+                "tasks": [
+                  "Run the monitor against the local service.",
+                  "Stop the disposable service and observe the failure.",
+                  "Restore it and verify recovery without treating one check as full availability evidence."
+                ]
+              },
+              {
+                "index": 75,
+                "title": "Incident response",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is the purpose of a blameless postmortem?",
+                    "choices": [
+                      "Understand contributing conditions and identify actions that reduce recurrence",
+                      "Find a person to punish before gathering evidence",
+                      "Delete logs once the service returns"
+                    ],
+                    "correct": 0,
+                    "explanation": "Learning from systemic conditions supports better controls, while preserving accountability for corrective actions."
+                  }
+                ],
+                "tasks": [
+                  "Write a short incident timeline from a local failure.",
+                  "State mitigation and recovery evidence.",
+                  "Propose an action, owner and verification criterion."
+                ]
+              },
+              {
+                "index": 76,
+                "title": "Knowledge check and independent assignment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Which observation is the most useful basis for paging an on-call responder?",
+                    "choices": [
+                      "An actionable user-impacting symptom",
+                      "Every debug log line",
+                      "The number of code commits",
+                      "A metric with no context"
+                    ],
+                    "correct": 0,
+                    "explanation": "An alert should identify a condition that requires action, rather than create noise."
+                  },
+                  {
+                    "question": "What should a reliability assessment demonstrate beyond a dashboard screenshot?",
+                    "choices": [
+                      "A promise that outages can never happen",
+                      "Defined indicators, diagnostic evidence, observed mitigation and recovery",
+                      "The number of colors used in a chart"
+                    ],
+                    "correct": 1,
+                    "explanation": "Reliability is supported by observable behavior and recovery evidence, not by presentation alone."
+                  }
+                ],
+                "tasks": [
+                  "Define an SLI and an SLO for the lab.",
+                  "Record a failure and recovery timeline.",
+                  "Write a short improvement plan based on evidence."
+                ]
+              }
+            ]
+          },
+          {
+            "title": "GitOps and model delivery",
+            "lessons": [
+              {
+                "index": 85,
+                "title": "GitOps reconciliation and drift",
+                "kind": "Study",
+                "minutes": 50,
+                "quiz": [
+                  {
+                    "question": "A cluster has three replicas while its reviewed manifest declares two. What is this difference called?",
+                    "choices": [
+                      "Artifact signing",
+                      "Configuration drift",
+                      "Data encryption",
+                      "Source compilation"
+                    ],
+                    "correct": 1,
+                    "explanation": "Drift is a difference between observed and declared desired state."
+                  },
+                  {
+                    "question": "What distinguishes GitOps reconciliation from a one-off push deployment?",
+                    "choices": [
+                      "GitOps requires storing secrets as plaintext in a public repository",
+                      "A controller repeatedly compares desired and actual state and responds to drift",
+                      "The controller ignores all configuration in Git"
+                    ],
+                    "correct": 1,
+                    "explanation": "Reconciliation is a continuing control loop, not merely the presence of Git in a pipeline. Access and secret management remain essential."
+                  }
+                ],
+                "tasks": [
+                  "Draw application build and configuration repository flows.",
+                  "Use the disposable context to reason about replica drift.",
+                  "Explain when automated reconciliation should pause for review."
+                ]
+              },
+              {
+                "index": 86,
+                "title": "MLOps: model versions and serving contracts",
+                "kind": "Study",
+                "minutes": 50,
+                "quiz": [
+                  {
+                    "question": "What must a prediction deployment identify in addition to the API artifact?",
+                    "choices": [
+                      "Only the server hostname",
+                      "The model artifact version and serving contract",
+                      "Only the developer name",
+                      "Only the date of the Git commit"
+                    ],
+                    "correct": 1,
+                    "explanation": "Model behavior depends on a versioned model and its input/output contract as well as the API."
+                  },
+                  {
+                    "question": "What should a model promotion decision include beyond passing API tests?",
+                    "choices": [
+                      "Only the number of training iterations",
+                      "A guarantee that a registry makes all predictions correct",
+                      "Model evaluation evidence, versioned artifacts, serving compatibility and recovery criteria"
+                    ],
+                    "correct": 2,
+                    "explanation": "Model quality, contract compatibility and operational behavior must be evaluated separately. A registry helps track artifacts, not certify them."
+                  }
+                ],
+                "tasks": [
+                  "Define a prediction input/output contract and model version.",
+                  "Design an evaluation and promotion criterion using synthetic data.",
+                  "Explain how to restore a known-good compatible model."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "VI · Final project",
+        "chapters": [
+          {
+            "title": "Advanced engineering and capstone",
+            "lessons": [
+              {
+                "index": 77,
+                "title": "Engineering beyond the first deployment",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is a useful platform engineering outcome?",
+                    "choices": [
+                      "Forcing every application into an identical architecture regardless of requirements",
+                      "Adding as many infrastructure products as possible",
+                      "A supported self-service path that reduces repetitive work while preserving necessary controls"
+                    ],
+                    "correct": 2,
+                    "explanation": "A platform is a product for its users. Its value depends on useful capabilities, reliability and reduced unnecessary cognitive burden."
+                  }
+                ],
+                "tasks": [
+                  "Identify a repeated task in the lab workflow.",
+                  "Design a reusable self-service interface in words.",
+                  "Explain which decisions remain with the application team."
+                ]
+              },
+              {
+                "index": 78,
+                "title": "Capstone architecture",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which distinction is important in the capstone architecture?",
+                    "choices": [
+                      "The path that delivers artifacts is different from the path that handles user requests",
+                      "Every component must receive public requests directly",
+                      "All tools should share administrator credentials"
+                    ],
+                    "correct": 0,
+                    "explanation": "Delivery and runtime paths have different access needs and failure modes. Architecture should represent both."
+                  }
+                ],
+                "tasks": [
+                  "Draw the delivery path and request path separately.",
+                  "Mark stateful components, trust boundaries and health signals.",
+                  "Choose a minimal local implementation and justify extensions."
+                ]
+              },
+              {
+                "index": 79,
+                "title": "Assemble the repository",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "Which artifact best helps another developer reproduce the capstone?",
+                    "choices": [
+                      "Only an image of the completed website",
+                      "A reviewed repository with setup instructions, dependency inputs and verification commands",
+                      "A copy of your private virtual environment and credentials"
+                    ],
+                    "correct": 1,
+                    "explanation": "A reproducible repository documents inputs and verification while excluding machine-specific and sensitive files."
+                  }
+                ],
+                "tasks": [
+                  "Assemble the lab repository with clear directories.",
+                  "Review .gitignore and example configuration.",
+                  "Follow the README from a clean lab directory where practical."
+                ]
+              },
+              {
+                "index": 80,
+                "title": "Required acceptance criteria",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which criterion is directly testable?",
+                    "choices": [
+                      "The architecture is impressive",
+                      "The service will never fail in the future",
+                      "The local proxy returns the expected health response from the versioned API image"
+                    ],
+                    "correct": 2,
+                    "explanation": "Observable criteria have defined conditions and expected results. Absolute guarantees or subjective descriptions cannot be tested as written."
+                  }
+                ],
+                "tasks": [
+                  "Write acceptance criteria with observable results.",
+                  "Map each criterion to a test or inspection.",
+                  "Mark optional extensions separately from required evidence."
+                ]
+              },
+              {
+                "index": 81,
+                "title": "Release exercise",
+                "kind": "Lab",
+                "minutes": 60,
+                "quiz": [
+                  {
+                    "question": "What evidence should exist after the capstone rollback?",
+                    "choices": [
+                      "The active recovered artifact identity and passing relevant verification checks",
+                      "Only the original deployment command",
+                      "A deleted database that was not meant to be removed"
+                    ],
+                    "correct": 0,
+                    "explanation": "Recovery must be verified at the relevant boundaries and should avoid unintended data loss."
+                  }
+                ],
+                "tasks": [
+                  "Run a local release from a known candidate.",
+                  "Simulate an unacceptable outcome and recover.",
+                  "Record before/after artifact IDs, verification and remaining limitations."
+                ]
+              },
+              {
+                "index": 82,
+                "title": "Evaluate architecture and costs",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "Which comparison supports a defensible architecture decision?",
+                    "choices": [
+                      "A claim that every free tier is permanently free",
+                      "Requirements, expected workload, reliability, operational effort and cost assumptions",
+                      "The number of logos in the diagram"
+                    ],
+                    "correct": 1,
+                    "explanation": "Architecture decisions require transparent trade-offs and current pricing verification before purchasing cloud resources."
+                  }
+                ],
+                "tasks": [
+                  "Compare two architectures for the same workload.",
+                  "List assumptions and operational responsibilities.",
+                  "Choose a design and state when you would reconsider it."
+                ]
+              },
+              {
+                "index": 83,
+                "title": "Self-assessment rubric",
+                "kind": "Study",
+                "minutes": 40,
+                "quiz": [
+                  {
+                    "question": "What is the strongest evidence of independent competence?",
+                    "choices": [
+                      "Copy a command sequence without understanding it",
+                      "Mark every lesson complete before trying the labs",
+                      "Explain the mechanism, reproduce the outcome and adapt it to a new failure without a ready-made answer"
+                    ],
+                    "correct": 2,
+                    "explanation": "Competence involves understanding and transfer, while completion records only self-reported study activity."
+                  }
+                ],
+                "tasks": [
+                  "Assess the capstone against the rubric.",
+                  "Identify one evidence gap and an independent follow-up exercise.",
+                  "Explain a design decision without consulting the instructions."
+                ]
+              },
+              {
+                "index": 84,
+                "title": "Final independent assessment",
+                "kind": "Assessment",
+                "minutes": 45,
+                "quiz": [
+                  {
+                    "question": "Which evidence best demonstrates the capstone is maintainable?",
+                    "choices": [
+                      "One successful local run",
+                      "Documented deployment, tests, monitoring and recovery exercise",
+                      "A long technology list",
+                      "A diagram with no working service"
+                    ],
+                    "correct": 1,
+                    "explanation": "Operational evidence and reproducible procedures establish maintainability more directly than tool count."
+                  },
+                  {
+                    "question": "What should the final submission explicitly distinguish?",
+                    "choices": [
+                      "Implemented and verified behavior versus proposed or untested extensions",
+                      "Every planned feature from all possible bugs with a guarantee of perfection",
+                      "Only the amount of time spent reading"
+                    ],
+                    "correct": 0,
+                    "explanation": "Clear evidence boundaries make the submission credible and identify where further practice is needed."
+                  }
+                ],
+                "tasks": [
+                  "Complete the required acceptance tests and record results.",
+                  "Submit architecture, delivery and recovery evidence.",
+                  "Write an independent reflection and identify unverified extensions."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "guided-ai",
+    "area": "ai",
+    "title": "AI & Machine Learning — Foundations",
+    "description": "A structured introduction to ai & machine learning. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Define the AI problem",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Define the AI problem",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Data and evaluation",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Data and evaluation",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Model integration",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Model integration",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Language models and retrieval",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Language models and retrieval",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Safety and operations",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Safety and operations",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "AI capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "AI capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-engineering",
+    "area": "engineering",
+    "title": "Software Engineering — Foundations",
+    "description": "A structured introduction to software engineering. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Problem decomposition",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Problem decomposition",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Abstraction and composition",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Abstraction and composition",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Version control and collaboration",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Version control and collaboration",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Debugging and maintainability",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Debugging and maintainability",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Dependency and code quality",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Dependency and code quality",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Engineering capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Engineering capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-design",
+    "area": "design",
+    "title": "Planning & UI/UX Design — Foundations",
+    "description": "A structured introduction to planning & ui/ux design. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Problem and scope",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Problem and scope",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Requirements",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Requirements",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Information architecture and user flows",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Information architecture and user flows",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Wireframes and prototypes",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Wireframes and prototypes",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Design systems and handoff",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Design systems and handoff",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Design capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Design capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-testing",
+    "area": "testing",
+    "title": "Software Testing — Foundations",
+    "description": "A structured introduction to software testing. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Quality risks and test strategy",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Quality risks and test strategy",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Unit tests",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Unit tests",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Integration tests",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Integration tests",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "End-to-end tests",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "End-to-end tests",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Testing in delivery",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Testing in delivery",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Testing capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Testing capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-security",
+    "area": "security",
+    "title": "Cybersecurity & Data Security — Foundations",
+    "description": "A structured introduction to cybersecurity & data security. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Security boundaries",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Security boundaries",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Identity and sessions",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Identity and sessions",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Secure input and output",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Secure input and output",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Protect secrets and data",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Protect secrets and data",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Operational security",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Operational security",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Security capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Security capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-architecture",
+    "area": "architecture",
+    "title": "Software Architecture — Foundations",
+    "description": "A structured introduction to software architecture. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Requirements and trade-offs",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Requirements and trade-offs",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Components and layers",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Components and layers",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Service boundaries",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Service boundaries",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Distributed communication",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Distributed communication",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Scale and resilience",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Scale and resilience",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Architecture capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Architecture capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-data",
+    "area": "data",
+    "title": "Data Engineering — Foundations",
+    "description": "A structured introduction to data engineering. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Data sources and contracts",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Data sources and contracts",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Ingestion and transformations",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Ingestion and transformations",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Analytical modelling",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Analytical modelling",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Orchestration and incremental loads",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Orchestration and incremental loads",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Streaming and reliability",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Streaming and reliability",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Data engineering capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Data engineering capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  },
+  {
+    "id": "guided-professional",
+    "area": "professional",
+    "title": "Professional Development — Foundations",
+    "description": "A structured introduction to professional development. Existing introductory material is available; detailed university-style chapters are still to be developed.",
+    "level": "Foundation",
+    "status": "Introductory coursebook",
+    "parts": [
+      {
+        "title": "I · Principles",
+        "chapters": [
+          {
+            "title": "Product and outcomes",
+            "lessons": [
+              {
+                "index": 0,
+                "title": "Product and outcomes",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Plan and prioritize",
+            "lessons": [
+              {
+                "index": 1,
+                "title": "Plan and prioritize",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "II · Applied engineering",
+        "chapters": [
+          {
+            "title": "Team collaboration",
+            "lessons": [
+              {
+                "index": 2,
+                "title": "Team collaboration",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Technical documentation",
+            "lessons": [
+              {
+                "index": 3,
+                "title": "Technical documentation",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          },
+          {
+            "title": "Portfolio and career evidence",
+            "lessons": [
+              {
+                "index": 4,
+                "title": "Portfolio and career evidence",
+                "kind": "Study",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "III · Independent project",
+        "chapters": [
+          {
+            "title": "Professional capstone",
+            "lessons": [
+              {
+                "index": 5,
+                "title": "Professional capstone",
+                "kind": "Project",
+                "minutes": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "archive": []
+  }
+]

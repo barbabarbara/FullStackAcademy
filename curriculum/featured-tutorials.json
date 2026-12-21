@@ -1,0 +1,38 @@
+[
+  {
+    "id": "6-python",
+    "title": "Python",
+    "logo": "python",
+    "resource": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "id": "1-javascript",
+    "title": "JavaScript",
+    "logo": "javascript",
+    "resource": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+  },
+  {
+    "id": "1-typescript",
+    "title": "TypeScript",
+    "logo": "typescript",
+    "resource": "https://www.typescriptlang.org/docs/"
+  },
+  {
+    "id": "3-react",
+    "title": "React",
+    "logo": "react",
+    "resource": "https://react.dev/learn"
+  },
+  {
+    "id": "9-postgresql",
+    "title": "PostgreSQL",
+    "logo": "postgresql",
+    "resource": "https://www.postgresql.org/docs/"
+  },
+  {
+    "id": "7-fastapi",
+    "title": "FastAPI",
+    "logo": "fastapi",
+    "resource": "https://fastapi.tiangolo.com/tutorial/"
+  }
+]

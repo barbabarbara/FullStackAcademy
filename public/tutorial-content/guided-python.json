@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "id": "guided-python",
+    "title": "Python Software Engineering",
+    "status": "guided",
+    "description": "Learn Python as an engineering discipline: execution, contracts, program structure, testing, persistence and an independent application."
+  },
+  "lessons": [
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/001-execution-names-and-objects.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Execution, names and objects"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/002-control-flow-data-contracts-and-validation.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Control flow, data contracts and validation"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/003-functions-interfaces-and-composition.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Functions, interfaces and composition"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/004-collections-iteration-and-generators.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Collections, iteration and generators"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/005-modules-packages-and-project-boundaries.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Modules, packages and project boundaries"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/006-object-oriented-design-and-data-modelling.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Object-oriented design and data modelling"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/007-exceptions-resource-management-and-persistence.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Exceptions, resource management and persistence"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/008-automated-tests-and-debugging.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Automated tests and debugging"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/009-typing-asynchronous-work-and-concurrency-boundaries.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Typing, asynchronous work and concurrency boundaries"
+    },
+    {
+      "path": "../curriculum/tutorials/guided/guided-python/99-coursebook-lessons/010-python-application-engineering-independent-project.md",
+      "chapter": "99-coursebook-lessons",
+      "name": "Python application engineering: independent project"
+    }
+  ]
+}

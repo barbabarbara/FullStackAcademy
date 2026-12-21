@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "title": "Computer Science Foundations",
+    "category": "Foundations",
+    "topics": [
+      "Computer architecture",
+      "Operating systems",
+      "Networking",
+      "HTTP",
+      "Algorithms and data structures",
+      "Complexity"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "HTML & CSS",
+    "category": "Frontend",
+    "topics": [
+      "Semantic HTML",
+      "Modern CSS",
+      "Flexbox and Grid",
+      "Responsive design",
+      "Accessibility",
+      "UI design"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "JavaScript",
+    "category": "Frontend",
+    "topics": [
+      "Language fundamentals",
+      "Functions and objects",
+      "DOM",
+      "Events",
+      "Async programming",
+      "Modules and APIs"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "TypeScript",
+    "category": "Frontend",
+    "topics": [
+      "Static typing",
+      "Interfaces",
+      "Generics",
+      "Union types",
+      "Type narrowing",
+      "Advanced types"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Frontend Frameworks",
+    "category": "Frontend",
+    "topics": [
+      "React",
+      "React Router",
+      "Next.js",
+      "State management",
+      "Vue overview",
+      "Angular overview"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Python Programming",
+    "category": "Backend",
+    "topics": [
+      "Python fundamentals",
+      "OOP",
+      "Functional programming",
+      "Type hints",
+      "Design patterns",
+      "Advanced Python"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Database Engineering",
+    "category": "Backend",
+    "topics": [
+      "Relational modelling",
+      "PostgreSQL",
+      "SQL Server",
+      "Advanced SQL",
+      "Transactions and indexes",
+      "MongoDB and Redis"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Backend Development",
+    "category": "Backend",
+    "topics": [
+      "FastAPI",
+      "Django",
+      "Node and Express",
+      "REST APIs",
+      "GraphQL",
+      "Authentication"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Software Engineering",
+    "category": "Foundations",
+    "topics": [
+      "Git and GitHub",
+      "SOLID",
+      "Clean code",
+      "Design patterns",
+      "Architecture",
+      "Agile"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Software Testing",
+    "category": "Foundations",
+    "topics": [
+      "Unit testing",
+      "Integration testing",
+      "End-to-end testing",
+      "TDD",
+      "pytest",
+      "Vitest and Playwright"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Linux & Networking",
+    "category": "Infrastructure",
+    "topics": [
+      "Linux commands",
+      "Permissions",
+      "Bash",
+      "SSH",
+      "TCP/IP and DNS",
+      "Web servers"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "DevOps & Cloud",
+    "category": "Infrastructure",
+    "topics": [
+      "Docker",
+      "Docker Compose",
+      "GitHub Actions",
+      "AWS",
+      "Infrastructure",
+      "Kubernetes"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Web Security",
+    "category": "Infrastructure",
+    "topics": [
+      "OWASP",
+      "HTTPS and TLS",
+      "SQL injection",
+      "XSS and CSRF",
+      "OAuth and JWT",
+      "Secure development"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "AI Application Development",
+    "category": "AI",
+    "topics": [
+      "ML fundamentals",
+      "LLM APIs",
+      "Prompt engineering",
+      "Embeddings",
+      "RAG",
+      "AI evaluation"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Full-Stack Architecture",
+    "category": "Foundations",
+    "topics": [
+      "Monoliths",
+      "Microservices",
+      "Caching",
+      "Message queues",
+      "System design",
+      "Performance"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Professional Portfolio",
+    "category": "Foundations",
+    "topics": [
+      "Requirements",
+      "Frontend project",
+      "Backend project",
+      "Full-stack project",
+      "AI application",
+      "Documentation"
+    ]
+  }
+]

@@ -1,0 +1,974 @@
+{
+  "design": {
+    "exam": [
+      {
+        "q": "What makes an acceptance criterion useful?",
+        "options": [
+          "It specifies an observable condition of success.",
+          "It is a vague preference.",
+          "It is a release date only."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What is the main purpose of a wireframe?",
+        "options": [
+          "Implement database indexes.",
+          "Measure server latency.",
+          "Explore layout and information hierarchy."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "Why create a clickable prototype?",
+        "options": [
+          "Eliminate usability testing.",
+          "Validate interactions before implementation.",
+          "Replace production authentication."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "What is a design system?",
+        "options": [
+          "Reusable components, styles and design guidance.",
+          "A set of unrelated screenshots.",
+          "A deployment server."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Why test keyboard navigation?",
+        "options": [
+          "To disable accessibility.",
+          "To change the database schema.",
+          "To ensure controls can be used without a mouse."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What should a product backlog contain?",
+        "options": [
+          "Only credentials.",
+          "Prioritized work and requirements.",
+          "Only completed commits."
+        ],
+        "correct": 1
+      }
+    ],
+    "practice": [
+      {
+        "q": "When should a design be reviewed with users?",
+        "options": [
+          "Early and iteratively.",
+          "Only after production release.",
+          "Never."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What is responsive design?",
+        "options": [
+          "All screens use a fixed desktop width.",
+          "The API returns only images.",
+          "Layouts adapt to different viewport sizes."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What is a user story?",
+        "options": [
+          "A compiled executable.",
+          "A concise description of a user need and value.",
+          "A database connection string."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "data": {
+    "exam": [
+      {
+        "q": "What does ETL mean?",
+        "options": [
+          "Extract, transform, load.",
+          "Encrypt, transmit, log.",
+          "Evaluate, test, launch."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What does a fact table usually store?",
+        "options": [
+          "Only descriptive text.",
+          "Application passwords.",
+          "Measurements at a defined grain."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What is an idempotent pipeline?",
+        "options": [
+          "It never handles errors.",
+          "Repeating a run produces the same intended state.",
+          "Each retry creates duplicate records."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Why validate source data?",
+        "options": [
+          "To detect missing, invalid or duplicate records.",
+          "To remove all metadata.",
+          "To make data private automatically."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What is a dimension table used for?",
+        "options": [
+          "Executing web requests.",
+          "Storing application sessions.",
+          "Descriptive context for facts."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "Why monitor data freshness?",
+        "options": [
+          "To increase duplication.",
+          "To detect delayed or outdated data.",
+          "To replace data validation."
+        ],
+        "correct": 1
+      }
+    ],
+    "practice": [
+      {
+        "q": "What is the grain of a fact table?",
+        "options": [
+          "What one row represents.",
+          "Its column font size.",
+          "The physical server size."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Why use incremental loads?",
+        "options": [
+          "Always drop all history.",
+          "Disable data quality checks.",
+          "Process changes rather than repeatedly loading all data."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What is schema drift?",
+        "options": [
+          "A dashboard color change.",
+          "A change in the structure of source data.",
+          "A network password reset."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "frontend": {
+    "exam": [
+      {
+        "q": "Which statement about Semantic HTML is accurate?",
+        "options": [
+          "Semantic elements describe document meaning; headings and landmarks help navigation and assistive technology.",
+          "A div conveys the same semantics as every landmark."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Flexbox and Grid is accurate?",
+        "options": [
+          "Grid can only arrange one row.",
+          "Flexbox arranges items primarily along one axis; Grid defines rows and columns together."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about DOM is accurate?",
+        "options": [
+          "The DOM represents a document as nodes; querySelector finds elements and textContent safely inserts plain text.",
+          "textContent interprets HTML markup."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Async programming is accurate?",
+        "options": [
+          "await blocks every browser task.",
+          "Promises represent eventual outcomes; await suspends an async function, not the whole browser; handle rejection explicitly."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about Static typing is accurate?",
+        "options": [
+          "TypeScript checks types before execution and erases most type annotations at runtime.",
+          "TypeScript automatically validates every incoming JSON value at runtime."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about React is accurate?",
+        "options": [
+          "Changing a plain local variable always triggers a render.",
+          "React renders UI from props and state; update state without mutating existing objects."
+        ],
+        "correct": 1
+      }
+    ],
+    "practice": [
+      {
+        "q": "Which statement about Accessibility is accurate?",
+        "options": [
+          "Accessible interfaces use labels, keyboard navigation, visible focus and sufficient contrast.",
+          "Placeholder text is a sufficient accessible label in every form."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Generics is accurate?",
+        "options": [
+          "Generics require all values to be strings.",
+          "Generics preserve relationships between input and output types without using any."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about State management is accurate?",
+        "options": [
+          "All state must live in a global store.",
+          "Keep state near its consumers; lift shared state when necessary; derive rather than duplicate values."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "backend": {
+    "exam": [
+      {
+        "q": "Which statement about Python fundamentals is accurate?",
+        "options": [
+          "Python names bind objects; indentation defines blocks; lists are mutable and tuples are immutable containers.",
+          "Python requires declaring variable types before assignment."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about OOP is accurate?",
+        "options": [
+          "Classes combine state and behaviour; instances have their own attributes; composition combines objects.",
+          "All instances must share every instance attribute."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Type hints is accurate?",
+        "options": [
+          "Type hints automatically reject every incorrect argument at runtime.",
+          "Type hints communicate expected types to tools; Python does not generally enforce them automatically."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about FastAPI is accurate?",
+        "options": [
+          "Every endpoint must use a global database connection.",
+          "FastAPI maps Python functions to HTTP endpoints and validates declared request models."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about REST APIs is accurate?",
+        "options": [
+          "GET should routinely delete resources.",
+          "REST models resources with HTTP semantics; status codes and consistent representations communicate outcomes."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about Authentication is accurate?",
+        "options": [
+          "Authentication establishes identity; authorization checks permissions; passwords need salted adaptive hashes.",
+          "Base64 encoding securely hashes passwords."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "Which statement about Django is accurate?",
+        "options": [
+          "Django migrations are only CSS files.",
+          "Django includes an ORM, routing, templates and administration; migrations track schema changes."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about GraphQL is accurate?",
+        "options": [
+          "GraphQL removes the need for access control.",
+          "GraphQL lets clients request fields from a typed schema; resolvers supply data and need authorization."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about HTTP is accurate?",
+        "options": [
+          "A successful HTTP request always returns 200.",
+          "HTTP requests contain a method, target and headers; responses carry status, headers and optional content."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "databases": {
+    "exam": [
+      {
+        "q": "Which statement about Relational modelling is accurate?",
+        "options": [
+          "Relational models use keys and constraints; normalization reduces update anomalies.",
+          "Foreign keys guarantee every table has identical columns."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about PostgreSQL is accurate?",
+        "options": [
+          "PostgreSQL supports transactions, constraints and rich SQL; use EXPLAIN to inspect plans.",
+          "An index always makes every query faster."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about SQL Server is accurate?",
+        "options": [
+          "SQL Server uses T-SQL and supports views, stored procedures and execution plans.",
+          "SQL Server and PostgreSQL have identical dialects in every detail."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Advanced SQL is accurate?",
+        "options": [
+          "Joins combine rows; window functions compute across related rows without collapsing them like GROUP BY.",
+          "Window functions always reduce a result to one row per group."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Transactions and indexes is accurate?",
+        "options": [
+          "Transactions group changes atomically; isolation controls concurrency; indexes trade storage and write cost for lookup speed.",
+          "COMMIT automatically reverses changes."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about MongoDB and Redis is accurate?",
+        "options": [
+          "MongoDB stores documents; Redis provides fast key-based data structures; choose by access pattern and durability needs.",
+          "All Redis configurations guarantee permanent storage of every write."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "Which SQL clause filters rows before grouping?",
+        "options": [
+          "WHERE",
+          "ORDER BY",
+          "HAVING"
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What does a foreign key enforce?",
+        "options": [
+          "A random sort order.",
+          "Automatic encryption.",
+          "A reference to a valid related key."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What is a transaction?",
+        "options": [
+          "An untracked file.",
+          "A unit of work with consistent commit or rollback.",
+          "A CSS style rule."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "devops": {
+    "exam": [
+      {
+        "q": "Which statement about Linux commands is accurate?",
+        "options": [
+          "Linux shells run commands; paths locate files; pipes connect standard output to standard input.",
+          "A pipe permanently deletes its input file."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Permissions is accurate?",
+        "options": [
+          "Linux permissions distinguish owner, group and others; directory execute permits traversal.",
+          "Read permission alone always permits directory traversal."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about SSH is accurate?",
+        "options": [
+          "Private SSH keys should be uploaded to public repositories.",
+          "SSH authenticates encrypted remote sessions; private keys stay on the client."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about Docker is accurate?",
+        "options": [
+          "A container is always a complete virtual machine.",
+          "Docker images package filesystem layers and configuration; containers are running isolated processes."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about GitHub Actions is accurate?",
+        "options": [
+          "GitHub Actions runs workflows on events using jobs and steps; secrets should not be printed.",
+          "CI secrets belong in committed source files."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Kubernetes is accurate?",
+        "options": [
+          "Kubernetes schedules pods; deployments manage replicas; services provide stable access.",
+          "A pod always retains its local files after replacement."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "Which statement about TCP/IP and DNS is accurate?",
+        "options": [
+          "TCP provides ordered reliable streams; DNS resolves names to records including IP addresses.",
+          "DNS encrypts all application traffic by itself."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Docker Compose is accurate?",
+        "options": [
+          "Compose declares services, networks and volumes for multi-container applications.",
+          "Compose volumes disappear whenever a container stops."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about AWS is accurate?",
+        "options": [
+          "An Elastic IP grants permission to access every server port.",
+          "AWS EC2 provides virtual servers; security groups filter traffic; IAM grants permissions."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "ai": {
+    "exam": [
+      {
+        "q": "Which statement about ML fundamentals is accurate?",
+        "options": [
+          "ML learns patterns from data; split training and evaluation data to estimate generalization.",
+          "Training accuracy alone proves generalization."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about LLM APIs is accurate?",
+        "options": [
+          "LLM APIs generate probabilistic outputs; validate responses and manage token budgets and failures.",
+          "LLM output is guaranteed factual."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Prompt engineering is accurate?",
+        "options": [
+          "Prompts specify task, context and output constraints; evaluate changes against representative examples.",
+          "A longer prompt always produces a better answer."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Embeddings is accurate?",
+        "options": [
+          "Embeddings represent items as vectors; similarity measures support retrieval but do not guarantee factual equivalence.",
+          "Identical vector dimensions imply identical meaning."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about RAG is accurate?",
+        "options": [
+          "RAG retrieves relevant evidence and supplies it to a generator; measure retrieval and answer quality separately.",
+          "RAG guarantees that every generated claim is true."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about AI evaluation is accurate?",
+        "options": [
+          "AI evaluation uses representative test cases, explicit metrics and error analysis; track cost and latency too.",
+          "A single successful demo proves reliability."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "Why separate training and evaluation data?",
+        "options": [
+          "To estimate performance on unseen data.",
+          "To train twice on the same test data.",
+          "To avoid measuring results."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What is a hallucination in an LLM?",
+        "options": [
+          "A guaranteed fact.",
+          "A database index.",
+          "A plausible but unsupported or incorrect output."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What should an AI API key be treated as?",
+        "options": [
+          "A tutorial title.",
+          "A secret held server-side.",
+          "Public browser text."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "engineering": {
+    "exam": [
+      {
+        "q": "Which statement about Computer architecture is accurate?",
+        "options": [
+          "CPU executes instructions using registers and caches; RAM holds active data and storage persists it.",
+          "RAM and disk are interchangeable."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Algorithms and data structures is accurate?",
+        "options": [
+          "Binary search works on unsorted input.",
+          "Arrays provide indexed access; hash tables support expected constant-time lookup; binary search needs sorted input."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about Git and GitHub is accurate?",
+        "options": [
+          "Git records snapshots in commits; branches are movable references; remotes synchronize repositories.",
+          "git commit automatically pushes to GitHub."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about SOLID is accurate?",
+        "options": [
+          "SOLID principles guide cohesive responsibilities, substitutable abstractions and dependency direction.",
+          "SOLID requires a separate class for every line of code."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Clean code is accurate?",
+        "options": [
+          "Readable code uses meaningful names, small cohesive functions and explicit error handling.",
+          "Shorter code is always more readable."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Design patterns is accurate?",
+        "options": [
+          "Patterns such as Adapter and Observer address recurring integration and notification problems.",
+          "Patterns are mandatory syntax rules."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "Which statement about Complexity is accurate?",
+        "options": [
+          "Big O measures exact elapsed seconds.",
+          "Big O describes growth as input increases; sequential loops add costs and nested loops may multiply them."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about Architecture is accurate?",
+        "options": [
+          "Architecture is only the visual layout of a website.",
+          "Architecture defines boundaries, dependencies and trade-offs; modules should expose clear contracts."
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Which statement about Agile is accurate?",
+        "options": [
+          "Agile prohibits planning and documentation.",
+          "Agile development delivers increments, gathers feedback and adapts priorities."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "testing": {
+    "exam": [
+      {
+        "q": "Which statement about Unit testing is accurate?",
+        "options": [
+          "Unit tests check small behaviours with controlled dependencies and clear assertions.",
+          "A test without assertions always verifies correctness."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Integration testing is accurate?",
+        "options": [
+          "Integration tests check collaborating components such as API and database.",
+          "Mocking every dependency verifies real database integration."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about End-to-end testing is accurate?",
+        "options": [
+          "End-to-end tests exercise user workflows through the running application.",
+          "End-to-end tests only inspect individual helper functions."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about TDD is accurate?",
+        "options": [
+          "TDD cycles through a failing test, minimal passing code and refactoring.",
+          "TDD requires writing all production code before tests."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about pytest is accurate?",
+        "options": [
+          "pytest discovers tests, supports fixtures and parameterization, and reports assertion failures.",
+          "Fixtures must always be global mutable variables."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Vitest and Playwright is accurate?",
+        "options": [
+          "Vitest tests JavaScript units; Playwright drives real browser workflows.",
+          "Playwright is a Python database ORM."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "What makes a test deterministic?",
+        "options": [
+          "Same inputs and conditions yield the same result.",
+          "It relies on random external state.",
+          "It has no assertions."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What is a regression test?",
+        "options": [
+          "A deployment credential.",
+          "A UI color choice.",
+          "A test that catches a previously fixed failure."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "Why isolate unit tests?",
+        "options": [
+          "To increase flakiness.",
+          "To test behavior without unrelated dependencies.",
+          "To disable assertions."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "security": {
+    "exam": [
+      {
+        "q": "Which statement about OWASP is accurate?",
+        "options": [
+          "OWASP identifies common web application risks; use threat modelling and verification to prioritize controls.",
+          "Passing one scanner guarantees complete security."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about HTTPS and TLS is accurate?",
+        "options": [
+          "TLS authenticates endpoints using certificates and protects data in transit.",
+          "HTTPS automatically encrypts every database backup."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about SQL injection is accurate?",
+        "options": [
+          "SQL injection occurs when untrusted input changes query structure; parameterized queries separate values from SQL.",
+          "Escaping only spaces prevents SQL injection."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about XSS and CSRF is accurate?",
+        "options": [
+          "XSS executes untrusted script in a browser; CSRF abuses authenticated requests; use context-aware output handling and CSRF controls.",
+          "CORS alone prevents every CSRF attack."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about OAuth and JWT is accurate?",
+        "options": [
+          "OAuth delegates authorization; JWT is a token format that may be signed; validate issuer, audience and expiry.",
+          "Every JWT is encrypted by default."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Secure development is accurate?",
+        "options": [
+          "Secure development uses least privilege, dependency updates, secret management and review.",
+          "Security can safely be postponed until after public deployment."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "Where should API secrets be stored?",
+        "options": [
+          "In protected server-side configuration.",
+          "In public JavaScript.",
+          "In URLs shared with everyone."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What does least privilege mean?",
+        "options": [
+          "Grant all users administrator access.",
+          "Disable authorization.",
+          "Grant only the permissions needed."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What is input validation for?",
+        "options": [
+          "Store plaintext passwords.",
+          "Reject data that violates expected constraints.",
+          "Replace authentication."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "architecture": {
+    "exam": [
+      {
+        "q": "Which statement about Monoliths is accurate?",
+        "options": [
+          "A monolith deploys application modules together; modular boundaries can still be strong.",
+          "A monolith cannot have internal modules."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Microservices is accurate?",
+        "options": [
+          "Microservices deploy independently but add network failures, coordination and operational complexity.",
+          "Microservices eliminate distributed-system failures."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Caching is accurate?",
+        "options": [
+          "Caching reuses expensive results; TTL and invalidation manage staleness.",
+          "Cached data is always current."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Message queues is accurate?",
+        "options": [
+          "Queues decouple producers and consumers; retries require idempotent handling and failure policies.",
+          "Every queue guarantees exactly-once processing by default."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about System design is accurate?",
+        "options": [
+          "System design starts with requirements, workload and constraints; compare alternatives and failure modes.",
+          "Choose technologies before understanding requirements."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Performance is accurate?",
+        "options": [
+          "Performance work begins with measurement; profile bottlenecks and track latency distributions and throughput.",
+          "Average latency reveals every slow request."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "Why use a cache?",
+        "options": [
+          "Reduce repeated expensive work with a freshness policy.",
+          "Avoid all persistence.",
+          "Guarantee zero failures."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "What is coupling?",
+        "options": [
+          "The number of CSS colors.",
+          "A database password.",
+          "The degree of dependency between components."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What is observability?",
+        "options": [
+          "Remove monitoring.",
+          "Understand system behavior using signals such as logs and metrics.",
+          "Hide production failures."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "professional": {
+    "exam": [
+      {
+        "q": "Which statement about Requirements is accurate?",
+        "options": [
+          "Requirements describe stakeholder needs and acceptance criteria; distinguish functional and quality requirements.",
+          "Requirements should only list programming languages."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Frontend project is accurate?",
+        "options": [
+          "A frontend portfolio project should demonstrate accessible UI, state, responsive layouts and tests.",
+          "A screenshot alone proves all interactive behaviour."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Backend project is accurate?",
+        "options": [
+          "A backend portfolio project should demonstrate API contracts, validation, persistence and authorization.",
+          "Returning HTTP 200 for every failure is good API design."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Full-stack project is accurate?",
+        "options": [
+          "A full-stack project integrates UI, API and database with reproducible setup and end-to-end workflows.",
+          "A frontend mock alone demonstrates database persistence."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about AI application is accurate?",
+        "options": [
+          "An AI portfolio project should define a measurable task, evaluate outputs and document limitations.",
+          "A chatbot demo needs no evaluation."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which statement about Documentation is accurate?",
+        "options": [
+          "Documentation explains setup, architecture, usage, decisions and known limitations; keep it synchronized with code.",
+          "Documentation should omit all known limitations."
+        ],
+        "correct": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "What should a portfolio README explain?",
+        "options": [
+          "Purpose, setup, design decisions and usage.",
+          "Only the repository name.",
+          "Private access tokens."
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Why conduct code reviews?",
+        "options": [
+          "Avoid testing.",
+          "Remove accountability.",
+          "Improve quality and share knowledge."
+        ],
+        "correct": 2
+      },
+      {
+        "q": "What is an evidence-based project claim?",
+        "options": [
+          "An unsupported promise.",
+          "A claim supported by reproducible work or results.",
+          "An invented metric."
+        ],
+        "correct": 1
+      }
+    ]
+  }
+}

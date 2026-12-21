@@ -1,0 +1,1 @@
+{"body":"# CI CD integration\n\nDocker packages applications and dependencies into container images. Containers run isolated processes from those images.\n\nLearning objective: explain ci cd integration in the context of Docker and apply it in an appropriate example.\n\nStatus: Planned outline — not a completed lesson.\n"}

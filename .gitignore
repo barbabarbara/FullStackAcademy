@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.astro/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Temporary backups
+*.backup
+
+# IDE
+.idea/
+.vscode/
+.fallow
+
+venv
+.venv/
+node_modules

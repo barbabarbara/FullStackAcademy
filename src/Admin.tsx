@@ -1,0 +1,8 @@
+import React, {useEffect,useState} from 'react';
+import {db} from './db';
+type Member={user_id:string,email:string,status:string,role:string,verified:boolean};
+export default function Admin(){const [members,M]=useState<Member[]>([]),[error,E]=useState(''),[busy,B]=useState(false),[filter,F]=useState('all');
+async function load(){if(!db)return;const {data,error}=await db.rpc('academy_list_members');if(error){M([]);E(error.message)}else M(data||[])}
+useEffect(()=>{void load()},[]);
+async function change(id:string,status:string){if(!db||!confirm('Change membership to '+status+'?'))return;B(true);E('');try{const {error}=await db.rpc('academy_set_status',{target_id:id,new_status:status});if(error)throw error;await load()}catch(e){E((e as Error).message)}finally{B(false)}}
+return <section className="panel"><h1>Member administration</h1><p>Only verified applicants can be approved. Owner actions require 2FA.</p><label>Filter <select value={filter} onChange={e=>F(e.target.value)}>{['all','pending','approved','rejected','suspended'].map(s=><option key={s}>{s}</option>)}</select></label><button onClick={()=>void load()}>Refresh</button><p role="alert">{error}</p>{members.filter(m=>filter==='all'||m.status===filter).map(m=><article className="panel" key={m.user_id}><h3>{m.email}</h3><p>{m.role} · {m.status} · {m.verified?'Email verified':'Email unverified'}</p>{m.role==='member'&&['approved','rejected','suspended','pending'].filter(s=>s!==m.status).map(s=><button key={s} disabled={busy||(s==='approved'&&!m.verified)} onClick={()=>void change(m.user_id,s)}>{s==='approved'?'Approve':s==='rejected'?'Reject':s==='suspended'?'Suspend':'Return to pending'}</button>)}</article>)}</section>}

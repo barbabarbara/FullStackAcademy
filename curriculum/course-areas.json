@@ -1,0 +1,194 @@
+[
+  {
+    "id": "frontend",
+    "title": "Frontend Development",
+    "groups": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "extra": [
+      "TypeScript"
+    ],
+    "icon": "monitor",
+    "description": "HTML · CSS · JavaScript · React",
+    "guideId": "guided-frontend"
+  },
+  {
+    "id": "backend",
+    "title": "Backend Development",
+    "groups": [
+      6,
+      7,
+      8,
+      12
+    ],
+    "extra": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "C#",
+      "Go",
+      "Ruby",
+      "PHP"
+    ],
+    "icon": "server",
+    "description": "Python · FastAPI · Django",
+    "guideId": "guided-backend"
+  },
+  {
+    "id": "databases",
+    "title": "Database Engineering",
+    "groups": [
+      9,
+      10,
+      12
+    ],
+    "extra": [
+      "T-SQL",
+      "Supabase"
+    ],
+    "icon": "database",
+    "description": "SQL · PostgreSQL · Data modelling",
+    "guideId": "guided-databases"
+  },
+  {
+    "id": "devops",
+    "title": "DevOps & Cloud",
+    "groups": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      25
+    ],
+    "extra": [
+      "Bash"
+    ],
+    "icon": "cloud",
+    "description": "Linux · Docker · CI/CD",
+    "guideId": "guided-devops"
+  },
+  {
+    "id": "ai",
+    "title": "AI & Machine Learning",
+    "groups": [
+      26,
+      27,
+      28
+    ],
+    "extra": [
+      "Python",
+      "R"
+    ],
+    "icon": "brain",
+    "description": "Python · ML · LLMs",
+    "guideId": "guided-ai"
+  },
+  {
+    "id": "engineering",
+    "title": "Software Engineering",
+    "groups": [
+      5,
+      16,
+      29,
+      30
+    ],
+    "extra": [],
+    "icon": "code",
+    "description": "Foundations · Git · Clean code",
+    "guideId": "guided-engineering"
+  },
+  {
+    "id": "design",
+    "title": "Planning & UI/UX Design",
+    "groups": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "extra": [
+      "Figma",
+      "Penpot"
+    ],
+    "icon": "design",
+    "description": "Requirements · Prototyping · Design",
+    "guideId": "guided-design"
+  },
+  {
+    "id": "testing",
+    "title": "Software Testing",
+    "groups": [
+      21,
+      22
+    ],
+    "extra": [],
+    "icon": "check",
+    "description": "Unit · Integration · End-to-end",
+    "guideId": "guided-testing"
+  },
+  {
+    "id": "security",
+    "title": "Cybersecurity & Data Security",
+    "groups": [
+      13,
+      14,
+      15
+    ],
+    "extra": [
+      "Row level security",
+      "Password hashing"
+    ],
+    "icon": "shield",
+    "description": "Authentication · Privacy · Security",
+    "guideId": "guided-security"
+  },
+  {
+    "id": "architecture",
+    "title": "Software Architecture",
+    "groups": [
+      23,
+      24,
+      37
+    ],
+    "extra": [],
+    "icon": "layers",
+    "description": "System design · Distributed systems",
+    "guideId": "guided-architecture"
+  },
+  {
+    "id": "data",
+    "title": "Data Engineering",
+    "groups": [
+      11,
+      26
+    ],
+    "extra": [
+      "Python",
+      "SQL"
+    ],
+    "icon": "database",
+    "description": "ETL · Warehousing · Pipelines",
+    "guideId": "guided-data"
+  },
+  {
+    "id": "professional",
+    "title": "Professional Development",
+    "groups": [
+      29,
+      38,
+      39,
+      40
+    ],
+    "extra": [],
+    "icon": "briefcase",
+    "description": "Product management · Documentation · Portfolio",
+    "guideId": "guided-professional"
+  }
+]

@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+const groups=JSON.parse(readFileSync(new URL('../curriculum/tutorials.json',import.meta.url)));
+test('40 categories and 500+ unique planned topics',()=>{assert.equal(groups.length,40);const topics=groups.flatMap(g=>g.topics);assert.ok(topics.length>=500);assert.equal(new Set(topics.map(t=>t.id)).size,topics.length);for(const t of topics){assert.ok(t.title);if(t.resource)assert.equal(new URL(t.resource).protocol,'https:');}});
+const library=JSON.parse(readFileSync(new URL('../curriculum/library.json',import.meta.url)));
+test('library navigation covers all categories and references valid entries',()=>{const titles=new Set(groups.flatMap(g=>g.topics.map(t=>t.title)));assert.equal(new Set(library.subjects.flatMap(s=>s.groups)).size,40);for(const s of library.subjects){for(const id of s.groups)assert.ok(groups.some(g=>g.id===id));for(const name of s.extra)assert.ok(titles.has(name));}for(const name of [...library.languages,...library.featured])assert.ok(titles.has(name));});

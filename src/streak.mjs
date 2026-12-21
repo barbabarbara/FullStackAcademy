@@ -1,0 +1,2 @@
+export function stockholmDay(now=new Date()){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);return ['year','month','day'].map(k=>p.find(x=>x.type===k).value).join('-')}
+export function studyStreak(days,today=stockholmDay()){const set=new Set(days);let d=new Date(today+'T00:00:00Z');const key=()=>d.toISOString().slice(0,10);const prev=()=>d.setUTCDate(d.getUTCDate()-1);if(!set.has(key()))prev();let n=0;while(set.has(key())){n++;prev()}return n}

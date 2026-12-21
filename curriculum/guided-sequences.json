@@ -1,0 +1,103 @@
+{
+  "frontend": [
+    "The web request and document",
+    "Layout and visual systems",
+    "JavaScript and interaction",
+    "Type-safe components",
+    "Quality and performance",
+    "Frontend capstone"
+  ],
+  "backend": [
+    "Server and request lifecycle",
+    "Data contracts",
+    "Persistence and transactions",
+    "Identity and access",
+    "Reliability and background work",
+    "Backend capstone"
+  ],
+  "databases": [
+    "Model the domain",
+    "Query relational data",
+    "Transactions and correctness",
+    "Indexes and performance",
+    "Beyond relational storage",
+    "Database capstone"
+  ],
+  "devops": [
+    "From local code to production",
+    "Repeatable infrastructure",
+    "Running and scaling applications",
+    "Versioning, builds and tests",
+    "Continuous delivery",
+    "Environments and team boundaries",
+    "Networking for deployed applications",
+    "Security across the delivery lifecycle",
+    "Data services and recovery",
+    "Monitoring and incident response",
+    "Modern delivery and capstone"
+  ],
+  "ai": [
+    "Define the AI problem",
+    "Data and evaluation",
+    "Model integration",
+    "Language models and retrieval",
+    "Safety and operations",
+    "AI capstone"
+  ],
+  "engineering": [
+    "Problem decomposition",
+    "Abstraction and composition",
+    "Version control and collaboration",
+    "Debugging and maintainability",
+    "Dependency and code quality",
+    "Engineering capstone"
+  ],
+  "design": [
+    "Problem and scope",
+    "Requirements",
+    "Information architecture and user flows",
+    "Wireframes and prototypes",
+    "Design systems and handoff",
+    "Design capstone"
+  ],
+  "testing": [
+    "Quality risks and test strategy",
+    "Unit tests",
+    "Integration tests",
+    "End-to-end tests",
+    "Testing in delivery",
+    "Testing capstone"
+  ],
+  "security": [
+    "Security boundaries",
+    "Identity and sessions",
+    "Secure input and output",
+    "Protect secrets and data",
+    "Operational security",
+    "Security capstone"
+  ],
+  "architecture": [
+    "Requirements and trade-offs",
+    "Components and layers",
+    "Service boundaries",
+    "Distributed communication",
+    "Scale and resilience",
+    "Architecture capstone"
+  ],
+  "data": [
+    "Data sources and contracts",
+    "Ingestion and transformations",
+    "Analytical modelling",
+    "Orchestration and incremental loads",
+    "Streaming and reliability",
+    "Data engineering capstone"
+  ],
+  "professional": [
+    "Product and outcomes",
+    "Plan and prioritize",
+    "Team collaboration",
+    "Technical documentation",
+    "Portfolio and career evidence",
+    "Professional capstone"
+  ]
+}

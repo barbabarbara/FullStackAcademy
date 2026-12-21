@@ -1,0 +1,2552 @@
+[
+  {
+    "id": 1,
+    "title": "Web foundations",
+    "topics": [
+      {
+        "id": "1-html",
+        "title": "HTML",
+        "logo": "html5",
+        "resource": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+      },
+      {
+        "id": "1-css",
+        "title": "CSS",
+        "logo": "css3",
+        "resource": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+      },
+      {
+        "id": "1-javascript",
+        "title": "JavaScript",
+        "logo": "javascript",
+        "resource": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+      },
+      {
+        "id": "1-typescript",
+        "title": "TypeScript",
+        "logo": "typescript",
+        "resource": "https://www.typescriptlang.org/docs/"
+      },
+      {
+        "id": "1-http",
+        "title": "HTTP"
+      },
+      {
+        "id": "1-urls",
+        "title": "URLs"
+      },
+      {
+        "id": "1-dns",
+        "title": "DNS"
+      },
+      {
+        "id": "1-browser-rendering",
+        "title": "Browser rendering"
+      },
+      {
+        "id": "1-dom",
+        "title": "DOM"
+      },
+      {
+        "id": "1-web-standards",
+        "title": "Web standards"
+      },
+      {
+        "id": "1-semantic-html",
+        "title": "Semantic HTML"
+      },
+      {
+        "id": "1-forms",
+        "title": "Forms"
+      },
+      {
+        "id": "1-responsive-design",
+        "title": "Responsive design"
+      },
+      {
+        "id": "guided-frontend",
+        "title": "Frontend Development Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "CSS & styling",
+    "topics": [
+      {
+        "id": "2-flexbox",
+        "title": "Flexbox"
+      },
+      {
+        "id": "2-css-grid",
+        "title": "CSS Grid"
+      },
+      {
+        "id": "2-sass",
+        "title": "Sass",
+        "logo": "sass"
+      },
+      {
+        "id": "2-tailwind-css",
+        "title": "Tailwind CSS",
+        "logo": "tailwindcss"
+      },
+      {
+        "id": "2-bootstrap",
+        "title": "Bootstrap",
+        "logo": "bootstrap"
+      },
+      {
+        "id": "2-css-variables",
+        "title": "CSS variables"
+      },
+      {
+        "id": "2-animations",
+        "title": "Animations"
+      },
+      {
+        "id": "2-container-queries",
+        "title": "Container queries"
+      },
+      {
+        "id": "2-css-architecture",
+        "title": "CSS architecture"
+      },
+      {
+        "id": "2-css-modules",
+        "title": "CSS modules"
+      },
+      {
+        "id": "2-postcss",
+        "title": "PostCSS"
+      },
+      {
+        "id": "2-media-queries",
+        "title": "Media queries"
+      },
+      {
+        "id": "2-css-specificity",
+        "title": "CSS specificity"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Frontend frameworks",
+    "topics": [
+      {
+        "id": "3-react",
+        "title": "React",
+        "logo": "react",
+        "resource": "https://react.dev/learn"
+      },
+      {
+        "id": "3-next-js",
+        "title": "Next.js",
+        "logo": "nextjs"
+      },
+      {
+        "id": "3-astro",
+        "title": "Astro",
+        "logo": "astro"
+      },
+      {
+        "id": "3-vue",
+        "title": "Vue",
+        "logo": "vuejs"
+      },
+      {
+        "id": "3-nuxt",
+        "title": "Nuxt"
+      },
+      {
+        "id": "3-angular",
+        "title": "Angular",
+        "logo": "angular"
+      },
+      {
+        "id": "3-svelte",
+        "title": "Svelte",
+        "logo": "svelte"
+      },
+      {
+        "id": "3-sveltekit",
+        "title": "SvelteKit"
+      },
+      {
+        "id": "3-jsx",
+        "title": "JSX"
+      },
+      {
+        "id": "3-react-hooks",
+        "title": "React hooks"
+      },
+      {
+        "id": "3-state-management",
+        "title": "State management"
+      },
+      {
+        "id": "3-routing",
+        "title": "Routing"
+      },
+      {
+        "id": "3-server-components",
+        "title": "Server components"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Frontend tooling",
+    "topics": [
+      {
+        "id": "4-vite",
+        "title": "Vite",
+        "logo": "vitejs"
+      },
+      {
+        "id": "4-npm",
+        "title": "npm",
+        "logo": "npm"
+      },
+      {
+        "id": "4-pnpm",
+        "title": "pnpm"
+      },
+      {
+        "id": "4-yarn",
+        "title": "Yarn"
+      },
+      {
+        "id": "4-eslint",
+        "title": "ESLint"
+      },
+      {
+        "id": "4-prettier",
+        "title": "Prettier"
+      },
+      {
+        "id": "4-babel",
+        "title": "Babel"
+      },
+      {
+        "id": "4-webpack",
+        "title": "Webpack"
+      },
+      {
+        "id": "4-rollup",
+        "title": "Rollup"
+      },
+      {
+        "id": "4-browser-devtools",
+        "title": "Browser DevTools"
+      },
+      {
+        "id": "4-chrome-lighthouse",
+        "title": "Chrome Lighthouse"
+      },
+      {
+        "id": "4-package-management",
+        "title": "Package management"
+      },
+      {
+        "id": "4-source-maps",
+        "title": "Source maps"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Programming foundations",
+    "topics": [
+      {
+        "id": "5-algorithms",
+        "title": "Algorithms"
+      },
+      {
+        "id": "5-data-structures",
+        "title": "Data structures"
+      },
+      {
+        "id": "5-big-o",
+        "title": "Big O"
+      },
+      {
+        "id": "5-recursion",
+        "title": "Recursion"
+      },
+      {
+        "id": "5-oop",
+        "title": "OOP"
+      },
+      {
+        "id": "5-functional-programming",
+        "title": "Functional programming"
+      },
+      {
+        "id": "5-exceptions",
+        "title": "Exceptions"
+      },
+      {
+        "id": "5-debugging",
+        "title": "Debugging"
+      },
+      {
+        "id": "5-memory-management",
+        "title": "Memory management"
+      },
+      {
+        "id": "5-concurrency",
+        "title": "Concurrency"
+      },
+      {
+        "id": "5-asynchronous-programming",
+        "title": "Asynchronous programming"
+      },
+      {
+        "id": "5-problem-solving",
+        "title": "Problem solving"
+      },
+      {
+        "id": "5-design-patterns",
+        "title": "Design patterns"
+      },
+      {
+        "id": "5-language-0",
+        "title": "C",
+        "logo": "c"
+      },
+      {
+        "id": "5-language-1",
+        "title": "C#",
+        "logo": "csharp"
+      },
+      {
+        "id": "5-language-2",
+        "title": "C++",
+        "logo": "cplusplus"
+      },
+      {
+        "id": "5-language-3",
+        "title": "Dart",
+        "logo": "dart"
+      },
+      {
+        "id": "5-language-4",
+        "title": "Go",
+        "logo": "go"
+      },
+      {
+        "id": "5-language-5",
+        "title": "Kotlin",
+        "logo": "kotlin"
+      },
+      {
+        "id": "5-language-6",
+        "title": "PowerShell",
+        "logo": "powershell"
+      },
+      {
+        "id": "5-language-7",
+        "title": "R",
+        "logo": "r"
+      },
+      {
+        "id": "5-language-8",
+        "title": "Ruby",
+        "logo": "ruby"
+      },
+      {
+        "id": "5-language-9",
+        "title": "Rust",
+        "logo": "rust"
+      },
+      {
+        "id": "5-language-10",
+        "title": "Swift",
+        "logo": "swift"
+      },
+      {
+        "id": "5-language-11",
+        "title": "T-SQL"
+      },
+      {
+        "id": "guided-engineering",
+        "title": "Software Engineering Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Python",
+    "topics": [
+      {
+        "id": "6-python",
+        "title": "Python",
+        "logo": "python",
+        "resource": "https://docs.python.org/3/tutorial/"
+      },
+      {
+        "id": "6-virtual-environments",
+        "title": "Virtual environments"
+      },
+      {
+        "id": "6-pip",
+        "title": "pip"
+      },
+      {
+        "id": "6-poetry",
+        "title": "Poetry"
+      },
+      {
+        "id": "6-uv",
+        "title": "uv"
+      },
+      {
+        "id": "6-type-hints",
+        "title": "Type hints"
+      },
+      {
+        "id": "6-dataclasses",
+        "title": "Dataclasses"
+      },
+      {
+        "id": "6-generators",
+        "title": "Generators"
+      },
+      {
+        "id": "6-decorators",
+        "title": "Decorators"
+      },
+      {
+        "id": "6-context-managers",
+        "title": "Context managers"
+      },
+      {
+        "id": "6-asyncio",
+        "title": "Asyncio"
+      },
+      {
+        "id": "6-pydantic",
+        "title": "Pydantic"
+      },
+      {
+        "id": "6-python-packaging",
+        "title": "Python packaging"
+      },
+      {
+        "id": "guided-python",
+        "title": "Python Software Engineering",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Backend frameworks",
+    "topics": [
+      {
+        "id": "7-fastapi",
+        "title": "FastAPI",
+        "logo": "fastapi",
+        "resource": "https://fastapi.tiangolo.com/tutorial/"
+      },
+      {
+        "id": "7-django",
+        "title": "Django",
+        "logo": "django"
+      },
+      {
+        "id": "7-flask",
+        "title": "Flask",
+        "logo": "flask"
+      },
+      {
+        "id": "7-node-js",
+        "title": "Node.js",
+        "logo": "nodejs"
+      },
+      {
+        "id": "7-express",
+        "title": "Express",
+        "logo": "express"
+      },
+      {
+        "id": "7-nestjs",
+        "title": "NestJS"
+      },
+      {
+        "id": "7-php",
+        "title": "PHP",
+        "logo": "php"
+      },
+      {
+        "id": "7-laravel",
+        "title": "Laravel",
+        "logo": "laravel"
+      },
+      {
+        "id": "7-asp-net-core",
+        "title": "ASP.NET Core"
+      },
+      {
+        "id": "7-middleware",
+        "title": "Middleware"
+      },
+      {
+        "id": "7-background-jobs",
+        "title": "Background jobs"
+      },
+      {
+        "id": "7-web-servers",
+        "title": "Web servers"
+      },
+      {
+        "id": "7-gunicorn",
+        "title": "Gunicorn"
+      },
+      {
+        "id": "guided-backend",
+        "title": "Backend Development Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "API engineering",
+    "topics": [
+      {
+        "id": "8-rest",
+        "title": "REST"
+      },
+      {
+        "id": "8-graphql",
+        "title": "GraphQL"
+      },
+      {
+        "id": "8-openapi",
+        "title": "OpenAPI"
+      },
+      {
+        "id": "8-swagger",
+        "title": "Swagger"
+      },
+      {
+        "id": "8-json",
+        "title": "JSON"
+      },
+      {
+        "id": "8-xml",
+        "title": "XML"
+      },
+      {
+        "id": "8-websockets",
+        "title": "WebSockets"
+      },
+      {
+        "id": "8-server-sent-events",
+        "title": "Server-sent events"
+      },
+      {
+        "id": "8-grpc",
+        "title": "gRPC"
+      },
+      {
+        "id": "8-pagination",
+        "title": "Pagination"
+      },
+      {
+        "id": "8-api-versioning",
+        "title": "API versioning"
+      },
+      {
+        "id": "8-rate-limiting",
+        "title": "Rate limiting"
+      },
+      {
+        "id": "8-webhooks",
+        "title": "Webhooks"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Relational databases",
+    "topics": [
+      {
+        "id": "9-sql",
+        "title": "SQL"
+      },
+      {
+        "id": "9-postgresql",
+        "title": "PostgreSQL",
+        "logo": "postgresql",
+        "resource": "https://www.postgresql.org/docs/"
+      },
+      {
+        "id": "9-sql-server",
+        "title": "SQL Server",
+        "logo": "microsoftsqlserver"
+      },
+      {
+        "id": "9-mysql",
+        "title": "MySQL",
+        "logo": "mysql"
+      },
+      {
+        "id": "9-sqlite",
+        "title": "SQLite",
+        "logo": "sqlite"
+      },
+      {
+        "id": "9-joins",
+        "title": "Joins"
+      },
+      {
+        "id": "9-indexes",
+        "title": "Indexes"
+      },
+      {
+        "id": "9-transactions",
+        "title": "Transactions"
+      },
+      {
+        "id": "9-views",
+        "title": "Views"
+      },
+      {
+        "id": "9-stored-procedures",
+        "title": "Stored procedures"
+      },
+      {
+        "id": "9-window-functions",
+        "title": "Window functions"
+      },
+      {
+        "id": "9-query-optimization",
+        "title": "Query optimization"
+      },
+      {
+        "id": "9-normalization",
+        "title": "Normalization"
+      },
+      {
+        "id": "guided-databases",
+        "title": "Database Engineering Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "NoSQL & caching",
+    "topics": [
+      {
+        "id": "10-mongodb",
+        "title": "MongoDB",
+        "logo": "mongodb"
+      },
+      {
+        "id": "10-redis",
+        "title": "Redis",
+        "logo": "redis"
+      },
+      {
+        "id": "10-document-databases",
+        "title": "Document databases"
+      },
+      {
+        "id": "10-key-value-stores",
+        "title": "Key-value stores"
+      },
+      {
+        "id": "10-cache-invalidation",
+        "title": "Cache invalidation"
+      },
+      {
+        "id": "10-ttl",
+        "title": "TTL"
+      },
+      {
+        "id": "10-cache-aside",
+        "title": "Cache aside"
+      },
+      {
+        "id": "10-distributed-caching",
+        "title": "Distributed caching"
+      },
+      {
+        "id": "10-elasticsearch",
+        "title": "Elasticsearch"
+      },
+      {
+        "id": "10-opensearch",
+        "title": "OpenSearch"
+      },
+      {
+        "id": "10-vector-databases",
+        "title": "Vector databases"
+      },
+      {
+        "id": "10-dynamodb",
+        "title": "DynamoDB"
+      },
+      {
+        "id": "10-firestore",
+        "title": "Firestore"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Data engineering",
+    "topics": [
+      {
+        "id": "11-etl",
+        "title": "ETL"
+      },
+      {
+        "id": "11-elt",
+        "title": "ELT"
+      },
+      {
+        "id": "11-data-warehouses",
+        "title": "Data warehouses"
+      },
+      {
+        "id": "11-dimensional-modelling",
+        "title": "Dimensional modelling"
+      },
+      {
+        "id": "11-star-schema",
+        "title": "Star schema"
+      },
+      {
+        "id": "11-data-pipelines",
+        "title": "Data pipelines"
+      },
+      {
+        "id": "11-apache-airflow",
+        "title": "Apache Airflow"
+      },
+      {
+        "id": "11-dbt",
+        "title": "dbt"
+      },
+      {
+        "id": "11-apache-kafka",
+        "title": "Apache Kafka"
+      },
+      {
+        "id": "11-data-quality",
+        "title": "Data quality"
+      },
+      {
+        "id": "11-data-lineage",
+        "title": "Data lineage"
+      },
+      {
+        "id": "11-ssis",
+        "title": "SSIS"
+      },
+      {
+        "id": "11-data-lakes",
+        "title": "Data lakes"
+      },
+      {
+        "id": "guided-data",
+        "title": "Data Engineering Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "ORM & persistence",
+    "topics": [
+      {
+        "id": "12-sqlalchemy",
+        "title": "SQLAlchemy",
+        "logo": "sqlalchemy"
+      },
+      {
+        "id": "12-alembic",
+        "title": "Alembic"
+      },
+      {
+        "id": "12-prisma",
+        "title": "Prisma",
+        "logo": "prisma"
+      },
+      {
+        "id": "12-drizzle",
+        "title": "Drizzle"
+      },
+      {
+        "id": "12-django-orm",
+        "title": "Django ORM"
+      },
+      {
+        "id": "12-entity-framework-core",
+        "title": "Entity Framework Core"
+      },
+      {
+        "id": "12-migrations",
+        "title": "Migrations"
+      },
+      {
+        "id": "12-connection-pooling",
+        "title": "Connection pooling"
+      },
+      {
+        "id": "12-repository-pattern",
+        "title": "Repository pattern"
+      },
+      {
+        "id": "12-unit-of-work",
+        "title": "Unit of work"
+      },
+      {
+        "id": "12-optimistic-locking",
+        "title": "Optimistic locking"
+      },
+      {
+        "id": "12-seed-data",
+        "title": "Seed data"
+      },
+      {
+        "id": "12-n-1-queries",
+        "title": "N+1 queries"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Authentication & authorization",
+    "topics": [
+      {
+        "id": "13-supabase",
+        "title": "Supabase",
+        "logo": "supabase",
+        "resource": "https://supabase.com/docs"
+      },
+      {
+        "id": "13-firebase",
+        "title": "Firebase",
+        "logo": "firebase"
+      },
+      {
+        "id": "13-oauth-2-0",
+        "title": "OAuth 2.0"
+      },
+      {
+        "id": "13-openid-connect",
+        "title": "OpenID Connect"
+      },
+      {
+        "id": "13-jwt",
+        "title": "JWT"
+      },
+      {
+        "id": "13-sessions",
+        "title": "Sessions"
+      },
+      {
+        "id": "13-cookies",
+        "title": "Cookies"
+      },
+      {
+        "id": "13-mfa",
+        "title": "MFA"
+      },
+      {
+        "id": "13-passkeys",
+        "title": "Passkeys"
+      },
+      {
+        "id": "13-rbac",
+        "title": "RBAC"
+      },
+      {
+        "id": "13-abac",
+        "title": "ABAC"
+      },
+      {
+        "id": "13-row-level-security",
+        "title": "Row level security"
+      },
+      {
+        "id": "13-password-hashing",
+        "title": "Password hashing"
+      },
+      {
+        "id": "guided-security",
+        "title": "Cybersecurity & Data Protection Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Web security",
+    "topics": [
+      {
+        "id": "14-owasp-top-10",
+        "title": "OWASP Top 10",
+        "resource": "https://owasp.org/www-project-top-ten/"
+      },
+      {
+        "id": "14-xss",
+        "title": "XSS"
+      },
+      {
+        "id": "14-csrf",
+        "title": "CSRF"
+      },
+      {
+        "id": "14-sql-injection",
+        "title": "SQL injection"
+      },
+      {
+        "id": "14-ssrf",
+        "title": "SSRF"
+      },
+      {
+        "id": "14-csp",
+        "title": "CSP"
+      },
+      {
+        "id": "14-cors",
+        "title": "CORS"
+      },
+      {
+        "id": "14-https",
+        "title": "HTTPS"
+      },
+      {
+        "id": "14-secure-headers",
+        "title": "Secure headers"
+      },
+      {
+        "id": "14-input-validation",
+        "title": "Input validation"
+      },
+      {
+        "id": "14-dependency-scanning",
+        "title": "Dependency scanning"
+      },
+      {
+        "id": "14-threat-modelling",
+        "title": "Threat modelling"
+      },
+      {
+        "id": "14-secure-coding",
+        "title": "Secure coding"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Data security & privacy",
+    "topics": [
+      {
+        "id": "15-encryption-at-rest",
+        "title": "Encryption at rest"
+      },
+      {
+        "id": "15-encryption-in-transit",
+        "title": "Encryption in transit"
+      },
+      {
+        "id": "15-key-management",
+        "title": "Key management"
+      },
+      {
+        "id": "15-secrets-management",
+        "title": "Secrets management"
+      },
+      {
+        "id": "15-data-classification",
+        "title": "Data classification"
+      },
+      {
+        "id": "15-gdpr",
+        "title": "GDPR"
+      },
+      {
+        "id": "15-data-minimization",
+        "title": "Data minimization"
+      },
+      {
+        "id": "15-retention-policies",
+        "title": "Retention policies"
+      },
+      {
+        "id": "15-access-auditing",
+        "title": "Access auditing"
+      },
+      {
+        "id": "15-backups",
+        "title": "Backups"
+      },
+      {
+        "id": "15-disaster-recovery",
+        "title": "Disaster recovery"
+      },
+      {
+        "id": "15-data-masking",
+        "title": "Data masking"
+      },
+      {
+        "id": "15-privacy-by-design",
+        "title": "Privacy by design"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Version control",
+    "topics": [
+      {
+        "id": "16-git",
+        "title": "Git",
+        "logo": "git",
+        "resource": "https://git-scm.com/doc"
+      },
+      {
+        "id": "16-github",
+        "title": "GitHub",
+        "logo": "github"
+      },
+      {
+        "id": "16-gitlab",
+        "title": "GitLab"
+      },
+      {
+        "id": "16-branching",
+        "title": "Branching"
+      },
+      {
+        "id": "16-commits",
+        "title": "Commits"
+      },
+      {
+        "id": "16-pull-requests",
+        "title": "Pull requests"
+      },
+      {
+        "id": "16-merge-conflicts",
+        "title": "Merge conflicts"
+      },
+      {
+        "id": "16-rebasing",
+        "title": "Rebasing"
+      },
+      {
+        "id": "16-tags",
+        "title": "Tags"
+      },
+      {
+        "id": "16-releases",
+        "title": "Releases"
+      },
+      {
+        "id": "16-git-hooks",
+        "title": "Git hooks"
+      },
+      {
+        "id": "16-code-review",
+        "title": "Code review"
+      },
+      {
+        "id": "16-conventional-commits",
+        "title": "Conventional commits"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Linux & networking",
+    "topics": [
+      {
+        "id": "17-linux",
+        "title": "Linux",
+        "logo": "linux"
+      },
+      {
+        "id": "17-ubuntu",
+        "title": "Ubuntu",
+        "logo": "ubuntu"
+      },
+      {
+        "id": "17-bash",
+        "title": "Bash",
+        "logo": "bash"
+      },
+      {
+        "id": "17-ssh",
+        "title": "SSH"
+      },
+      {
+        "id": "17-file-permissions",
+        "title": "File permissions"
+      },
+      {
+        "id": "17-processes",
+        "title": "Processes"
+      },
+      {
+        "id": "17-systemd",
+        "title": "Systemd"
+      },
+      {
+        "id": "17-tcp-ip",
+        "title": "TCP/IP"
+      },
+      {
+        "id": "17-ports",
+        "title": "Ports"
+      },
+      {
+        "id": "17-firewalls",
+        "title": "Firewalls"
+      },
+      {
+        "id": "17-reverse-proxies",
+        "title": "Reverse proxies"
+      },
+      {
+        "id": "17-nginx",
+        "title": "Nginx",
+        "logo": "nginx"
+      },
+      {
+        "id": "17-network-troubleshooting",
+        "title": "Network troubleshooting"
+      },
+      {
+        "id": "guided-devops",
+        "title": "DevOps & Software Delivery Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Containers",
+    "topics": [
+      {
+        "id": "18-docker",
+        "title": "Docker",
+        "logo": "docker",
+        "resource": "https://docs.docker.com/"
+      },
+      {
+        "id": "18-docker-compose",
+        "title": "Docker Compose"
+      },
+      {
+        "id": "18-container-images",
+        "title": "Container images"
+      },
+      {
+        "id": "18-dockerfiles",
+        "title": "Dockerfiles"
+      },
+      {
+        "id": "18-volumes",
+        "title": "Volumes"
+      },
+      {
+        "id": "18-container-networking",
+        "title": "Container networking"
+      },
+      {
+        "id": "18-kubernetes",
+        "title": "Kubernetes",
+        "logo": "kubernetes"
+      },
+      {
+        "id": "18-helm",
+        "title": "Helm"
+      },
+      {
+        "id": "18-container-registries",
+        "title": "Container registries"
+      },
+      {
+        "id": "18-image-scanning",
+        "title": "Image scanning"
+      },
+      {
+        "id": "18-multi-stage-builds",
+        "title": "Multi-stage builds"
+      },
+      {
+        "id": "18-health-checks",
+        "title": "Health checks"
+      },
+      {
+        "id": "18-resource-limits",
+        "title": "Resource limits"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "CI/CD",
+    "topics": [
+      {
+        "id": "19-github-actions",
+        "title": "GitHub Actions",
+        "resource": "https://docs.github.com/actions"
+      },
+      {
+        "id": "19-gitlab-ci",
+        "title": "GitLab CI"
+      },
+      {
+        "id": "19-jenkins",
+        "title": "Jenkins"
+      },
+      {
+        "id": "19-build-pipelines",
+        "title": "Build pipelines"
+      },
+      {
+        "id": "19-test-automation",
+        "title": "Test automation"
+      },
+      {
+        "id": "19-deployment-pipelines",
+        "title": "Deployment pipelines"
+      },
+      {
+        "id": "19-environment-variables",
+        "title": "Environment variables"
+      },
+      {
+        "id": "19-artifact-management",
+        "title": "Artifact management"
+      },
+      {
+        "id": "19-rollbacks",
+        "title": "Rollbacks"
+      },
+      {
+        "id": "19-blue-green-deployment",
+        "title": "Blue-green deployment"
+      },
+      {
+        "id": "19-canary-releases",
+        "title": "Canary releases"
+      },
+      {
+        "id": "19-release-automation",
+        "title": "Release automation"
+      },
+      {
+        "id": "19-infrastructure-as-code",
+        "title": "Infrastructure as code"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Cloud & hosting",
+    "topics": [
+      {
+        "id": "20-aws",
+        "title": "AWS",
+        "logo": "amazonwebservices"
+      },
+      {
+        "id": "20-azure",
+        "title": "Azure",
+        "logo": "azure"
+      },
+      {
+        "id": "20-google-cloud",
+        "title": "Google Cloud",
+        "logo": "googlecloud"
+      },
+      {
+        "id": "20-github-pages",
+        "title": "GitHub Pages"
+      },
+      {
+        "id": "20-cloudflare",
+        "title": "Cloudflare"
+      },
+      {
+        "id": "20-vercel",
+        "title": "Vercel"
+      },
+      {
+        "id": "20-netlify",
+        "title": "Netlify"
+      },
+      {
+        "id": "20-terraform",
+        "title": "Terraform",
+        "logo": "terraform"
+      },
+      {
+        "id": "20-iam",
+        "title": "IAM"
+      },
+      {
+        "id": "20-object-storage",
+        "title": "Object storage"
+      },
+      {
+        "id": "20-serverless",
+        "title": "Serverless"
+      },
+      {
+        "id": "20-cdn",
+        "title": "CDN"
+      },
+      {
+        "id": "20-cloud-cost-management",
+        "title": "Cloud cost management"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Testing",
+    "topics": [
+      {
+        "id": "21-pytest",
+        "title": "pytest"
+      },
+      {
+        "id": "21-vitest",
+        "title": "Vitest",
+        "logo": "vitest"
+      },
+      {
+        "id": "21-jest",
+        "title": "Jest",
+        "logo": "jest"
+      },
+      {
+        "id": "21-playwright",
+        "title": "Playwright",
+        "logo": "playwright",
+        "resource": "https://playwright.dev/docs/intro"
+      },
+      {
+        "id": "21-cypress",
+        "title": "Cypress"
+      },
+      {
+        "id": "21-testing-library",
+        "title": "Testing Library"
+      },
+      {
+        "id": "21-unit-testing",
+        "title": "Unit testing"
+      },
+      {
+        "id": "21-integration-testing",
+        "title": "Integration testing"
+      },
+      {
+        "id": "21-end-to-end-testing",
+        "title": "End-to-end testing"
+      },
+      {
+        "id": "21-contract-testing",
+        "title": "Contract testing"
+      },
+      {
+        "id": "21-test-doubles",
+        "title": "Test doubles"
+      },
+      {
+        "id": "21-coverage",
+        "title": "Coverage"
+      },
+      {
+        "id": "21-test-driven-development",
+        "title": "Test driven development"
+      },
+      {
+        "id": "guided-testing",
+        "title": "Software Testing Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Quality & accessibility",
+    "topics": [
+      {
+        "id": "22-wcag",
+        "title": "WCAG"
+      },
+      {
+        "id": "22-aria",
+        "title": "ARIA"
+      },
+      {
+        "id": "22-keyboard-navigation",
+        "title": "Keyboard navigation"
+      },
+      {
+        "id": "22-screen-readers",
+        "title": "Screen readers"
+      },
+      {
+        "id": "22-semantic-landmarks",
+        "title": "Semantic landmarks"
+      },
+      {
+        "id": "22-color-contrast",
+        "title": "Color contrast"
+      },
+      {
+        "id": "22-accessibility-testing",
+        "title": "Accessibility testing"
+      },
+      {
+        "id": "22-axe",
+        "title": "axe"
+      },
+      {
+        "id": "22-performance-budgets",
+        "title": "Performance budgets"
+      },
+      {
+        "id": "22-core-web-vitals",
+        "title": "Core Web Vitals"
+      },
+      {
+        "id": "22-seo",
+        "title": "SEO"
+      },
+      {
+        "id": "22-internationalization",
+        "title": "Internationalization"
+      },
+      {
+        "id": "22-localization",
+        "title": "Localization"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Architecture",
+    "topics": [
+      {
+        "id": "23-monoliths",
+        "title": "Monoliths"
+      },
+      {
+        "id": "23-microservices",
+        "title": "Microservices"
+      },
+      {
+        "id": "23-modular-monoliths",
+        "title": "Modular monoliths"
+      },
+      {
+        "id": "23-clean-architecture",
+        "title": "Clean architecture"
+      },
+      {
+        "id": "23-hexagonal-architecture",
+        "title": "Hexagonal architecture"
+      },
+      {
+        "id": "23-layered-architecture",
+        "title": "Layered architecture"
+      },
+      {
+        "id": "23-event-driven-architecture",
+        "title": "Event driven architecture"
+      },
+      {
+        "id": "23-cqrs",
+        "title": "CQRS"
+      },
+      {
+        "id": "23-domain-driven-design",
+        "title": "Domain driven design"
+      },
+      {
+        "id": "23-solid",
+        "title": "SOLID"
+      },
+      {
+        "id": "23-dependency-injection",
+        "title": "Dependency injection"
+      },
+      {
+        "id": "23-scalability",
+        "title": "Scalability"
+      },
+      {
+        "id": "23-system-design",
+        "title": "System design"
+      },
+      {
+        "id": "guided-architecture",
+        "title": "Software Architecture Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Distributed systems",
+    "topics": [
+      {
+        "id": "24-message-queues",
+        "title": "Message queues"
+      },
+      {
+        "id": "24-rabbitmq",
+        "title": "RabbitMQ",
+        "logo": "rabbitmq"
+      },
+      {
+        "id": "24-kafka",
+        "title": "Kafka",
+        "logo": "apachekafka"
+      },
+      {
+        "id": "24-idempotency",
+        "title": "Idempotency"
+      },
+      {
+        "id": "24-retries",
+        "title": "Retries"
+      },
+      {
+        "id": "24-circuit-breakers",
+        "title": "Circuit breakers"
+      },
+      {
+        "id": "24-load-balancing",
+        "title": "Load balancing"
+      },
+      {
+        "id": "24-consistency",
+        "title": "Consistency"
+      },
+      {
+        "id": "24-replication",
+        "title": "Replication"
+      },
+      {
+        "id": "24-sharding",
+        "title": "Sharding"
+      },
+      {
+        "id": "24-distributed-transactions",
+        "title": "Distributed transactions"
+      },
+      {
+        "id": "24-cap-theorem",
+        "title": "CAP theorem"
+      },
+      {
+        "id": "24-service-discovery",
+        "title": "Service discovery"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Observability & operations",
+    "topics": [
+      {
+        "id": "25-logging",
+        "title": "Logging"
+      },
+      {
+        "id": "25-metrics",
+        "title": "Metrics"
+      },
+      {
+        "id": "25-tracing",
+        "title": "Tracing"
+      },
+      {
+        "id": "25-opentelemetry",
+        "title": "OpenTelemetry"
+      },
+      {
+        "id": "25-prometheus",
+        "title": "Prometheus"
+      },
+      {
+        "id": "25-grafana",
+        "title": "Grafana",
+        "logo": "grafana"
+      },
+      {
+        "id": "25-sentry",
+        "title": "Sentry"
+      },
+      {
+        "id": "25-alerting",
+        "title": "Alerting"
+      },
+      {
+        "id": "25-incident-response",
+        "title": "Incident response"
+      },
+      {
+        "id": "25-slos",
+        "title": "SLOs"
+      },
+      {
+        "id": "25-slis",
+        "title": "SLIs"
+      },
+      {
+        "id": "25-runbooks",
+        "title": "Runbooks"
+      },
+      {
+        "id": "25-postmortems",
+        "title": "Postmortems"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Data science",
+    "topics": [
+      {
+        "id": "26-numpy",
+        "title": "NumPy",
+        "logo": "numpy"
+      },
+      {
+        "id": "26-pandas",
+        "title": "Pandas",
+        "logo": "pandas"
+      },
+      {
+        "id": "26-scipy",
+        "title": "SciPy"
+      },
+      {
+        "id": "26-matplotlib",
+        "title": "Matplotlib"
+      },
+      {
+        "id": "26-statistics",
+        "title": "Statistics"
+      },
+      {
+        "id": "26-jupyter",
+        "title": "Jupyter"
+      },
+      {
+        "id": "26-data-cleaning",
+        "title": "Data cleaning"
+      },
+      {
+        "id": "26-exploratory-analysis",
+        "title": "Exploratory analysis"
+      },
+      {
+        "id": "26-feature-engineering",
+        "title": "Feature engineering"
+      },
+      {
+        "id": "26-visualization",
+        "title": "Visualization"
+      },
+      {
+        "id": "26-scikit-learn",
+        "title": "Scikit-learn"
+      },
+      {
+        "id": "26-model-evaluation",
+        "title": "Model evaluation"
+      },
+      {
+        "id": "26-power-bi",
+        "title": "Power BI"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "AI application development",
+    "topics": [
+      {
+        "id": "27-machine-learning",
+        "title": "Machine learning"
+      },
+      {
+        "id": "27-deep-learning",
+        "title": "Deep learning"
+      },
+      {
+        "id": "27-pytorch",
+        "title": "PyTorch",
+        "logo": "pytorch"
+      },
+      {
+        "id": "27-tensorflow",
+        "title": "TensorFlow",
+        "logo": "tensorflow"
+      },
+      {
+        "id": "27-llms",
+        "title": "LLMs"
+      },
+      {
+        "id": "27-prompt-engineering",
+        "title": "Prompt engineering"
+      },
+      {
+        "id": "27-embeddings",
+        "title": "Embeddings"
+      },
+      {
+        "id": "27-rag",
+        "title": "RAG"
+      },
+      {
+        "id": "27-vector-search",
+        "title": "Vector search"
+      },
+      {
+        "id": "27-langchain",
+        "title": "LangChain"
+      },
+      {
+        "id": "27-llamaindex",
+        "title": "LlamaIndex"
+      },
+      {
+        "id": "27-ai-evaluation",
+        "title": "AI evaluation"
+      },
+      {
+        "id": "27-ai-safety",
+        "title": "AI safety"
+      },
+      {
+        "id": "guided-ai",
+        "title": "AI Application Development Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "AI deployment",
+    "topics": [
+      {
+        "id": "28-model-serving",
+        "title": "Model serving"
+      },
+      {
+        "id": "28-hugging-face",
+        "title": "Hugging Face"
+      },
+      {
+        "id": "28-ollama",
+        "title": "Ollama"
+      },
+      {
+        "id": "28-onnx",
+        "title": "ONNX"
+      },
+      {
+        "id": "28-model-monitoring",
+        "title": "Model monitoring"
+      },
+      {
+        "id": "28-model-versioning",
+        "title": "Model versioning"
+      },
+      {
+        "id": "28-inference-optimization",
+        "title": "Inference optimization"
+      },
+      {
+        "id": "28-token-budgets",
+        "title": "Token budgets"
+      },
+      {
+        "id": "28-structured-outputs",
+        "title": "Structured outputs"
+      },
+      {
+        "id": "28-tool-calling",
+        "title": "Tool calling"
+      },
+      {
+        "id": "28-guardrails",
+        "title": "Guardrails"
+      },
+      {
+        "id": "28-privacy-in-ai",
+        "title": "Privacy in AI"
+      },
+      {
+        "id": "28-mlops",
+        "title": "MLOps"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Professional engineering",
+    "topics": [
+      {
+        "id": "29-refactoring",
+        "title": "Refactoring"
+      },
+      {
+        "id": "29-clean-code",
+        "title": "Clean code"
+      },
+      {
+        "id": "29-code-smells",
+        "title": "Code smells"
+      },
+      {
+        "id": "29-technical-debt",
+        "title": "Technical debt"
+      },
+      {
+        "id": "29-pair-programming",
+        "title": "Pair programming"
+      },
+      {
+        "id": "29-code-reviews",
+        "title": "Code reviews"
+      },
+      {
+        "id": "29-dependency-management",
+        "title": "Dependency management"
+      },
+      {
+        "id": "29-licensing",
+        "title": "Licensing"
+      },
+      {
+        "id": "29-open-source",
+        "title": "Open source"
+      },
+      {
+        "id": "29-estimation",
+        "title": "Estimation"
+      },
+      {
+        "id": "29-debugging-workflows",
+        "title": "Debugging workflows"
+      },
+      {
+        "id": "29-engineering-ethics",
+        "title": "Engineering ethics"
+      },
+      {
+        "id": "29-portfolio-development",
+        "title": "Portfolio development"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Web application features",
+    "topics": [
+      {
+        "id": "30-search",
+        "title": "Search"
+      },
+      {
+        "id": "30-filtering",
+        "title": "Filtering"
+      },
+      {
+        "id": "30-sorting",
+        "title": "Sorting"
+      },
+      {
+        "id": "30-pagination-ui",
+        "title": "Pagination UI"
+      },
+      {
+        "id": "30-file-uploads",
+        "title": "File uploads"
+      },
+      {
+        "id": "30-notifications",
+        "title": "Notifications"
+      },
+      {
+        "id": "30-email-delivery",
+        "title": "Email delivery"
+      },
+      {
+        "id": "30-payments",
+        "title": "Payments"
+      },
+      {
+        "id": "30-shopping-carts",
+        "title": "Shopping carts"
+      },
+      {
+        "id": "30-offline-support",
+        "title": "Offline support"
+      },
+      {
+        "id": "30-pwa",
+        "title": "PWA"
+      },
+      {
+        "id": "30-service-workers",
+        "title": "Service workers"
+      },
+      {
+        "id": "30-browser-storage",
+        "title": "Browser storage"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Project planning",
+    "topics": [
+      {
+        "id": "31-project-objectives",
+        "title": "Project objectives"
+      },
+      {
+        "id": "31-project-scope",
+        "title": "Project scope"
+      },
+      {
+        "id": "31-feasibility-studies",
+        "title": "Feasibility studies"
+      },
+      {
+        "id": "31-project-proposals",
+        "title": "Project proposals"
+      },
+      {
+        "id": "31-milestones",
+        "title": "Milestones"
+      },
+      {
+        "id": "31-roadmaps",
+        "title": "Roadmaps"
+      },
+      {
+        "id": "31-deliverables",
+        "title": "Deliverables"
+      },
+      {
+        "id": "31-work-breakdown-structure",
+        "title": "Work breakdown structure"
+      },
+      {
+        "id": "31-gantt-charts",
+        "title": "Gantt charts"
+      },
+      {
+        "id": "31-time-estimation",
+        "title": "Time estimation"
+      },
+      {
+        "id": "31-resource-planning",
+        "title": "Resource planning"
+      },
+      {
+        "id": "31-risk-management",
+        "title": "Risk management"
+      },
+      {
+        "id": "31-mvp-planning",
+        "title": "MVP planning"
+      },
+      {
+        "id": "31-project-budgets",
+        "title": "Project budgets"
+      },
+      {
+        "id": "guided-design",
+        "title": "Product Planning & Design Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Requirements engineering",
+    "topics": [
+      {
+        "id": "32-stakeholder-analysis",
+        "title": "Stakeholder analysis"
+      },
+      {
+        "id": "32-requirements-gathering",
+        "title": "Requirements gathering"
+      },
+      {
+        "id": "32-functional-requirements",
+        "title": "Functional requirements"
+      },
+      {
+        "id": "32-non-functional-requirements",
+        "title": "Non-functional requirements"
+      },
+      {
+        "id": "32-business-requirements",
+        "title": "Business requirements"
+      },
+      {
+        "id": "32-user-stories",
+        "title": "User stories"
+      },
+      {
+        "id": "32-use-cases",
+        "title": "Use cases"
+      },
+      {
+        "id": "32-acceptance-criteria",
+        "title": "Acceptance criteria"
+      },
+      {
+        "id": "32-moscow",
+        "title": "MoSCoW"
+      },
+      {
+        "id": "32-requirements-traceability",
+        "title": "Requirements traceability"
+      },
+      {
+        "id": "32-srs",
+        "title": "SRS"
+      },
+      {
+        "id": "32-constraints",
+        "title": "Constraints"
+      },
+      {
+        "id": "32-requirements-validation",
+        "title": "Requirements validation"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "UX design",
+    "topics": [
+      {
+        "id": "33-design-thinking",
+        "title": "Design thinking"
+      },
+      {
+        "id": "33-user-research",
+        "title": "User research"
+      },
+      {
+        "id": "33-user-interviews",
+        "title": "User interviews"
+      },
+      {
+        "id": "33-personas",
+        "title": "Personas"
+      },
+      {
+        "id": "33-empathy-maps",
+        "title": "Empathy maps"
+      },
+      {
+        "id": "33-customer-journey-maps",
+        "title": "Customer journey maps"
+      },
+      {
+        "id": "33-information-architecture",
+        "title": "Information architecture"
+      },
+      {
+        "id": "33-user-flows",
+        "title": "User flows"
+      },
+      {
+        "id": "33-task-analysis",
+        "title": "Task analysis"
+      },
+      {
+        "id": "33-usability",
+        "title": "Usability"
+      },
+      {
+        "id": "33-cognitive-load",
+        "title": "Cognitive load"
+      },
+      {
+        "id": "33-heuristic-evaluation",
+        "title": "Heuristic evaluation"
+      },
+      {
+        "id": "33-usability-testing",
+        "title": "Usability testing"
+      },
+      {
+        "id": "33-a-b-testing",
+        "title": "A/B testing"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "UI design",
+    "topics": [
+      {
+        "id": "34-color-theory",
+        "title": "Color theory"
+      },
+      {
+        "id": "34-typography",
+        "title": "Typography"
+      },
+      {
+        "id": "34-visual-hierarchy",
+        "title": "Visual hierarchy"
+      },
+      {
+        "id": "34-spacing",
+        "title": "Spacing"
+      },
+      {
+        "id": "34-alignment",
+        "title": "Alignment"
+      },
+      {
+        "id": "34-contrast",
+        "title": "Contrast"
+      },
+      {
+        "id": "34-grid-systems",
+        "title": "Grid systems"
+      },
+      {
+        "id": "34-iconography",
+        "title": "Iconography"
+      },
+      {
+        "id": "34-responsive-layouts",
+        "title": "Responsive layouts"
+      },
+      {
+        "id": "34-navigation-design",
+        "title": "Navigation design"
+      },
+      {
+        "id": "34-form-design",
+        "title": "Form design"
+      },
+      {
+        "id": "34-dashboard-design",
+        "title": "Dashboard design"
+      },
+      {
+        "id": "34-dark-mode",
+        "title": "Dark mode"
+      },
+      {
+        "id": "34-microinteractions",
+        "title": "Microinteractions"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Wireframing & prototyping",
+    "topics": [
+      {
+        "id": "35-paper-sketches",
+        "title": "Paper sketches"
+      },
+      {
+        "id": "35-low-fidelity-wireframes",
+        "title": "Low-fidelity wireframes"
+      },
+      {
+        "id": "35-high-fidelity-wireframes",
+        "title": "High-fidelity wireframes"
+      },
+      {
+        "id": "35-mockups",
+        "title": "Mockups"
+      },
+      {
+        "id": "35-interactive-prototypes",
+        "title": "Interactive prototypes"
+      },
+      {
+        "id": "35-clickable-prototypes",
+        "title": "Clickable prototypes"
+      },
+      {
+        "id": "35-desktop-prototypes",
+        "title": "Desktop prototypes"
+      },
+      {
+        "id": "35-mobile-prototypes",
+        "title": "Mobile prototypes"
+      },
+      {
+        "id": "35-proof-of-concept",
+        "title": "Proof of concept"
+      },
+      {
+        "id": "35-prototype-testing",
+        "title": "Prototype testing"
+      },
+      {
+        "id": "35-design-handoff",
+        "title": "Design handoff"
+      },
+      {
+        "id": "35-figma",
+        "title": "Figma",
+        "logo": "figma",
+        "resource": "https://help.figma.com/"
+      },
+      {
+        "id": "35-penpot",
+        "title": "Penpot",
+        "resource": "https://help.penpot.app/"
+      },
+      {
+        "id": "35-excalidraw",
+        "title": "Excalidraw"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Design systems",
+    "topics": [
+      {
+        "id": "36-design-tokens",
+        "title": "Design tokens"
+      },
+      {
+        "id": "36-color-palettes",
+        "title": "Color palettes"
+      },
+      {
+        "id": "36-typography-scales",
+        "title": "Typography scales"
+      },
+      {
+        "id": "36-spacing-systems",
+        "title": "Spacing systems"
+      },
+      {
+        "id": "36-reusable-components",
+        "title": "Reusable components"
+      },
+      {
+        "id": "36-atomic-design",
+        "title": "Atomic design"
+      },
+      {
+        "id": "36-component-libraries",
+        "title": "Component libraries"
+      },
+      {
+        "id": "36-material-design",
+        "title": "Material Design"
+      },
+      {
+        "id": "36-storybook",
+        "title": "Storybook",
+        "logo": "storybook"
+      },
+      {
+        "id": "36-component-documentation",
+        "title": "Component documentation"
+      },
+      {
+        "id": "36-branding",
+        "title": "Branding"
+      },
+      {
+        "id": "36-logos",
+        "title": "Logos"
+      },
+      {
+        "id": "36-favicons",
+        "title": "Favicons"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Software modelling",
+    "topics": [
+      {
+        "id": "37-uml",
+        "title": "UML"
+      },
+      {
+        "id": "37-use-case-diagrams",
+        "title": "Use case diagrams"
+      },
+      {
+        "id": "37-class-diagrams",
+        "title": "Class diagrams"
+      },
+      {
+        "id": "37-sequence-diagrams",
+        "title": "Sequence diagrams"
+      },
+      {
+        "id": "37-activity-diagrams",
+        "title": "Activity diagrams"
+      },
+      {
+        "id": "37-state-diagrams",
+        "title": "State diagrams"
+      },
+      {
+        "id": "37-component-diagrams",
+        "title": "Component diagrams"
+      },
+      {
+        "id": "37-deployment-diagrams",
+        "title": "Deployment diagrams"
+      },
+      {
+        "id": "37-er-diagrams",
+        "title": "ER diagrams"
+      },
+      {
+        "id": "37-data-flow-diagrams",
+        "title": "Data flow diagrams"
+      },
+      {
+        "id": "37-bpmn",
+        "title": "BPMN"
+      },
+      {
+        "id": "37-c4-model",
+        "title": "C4 model"
+      },
+      {
+        "id": "37-mermaid",
+        "title": "Mermaid",
+        "resource": "https://mermaid.js.org/"
+      },
+      {
+        "id": "37-plantuml",
+        "title": "PlantUML"
+      },
+      {
+        "id": "37-draw-io",
+        "title": "Draw.io",
+        "resource": "https://www.drawio.com/doc/"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Product management",
+    "topics": [
+      {
+        "id": "38-product-vision",
+        "title": "Product vision"
+      },
+      {
+        "id": "38-product-strategy",
+        "title": "Product strategy"
+      },
+      {
+        "id": "38-product-discovery",
+        "title": "Product discovery"
+      },
+      {
+        "id": "38-market-research",
+        "title": "Market research"
+      },
+      {
+        "id": "38-competitor-analysis",
+        "title": "Competitor analysis"
+      },
+      {
+        "id": "38-product-roadmaps",
+        "title": "Product roadmaps"
+      },
+      {
+        "id": "38-backlog-management",
+        "title": "Backlog management"
+      },
+      {
+        "id": "38-feature-prioritization",
+        "title": "Feature prioritization"
+      },
+      {
+        "id": "38-kpis",
+        "title": "KPIs"
+      },
+      {
+        "id": "38-product-analytics",
+        "title": "Product analytics"
+      },
+      {
+        "id": "38-release-planning",
+        "title": "Release planning"
+      },
+      {
+        "id": "38-customer-feedback",
+        "title": "Customer feedback"
+      },
+      {
+        "id": "38-mvp-validation",
+        "title": "MVP validation"
+      },
+      {
+        "id": "guided-professional",
+        "title": "Professional Developer Foundations",
+        "status": "guided"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Project management & collaboration",
+    "topics": [
+      {
+        "id": "39-agile",
+        "title": "Agile"
+      },
+      {
+        "id": "39-scrum",
+        "title": "Scrum"
+      },
+      {
+        "id": "39-kanban",
+        "title": "Kanban"
+      },
+      {
+        "id": "39-waterfall",
+        "title": "Waterfall"
+      },
+      {
+        "id": "39-sprint-planning",
+        "title": "Sprint planning"
+      },
+      {
+        "id": "39-stand-ups",
+        "title": "Stand-ups"
+      },
+      {
+        "id": "39-retrospectives",
+        "title": "Retrospectives"
+      },
+      {
+        "id": "39-sprint-reviews",
+        "title": "Sprint reviews"
+      },
+      {
+        "id": "39-epics",
+        "title": "Epics"
+      },
+      {
+        "id": "39-issue-tracking",
+        "title": "Issue tracking"
+      },
+      {
+        "id": "39-github-projects",
+        "title": "GitHub Projects"
+      },
+      {
+        "id": "39-jira",
+        "title": "Jira",
+        "logo": "jira"
+      },
+      {
+        "id": "39-trello",
+        "title": "Trello",
+        "logo": "trello"
+      },
+      {
+        "id": "39-team-communication",
+        "title": "Team communication"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Technical documentation",
+    "topics": [
+      {
+        "id": "40-markdown",
+        "title": "Markdown",
+        "logo": "markdown"
+      },
+      {
+        "id": "40-mdx",
+        "title": "MDX"
+      },
+      {
+        "id": "40-readme-files",
+        "title": "README files"
+      },
+      {
+        "id": "40-architecture-documentation",
+        "title": "Architecture documentation"
+      },
+      {
+        "id": "40-api-documentation",
+        "title": "API documentation"
+      },
+      {
+        "id": "40-adrs",
+        "title": "ADRs"
+      },
+      {
+        "id": "40-installation-guides",
+        "title": "Installation guides"
+      },
+      {
+        "id": "40-user-manuals",
+        "title": "User manuals"
+      },
+      {
+        "id": "40-developer-guides",
+        "title": "Developer guides"
+      },
+      {
+        "id": "40-changelogs",
+        "title": "Changelogs"
+      },
+      {
+        "id": "40-release-notes",
+        "title": "Release notes"
+      },
+      {
+        "id": "40-maintenance-documentation",
+        "title": "Maintenance documentation"
+      },
+      {
+        "id": "40-notion",
+        "title": "Notion"
+      }
+    ]
+  }
+]

@@ -1,0 +1,386 @@
+{
+  "1:0": {
+    "task": "Trace an instruction from memory through the CPU and back.",
+    "objective": "Explain Computer architecture and demonstrate it through the practical task below."
+  },
+  "1:1": {
+    "task": "Compare processes and threads using a running program.",
+    "objective": "Explain Operating systems and demonstrate it through the practical task below."
+  },
+  "1:2": {
+    "task": "Draw a client-server exchange and identify IP addresses and ports.",
+    "objective": "Explain Networking and demonstrate it through the practical task below."
+  },
+  "1:3": {
+    "task": "Inspect a GET request and its response headers in browser DevTools.",
+    "objective": "Explain HTTP and demonstrate it through the practical task below."
+  },
+  "1:4": {
+    "task": "Implement linear and binary search and compare their assumptions.",
+    "objective": "Explain Algorithms and data structures and demonstrate it through the practical task below."
+  },
+  "1:5": {
+    "task": "Count operations in a nested loop and express the growth rate.",
+    "objective": "Explain Complexity and demonstrate it through the practical task below."
+  },
+  "2:0": {
+    "task": "Build a page with header, nav, main, article and footer.",
+    "objective": "Explain Semantic HTML and demonstrate it through the practical task below."
+  },
+  "2:1": {
+    "task": "Use custom properties, cascade layers and a reusable spacing scale.",
+    "objective": "Explain Modern CSS and demonstrate it through the practical task below."
+  },
+  "2:2": {
+    "task": "Create a flex navigation and a responsive grid of cards.",
+    "objective": "Explain Flexbox and Grid and demonstrate it through the practical task below."
+  },
+  "2:3": {
+    "task": "Build a mobile-first layout and test at three viewport widths.",
+    "objective": "Explain Responsive design and demonstrate it through the practical task below."
+  },
+  "2:4": {
+    "task": "Navigate a form using only the keyboard and fix missing labels.",
+    "objective": "Explain Accessibility and demonstrate it through the practical task below."
+  },
+  "2:5": {
+    "task": "Design a consistent hierarchy using typography, spacing and contrast.",
+    "objective": "Explain UI design and demonstrate it through the practical task below."
+  },
+  "3:0": {
+    "task": "Write a program using let, const, arrays and strict equality.",
+    "objective": "Explain Language fundamentals and demonstrate it through the practical task below."
+  },
+  "3:1": {
+    "task": "Implement a pure function that transforms an array of objects.",
+    "objective": "Explain Functions and objects and demonstrate it through the practical task below."
+  },
+  "3:2": {
+    "task": "Create a list using createElement and textContent.",
+    "objective": "Explain DOM and demonstrate it through the practical task below."
+  },
+  "3:3": {
+    "task": "Implement delegated click handling for a dynamic list.",
+    "objective": "Explain Events and demonstrate it through the practical task below."
+  },
+  "3:4": {
+    "task": "Fetch JSON with async/await and handle loading and errors.",
+    "objective": "Explain Async programming and demonstrate it through the practical task below."
+  },
+  "3:5": {
+    "task": "Split a program into ES modules and consume a public API.",
+    "objective": "Explain Modules and APIs and demonstrate it through the practical task below."
+  },
+  "4:0": {
+    "task": "Type a function accepting a number and returning a string.",
+    "objective": "Explain Static typing and demonstrate it through the practical task below."
+  },
+  "4:1": {
+    "task": "Define an interface for a course and create a valid object.",
+    "objective": "Explain Interfaces and demonstrate it through the practical task below."
+  },
+  "4:2": {
+    "task": "Write a generic function returning the first array item.",
+    "objective": "Explain Generics and demonstrate it through the practical task below."
+  },
+  "4:3": {
+    "task": "Model loading, success and error with a discriminated union.",
+    "objective": "Explain Union types and demonstrate it through the practical task below."
+  },
+  "4:4": {
+    "task": "Narrow unknown input with typeof and custom guards.",
+    "objective": "Explain Type narrowing and demonstrate it through the practical task below."
+  },
+  "4:5": {
+    "task": "Use Pick, Partial and Readonly to derive object types.",
+    "objective": "Explain Advanced types and demonstrate it through the practical task below."
+  },
+  "5:0": {
+    "task": "Build a React component with props and local state.",
+    "objective": "Explain React and demonstrate it through the practical task below."
+  },
+  "5:1": {
+    "task": "Create routes for course list and course details.",
+    "objective": "Explain React Router and demonstrate it through the practical task below."
+  },
+  "5:2": {
+    "task": "Compare a server-rendered page with a client-rendered page.",
+    "objective": "Explain Next.js and demonstrate it through the practical task below."
+  },
+  "5:3": {
+    "task": "Lift shared state to a common parent and avoid redundant state.",
+    "objective": "Explain State management and demonstrate it through the practical task below."
+  },
+  "5:4": {
+    "task": "Build a Vue component with reactive data and computed values.",
+    "objective": "Explain Vue overview and demonstrate it through the practical task below."
+  },
+  "5:5": {
+    "task": "Build an Angular component with a typed service.",
+    "objective": "Explain Angular overview and demonstrate it through the practical task below."
+  },
+  "6:0": {
+    "task": "Write a Python function that validates numeric input.",
+    "objective": "Explain Python fundamentals and demonstrate it through the practical task below."
+  },
+  "6:1": {
+    "task": "Model a book and library with classes and composition.",
+    "objective": "Explain OOP and demonstrate it through the practical task below."
+  },
+  "6:2": {
+    "task": "Transform a collection with comprehensions and pure functions.",
+    "objective": "Explain Functional programming and demonstrate it through the practical task below."
+  },
+  "6:3": {
+    "task": "Annotate a function and check its input and return types.",
+    "objective": "Explain Type hints and demonstrate it through the practical task below."
+  },
+  "6:4": {
+    "task": "Implement a strategy interface with two interchangeable behaviours.",
+    "objective": "Explain Design patterns and demonstrate it through the practical task below."
+  },
+  "6:5": {
+    "task": "Use a generator and context manager to process a file safely.",
+    "objective": "Explain Advanced Python and demonstrate it through the practical task below."
+  },
+  "7:0": {
+    "task": "Draw an ER diagram and normalise an order schema.",
+    "objective": "Explain Relational modelling and demonstrate it through the practical task below."
+  },
+  "7:1": {
+    "task": "Create PostgreSQL tables with foreign keys and constraints.",
+    "objective": "Explain PostgreSQL and demonstrate it through the practical task below."
+  },
+  "7:2": {
+    "task": "Write a T-SQL query using a CTE and window function.",
+    "objective": "Explain SQL Server and demonstrate it through the practical task below."
+  },
+  "7:3": {
+    "task": "Compare GROUP BY with a window aggregate.",
+    "objective": "Explain Advanced SQL and demonstrate it through the practical task below."
+  },
+  "7:4": {
+    "task": "Demonstrate rollback and inspect an indexed query plan.",
+    "objective": "Explain Transactions and indexes and demonstrate it through the practical task below."
+  },
+  "7:5": {
+    "task": "Compare document storage with a Redis key-value cache.",
+    "objective": "Explain MongoDB and Redis and demonstrate it through the practical task below."
+  },
+  "8:0": {
+    "task": "Create a FastAPI endpoint with Pydantic validation.",
+    "objective": "Explain FastAPI and demonstrate it through the practical task below."
+  },
+  "8:1": {
+    "task": "Build a Django model and a view returning data.",
+    "objective": "Explain Django and demonstrate it through the practical task below."
+  },
+  "8:2": {
+    "task": "Build an Express endpoint with error middleware.",
+    "objective": "Explain Node and Express and demonstrate it through the practical task below."
+  },
+  "8:3": {
+    "task": "Design CRUD endpoints and choose HTTP status codes.",
+    "objective": "Explain REST APIs and demonstrate it through the practical task below."
+  },
+  "8:4": {
+    "task": "Write a GraphQL query selecting only required fields.",
+    "objective": "Explain GraphQL and demonstrate it through the practical task below."
+  },
+  "8:5": {
+    "task": "Explain password hashing, sessions and role checks in a demo.",
+    "objective": "Explain Authentication and demonstrate it through the practical task below."
+  },
+  "9:0": {
+    "task": "Create a branch, commit a change and merge it.",
+    "objective": "Explain Git and GitHub and demonstrate it through the practical task below."
+  },
+  "9:1": {
+    "task": "Refactor a class to separate two responsibilities.",
+    "objective": "Explain SOLID and demonstrate it through the practical task below."
+  },
+  "9:2": {
+    "task": "Rename unclear variables and extract a repeated function.",
+    "objective": "Explain Clean code and demonstrate it through the practical task below."
+  },
+  "9:3": {
+    "task": "Implement a factory or adapter and explain its trade-off.",
+    "objective": "Explain Design patterns and demonstrate it through the practical task below."
+  },
+  "9:4": {
+    "task": "Separate domain logic from persistence in a small app.",
+    "objective": "Explain Architecture and demonstrate it through the practical task below."
+  },
+  "9:5": {
+    "task": "Write user stories and acceptance criteria for a sprint.",
+    "objective": "Explain Agile and demonstrate it through the practical task below."
+  },
+  "10:0": {
+    "task": "Test a pure function with normal and boundary inputs.",
+    "objective": "Explain Unit testing and demonstrate it through the practical task below."
+  },
+  "10:1": {
+    "task": "Test an API against a temporary database.",
+    "objective": "Explain Integration testing and demonstrate it through the practical task below."
+  },
+  "10:2": {
+    "task": "Automate a browser workflow from login to course completion.",
+    "objective": "Explain End-to-end testing and demonstrate it through the practical task below."
+  },
+  "10:3": {
+    "task": "Write a failing test, implement the feature and refactor.",
+    "objective": "Explain TDD and demonstrate it through the practical task below."
+  },
+  "10:4": {
+    "task": "Use pytest fixtures and parametrisation.",
+    "objective": "Explain pytest and demonstrate it through the practical task below."
+  },
+  "10:5": {
+    "task": "Test a React utility with Vitest and a page with Playwright.",
+    "objective": "Explain Vitest and Playwright and demonstrate it through the practical task below."
+  },
+  "11:0": {
+    "task": "Navigate directories and inspect files using shell commands.",
+    "objective": "Explain Linux commands and demonstrate it through the practical task below."
+  },
+  "11:1": {
+    "task": "Create a test directory and verify read/write permissions.",
+    "objective": "Explain Permissions and demonstrate it through the practical task below."
+  },
+  "11:2": {
+    "task": "Write a script that checks arguments and exit codes.",
+    "objective": "Explain Bash and demonstrate it through the practical task below."
+  },
+  "11:3": {
+    "task": "Connect to an authorised test host with an SSH key.",
+    "objective": "Explain SSH and demonstrate it through the practical task below."
+  },
+  "11:4": {
+    "task": "Inspect DNS resolution and explain TCP connection setup.",
+    "objective": "Explain TCP/IP and DNS and demonstrate it through the practical task below."
+  },
+  "11:5": {
+    "task": "Serve a local static page and inspect HTTP responses.",
+    "objective": "Explain Web servers and demonstrate it through the practical task below."
+  },
+  "12:0": {
+    "task": "Build a small image and run it with a mapped port.",
+    "objective": "Explain Docker and demonstrate it through the practical task below."
+  },
+  "12:1": {
+    "task": "Connect an app and database with Compose.",
+    "objective": "Explain Docker Compose and demonstrate it through the practical task below."
+  },
+  "12:2": {
+    "task": "Create a CI workflow that runs tests on pull requests.",
+    "objective": "Explain GitHub Actions and demonstrate it through the practical task below."
+  },
+  "12:3": {
+    "task": "Draw an AWS deployment and estimate its resource needs.",
+    "objective": "Explain AWS and demonstrate it through the practical task below."
+  },
+  "12:4": {
+    "task": "Document configuration, secrets and recovery procedures.",
+    "objective": "Explain Infrastructure and demonstrate it through the practical task below."
+  },
+  "12:5": {
+    "task": "Describe a Deployment, Service and health probe in Kubernetes.",
+    "objective": "Explain Kubernetes and demonstrate it through the practical task below."
+  },
+  "13:0": {
+    "task": "Map a demo application to OWASP risk categories.",
+    "objective": "Explain OWASP and demonstrate it through the practical task below."
+  },
+  "13:1": {
+    "task": "Inspect a certificate and explain TLS trust.",
+    "objective": "Explain HTTPS and TLS and demonstrate it through the practical task below."
+  },
+  "13:2": {
+    "task": "Use parameterised SQL and test hostile input as data.",
+    "objective": "Explain SQL injection and demonstrate it through the practical task below."
+  },
+  "13:3": {
+    "task": "Render untrusted text safely and explain CSRF protection.",
+    "objective": "Explain XSS and CSRF and demonstrate it through the practical task below."
+  },
+  "13:4": {
+    "task": "Compare OAuth authorisation with signed JWT claims.",
+    "objective": "Explain OAuth and JWT and demonstrate it through the practical task below."
+  },
+  "13:5": {
+    "task": "Create a threat model and security checklist for a demo app.",
+    "objective": "Explain Secure development and demonstrate it through the practical task below."
+  },
+  "14:0": {
+    "task": "Split a dataset into training and test sets and choose a metric.",
+    "objective": "Explain ML fundamentals and demonstrate it through the practical task below."
+  },
+  "14:1": {
+    "task": "Call an LLM API from a backend with secrets kept server-side.",
+    "objective": "Explain LLM APIs and demonstrate it through the practical task below."
+  },
+  "14:2": {
+    "task": "Compare structured prompts using a fixed evaluation set.",
+    "objective": "Explain Prompt engineering and demonstrate it through the practical task below."
+  },
+  "14:3": {
+    "task": "Compare cosine similarity for three example vectors.",
+    "objective": "Explain Embeddings and demonstrate it through the practical task below."
+  },
+  "14:4": {
+    "task": "Retrieve relevant passages and answer with source references.",
+    "objective": "Explain RAG and demonstrate it through the practical task below."
+  },
+  "14:5": {
+    "task": "Evaluate answer accuracy, grounding, latency and cost.",
+    "objective": "Explain AI evaluation and demonstrate it through the practical task below."
+  },
+  "15:0": {
+    "task": "Design a modular monolith with clear module boundaries.",
+    "objective": "Explain Monoliths and demonstrate it through the practical task below."
+  },
+  "15:1": {
+    "task": "Identify service boundaries and explain network failure risks.",
+    "objective": "Explain Microservices and demonstrate it through the practical task below."
+  },
+  "15:2": {
+    "task": "Implement a cache with expiration and invalidation.",
+    "objective": "Explain Caching and demonstrate it through the practical task below."
+  },
+  "15:3": {
+    "task": "Design a queue consumer that tolerates duplicate delivery.",
+    "objective": "Explain Message queues and demonstrate it through the practical task below."
+  },
+  "15:4": {
+    "task": "Sketch a system with requirements, capacity and failure modes.",
+    "objective": "Explain System design and demonstrate it through the practical task below."
+  },
+  "15:5": {
+    "task": "Measure response latency before and after an optimisation.",
+    "objective": "Explain Performance and demonstrate it through the practical task below."
+  },
+  "16:0": {
+    "task": "Write requirements and measurable acceptance criteria.",
+    "objective": "Explain Requirements and demonstrate it through the practical task below."
+  },
+  "16:1": {
+    "task": "Build and test a responsive accessible frontend.",
+    "objective": "Explain Frontend project and demonstrate it through the practical task below."
+  },
+  "16:2": {
+    "task": "Build a documented API with validation and tests.",
+    "objective": "Explain Backend project and demonstrate it through the practical task below."
+  },
+  "16:3": {
+    "task": "Connect frontend, API and database in a working project.",
+    "objective": "Explain Full-stack project and demonstrate it through the practical task below."
+  },
+  "16:4": {
+    "task": "Build a small grounded AI application and evaluate it.",
+    "objective": "Explain AI application and demonstrate it through the practical task below."
+  },
+  "16:5": {
+    "task": "Write a README with setup, architecture and limitations.",
+    "objective": "Explain Documentation and demonstrate it through the practical task below."
+  }
+}

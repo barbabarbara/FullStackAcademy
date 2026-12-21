@@ -1,0 +1,18 @@
+import React,{useEffect,useState} from 'react';
+import areas from '../curriculum/course-areas.json';
+import bank from '../curriculum/area-assessments.json';
+import {db} from './db';
+type Question={q:string,options:string[],correct:number};
+type Attempt={area_id:string,score:number,created_at:string};
+export function AreaExamHistory({uid}:{uid:string}){
+ const [state,S]=useState<{uid:string,data?:Attempt[],error?:string}|null>(null);
+ useEffect(()=>{let active=true;if(!db)return;db.from('course_area_exam_attempts').select('area_id,score,created_at').eq('user_id',uid).order('created_at',{ascending:false}).limit(100).then(({data,error})=>{if(active)S({uid,data:data||[],error:error?.message})});return()=>{active=false}},[uid]);
+ return <section className="panel"><h2>Course exam history</h2>{state?.uid!==uid?<p>Loading exam history…</p>:state.error?<p role="alert">Exam history unavailable: {state.error}. Run the RC8.1 database upgrade.</p>:state.data?.length?state.data.map((a,i)=><p key={`${a.created_at}-${i}`}>{areas.find(x=>x.id===a.area_id)?.title||a.area_id}: <strong>{a.score}/6</strong> · {new Date(a.created_at).toLocaleDateString()}</p>):<p>No course exams saved yet.</p>}<a href="#exams">Take a course exam →</a></section>;
+}
+export default function AreaAssessments({uid,exam=false}:{uid?:string,exam?:boolean}){
+ const [area,A]=useState(areas[0].id),[answers,Q]=useState<Record<number,number>>({}),[score,S]=useState<number|null>(null),[busy,B]=useState(false),[message,M]=useState(''),[saved,Save]=useState(false);
+ const questions:Question[]=bank[area as keyof typeof bank][exam?'exam':'practice'];
+ const reset=()=>{Q({});S(null);M('');Save(false)};
+ async function persist(value:number){if(!uid||!db||!exam||saved)return;B(true);M('');try{const {error}=await db.from('course_area_exam_attempts').insert({user_id:uid,area_id:area,score:value});if(error)throw error;Save(true);M('Saved to your account.')}catch(e){M(`Result not saved: ${String((e as Error).message||e)}. Check the RC8.1 database upgrade and retry.`)}finally{B(false)}}
+ return <><h1>{exam?'Course exams':'Practice assessments'}</h1><p>{exam?'Six introductory knowledge questions per professional course. Sign in to save results.':'Three introductory practice questions per course. Results are not saved.'} These are starter checks, not comprehensive certification exams.</p><label>Professional course <select value={area} disabled={busy} onChange={e=>{A(e.target.value);reset()}}>{areas.map(a=><option key={a.id} value={a.id}>{a.title}</option>)}</select></label><div className="panel"><p><a href={`#topics/${area}`}>Review subject tutorials →</a></p>{questions.map((q,i)=><fieldset key={`${area}-${i}`}><legend>{i+1}. {q.q}</legend>{q.options.map((o,j)=><label key={j}><input type="radio" name={`area-q-${i}`} checked={answers[i]===j} disabled={score!==null||busy} onChange={()=>Q(old=>({...old,[i]:j}))}/>{o}</label>)}{score!==null&&<p>Correct answer: {q.options[q.correct]}</p>}</fieldset>)}<button disabled={busy||score!==null||questions.some((_,i)=>answers[i]===undefined)} onClick={()=>{const s=questions.filter((q,i)=>answers[i]===q.correct).length;S(s);if(exam&&uid)void persist(s);else M(exam?'Guest result — not saved.':'Practice result — not saved.')}}>Submit</button>{score!==null&&<p role="status">Score: {score}/{questions.length} <button disabled={busy} onClick={reset}>Retry questions</button> {exam&&uid&&!saved&&<button disabled={busy} onClick={()=>void persist(score)}>Save result</button>}</p>}<p role="status">{message}</p></div>{exam&&<p><a href="#legacy-exams">Original 16-module assessments and records →</a></p>}</>;
+}

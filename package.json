@@ -1,0 +1,27 @@
+{
+  "name": "fullstack-academy",
+  "version": "1.0.0-rc.8.7",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test --test-concurrency=1 --test-timeout=60000 tests/course-areas.test.mjs tests/curriculum.test.mjs tests/rc81-integration.test.mjs tests/render-config.test.mjs tests/streak.test.mjs tests/tutorial-assets.test.mjs tests/tutorials.test.mjs tests/rc82-guided.test.mjs tests/rc83-reader.test.mjs tests/rc84-visuals.test.mjs tests/rc85-coursebooks.test.mjs tests/rc86-course-progress.test.mjs tests/rc87-dashboard.test.mjs",
+    "tutorials:generate": "node scripts/generate-tutorial-index.mjs",
+    "test:content": "node scripts/verify-tutorial-content.mjs",
+    "progress:generate": "node scripts/generate-progress-index.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.10",
+    "@supabase/supabase-js": "^2.49.0",
+    "astro": "^7.5.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

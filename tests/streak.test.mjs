@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {studyStreak,stockholmDay} from '../src/streak.mjs';
+test('streak includes yesterday until today ends',()=>{assert.equal(studyStreak(['2026-12-10','2026-12-11'],'2026-12-12'),2);assert.equal(studyStreak(['2026-12-09'],'2026-12-12'),0);assert.equal(studyStreak(['2026-12-12','2026-12-11','2026-12-11'],'2026-12-12'),2)});test('Stockholm midnight',()=>assert.equal(stockholmDay(new Date('2026-12-11T23:30:00Z')),'2026-12-12'));
