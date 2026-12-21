@@ -170,7 +170,7 @@ FullStackAcademy/
 │   ├── Security.tsx         # MFA and account security
 │   ├── db.ts                # Supabase client
 │   └── styles.css           # Shared responsive design and themes
-├── supabase/                # Database schema and migration scripts
+├── supabase/                # Complete schema and read-only verification
 ├── tests/                   # Automated regression tests
 ├── .env.example             # Public configuration template
 ├── .gitignore
@@ -201,7 +201,7 @@ npm run preview
 
 ### Configure Supabase
 
-For a new dedicated Supabase database, run [`supabase/schema.sql`](supabase/schema.sql), then [`supabase/rc8_1_upgrade.sql`](supabase/rc8_1_upgrade.sql) in the SQL Editor. The first script establishes the base schema, membership and MFA policies; the second adds the personal library, tutorial progress and subject exam records. For an existing installation, inspect the database and back up data before applying any missing migrations. Do not reset a working database.
+For a **new, dedicated Supabase project**, execute [`supabase/schema.sql`](supabase/schema.sql) once in SQL Editor. It installs the complete application schema, membership approval, MFA enforcement, progress, assessments and personal library with row-level security. Use [`supabase/verify.sql`](supabase/verify.sql) to inspect tables, policies, functions and grants without reading personal records or modifying the database. For an existing working installation, **do not rerun the schema merely because the repository files have changed**. Back up data and review any schema differences before applying database changes.
 
 Create a local `.env` only if one does not already exist:
 
@@ -285,7 +285,6 @@ Upcoming priorities are deeper academic coursebooks, completed reference tutoria
 
 **Baiba** — creator and developer of FullStack Academy. [GitHub profile](https://github.com/barbabarbara).
 
-A project license has not yet been selected. Public visibility does not grant general permission to redistribute or modify this project; third-party dependencies and assets remain subject to their own terms.
 
 ---
 

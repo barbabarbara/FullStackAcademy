@@ -38,6 +38,20 @@ test('all course areas have six exam and three practice questions with valid ans
 test('dashboard, roadmap, course progress and assessment routes use the new model without removing legacy records',()=>{
  const app=read('src/App.tsx');assert.match(read('src/Dashboard.tsx'),/<LearningOverview uid=\{uid\} view=\{view\}\/>/);assert.match(app,/<LearningOverview uid=\{uid\} mode="roadmap"\/>/);assert.match(app,/<AreaAssessments /);assert.match(app,/route==='legacy-exams'/);assert.match(app,/Original curriculum — saved notes/);assert.doesNotMatch(read('src/Home.tsx'),/LearningOverview/);assert.doesNotMatch(read('src/Home.tsx'),/href=\{`#course\//);assert.match(read('src/Courses.tsx'),/useAreaProgress\(uid\)/);assert.match(read('src/areaProgress.ts'),/\.range\(offset,offset\+pageSize-1\)/);
 });
-test('RC8.1 SQL is additive and protects new private records with membership and MFA',()=>{
- const sql=read('supabase/rc8_1_upgrade.sql');for(const t of ['library_saves','library_history','library_days','tutorial_progress','course_area_exam_attempts'])assert.match(sql,new RegExp('create table if not exists public\\.'+t));assert.doesNotMatch(sql,/\b(drop table|truncate table|delete from)\b/i);assert.match(sql,/alter table public\.course_area_exam_attempts enable row level security/);assert.match(sql,/revoke all on public\.course_area_exam_attempts from public,anon,authenticated/);assert.match(sql,/academy_member_ok\(\).*learning_mfa_ok\(\)/);assert.match(sql,/notify pgrst, 'reload schema'/);
+test('complete database schema installs all application tables and protects private learning records',()=>{
+ const sql=read('supabase/schema.sql');
+ const tables=['lesson_progress','exam_attempts','memberships','membership_audit','library_saves','library_history','library_days','tutorial_progress','course_area_exam_attempts'];
+ for(const name of tables) assert.ok(sql.includes('create table if not exists public.'+name),name);
+ assert.doesNotMatch(sql,/\b(drop table|truncate table|delete from)\b/i);
+ assert.equal((sql.match(/^begin;$/gmi)||[]).length,1);
+ assert.equal((sql.match(/^commit;$/gmi)||[]).length,1);
+ assert.match(sql,/alter table public\.course_area_exam_attempts enable row level security/);
+ assert.match(sql,/revoke all on public\.course_area_exam_attempts from public,anon,authenticated/);
+ assert.match(sql,/academy_member_ok\(\).*learning_mfa_ok\(\)/);
+ assert.match(sql,/create unique index if not exists one_academy_owner/);
+ assert.match(sql,/create trigger academy_new_member after insert on auth\.users/);
+ assert.match(sql,/notify pgrst, 'reload schema'/);
+ const verify=read('supabase/verify.sql');
+ assert.doesNotMatch(verify,/^\s*(insert|update|delete|alter|drop|create|truncate)\s/mi);
+ for(const name of tables) assert.ok(verify.includes(name),name);
 });

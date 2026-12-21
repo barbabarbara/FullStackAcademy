@@ -1,55 +1,49 @@
-# FullStack Academy RC8.7 — Home and personal study workspace
+# FullStack Academy — Getting started
 
-This release builds on RC8.6 and preserves the RC8.4 design and reference content. Home and the reference library retain their original photos, logo, technology icons and styling. The old Courses page is now Topics; Courses is a separate university coursebook catalogue.
+## Local setup
 
-## Upgrade an existing installation
+Use Node.js 24 and npm. Keep the existing `.env` and Supabase project if you already have a working installation. Never commit credentials.
 
-1. Extract the ZIP into a clean folder and keep the previous installation and its `.env` as a backup.
-2. Copy your own `.env` into the new project. It is intentionally not included in this archive. Never commit it.
-3. Keep the same Supabase project. No new SQL is required if `supabase/rc8_1_upgrade.sql` was already applied with the existing schema, membership and MFA setup. Do not reset the database or disable RLS.
-4. Use a supported Node version (Node 24 recommended) and run:
-
-```bash
+```powershell
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 npm ci
 npm test
 npm run dev
 ```
 
-Open the local address printed by Astro. Run `npm run build` successfully before publishing.
+Open the address printed by Astro. Public browsing works without Supabase; protected learning records require a configured Supabase project. See [README](README.md) for environment variables and authentication redirects.
 
-## Navigation
+## Database setup
 
-- Home: the same hero, original light/dark photographs and Featured courses, Featured topics and Featured tutorials for visitors and signed-in users. Only account actions and the hero buttons differ; the existing account approval/MFA notices still appear when necessary.
-- Courses: 13 academic coursebooks, including 76 expanded DevOps lessons, 10 Python lessons and six existing introductory lessons in each of 11 other coursebooks. These are developing learning materials, not completed university qualifications.
-- Topics: the original 12 expandable subject areas and their grouped reference tutorials.
-- Tutorials: the original searchable reference library, including the original hero artwork, subject cards, A–Z views and 18 development stages. The 539 specialist tutorial entries remain unchanged; guided coursebooks are no longer included in search results.
-- Dashboard: shown only to an approved signed-in user satisfying the existing MFA rules. Direct guest access to any dashboard tab or the old My Library link displays the sign-in gate, not private records.
+- **New project:** run [schema.sql](supabase/schema.sql) in Supabase SQL Editor. Register and verify the intended owner, then follow the README's owner bootstrap instructions. Verify the owner UUID before making changes.
+- **Working project:** leave its tables, users and data unchanged. The repository schema is an installation baseline, not a command to reset or reinstall an existing database.
+- **Inspection:** [verify.sql](supabase/verify.sql) reports expected tables and policies, function security settings, the registration trigger and grants without modifying data. Inspect each result; this is not a full live authorization test.
 
-### Dashboard views
+Do not disable RLS. Keep email confirmation enabled. Owner administration requires a verified TOTP factor and MFA-authenticated session.
 
-- Overview (`#dashboard`): overall academic progress, resume link, up to three in-progress courses and reference summary.
-- My courses (`#dashboard/courses`): all 13 coursebooks, completion and progress by part.
-- My tutorials (`#dashboard/tutorials`): reference lesson totals, saved tutorial progress and subject-area summaries.
-- My library (`#dashboard/library`): course and reference notes, favorites, bookmarks, original module notes. The old `#my-library` route remains valid.
-- Assessments (`#dashboard/assessments`): saved introductory subject exams, original module exam history and links to practice assessments. Coursebook quizzes and checklists remain session-only.
-- Activity (`#dashboard/activity`): existing study streak, seven calendar days of recorded visits in Stockholm time, and up to 30 recently opened resources. Visits do not measure lesson completion or time spent.
+## Learning experience
 
-Use the tab links or browser Back/Forward. No new database tables or columns are introduced.
+Home presents the same learning catalogue for visitors and approved members. Courses contains 13 academic coursebooks (152 active lessons); Topics provides 12 expandable subject areas. Tutorials is the reference catalogue of 539 planned topics and starter outlines. Dashboard is the private study workspace, with Overview, My courses, My tutorials, My library, Assessments and Activity tabs.
 
-All 14,309 original tutorial progress keys remain valid; 86 new lesson records were added. The original 11 long DevOps chapters are archived inside the DevOps coursebook; their existing saved notes and completion records remain accessible but do not count as completion of the new sequence. The 16 original modules and previous exam history remain accessible. Coursebook and reference progress are displayed separately using the existing protected `tutorial_progress` table. Every active DevOps lesson includes an interactive knowledge check and independent practice checklist. The 95 questions and 228 activities supplement the existing theory, code and labs. The 35 original SVG diagrams are reused at 77 positions across the active DevOps course. The checklist and quiz results are session-only practice activities, not saved exams; use Save progress and notes to persist lesson completion. The dashboard now prioritizes coursebook progress and displays per-part completion and resume links, independently of reference progress. Existing area exams are retained as introductory checks.
+Coursebook and reference progress are counted separately from the same user-specific progress records. Original module notes and assessments remain accessible. Coursebook quizzes and practical checklists are practice-session activities; save lesson completion and notes explicitly to persist them. Activity measures recorded visits, not time spent or lesson completions.
 
-Session authentication, approval, MFA and database scripts are unchanged. Sign out on shared devices; browser session restoration may restore tab storage.
+## Acceptance checks before deployment
 
-## Validation and local acceptance
-
-40 automated tests passed; the full content scan verified 552 resource outlines and 14,395 lesson bodies. TypeScript/TSX syntax checked. All curriculum files, public assets and Supabase scripts are byte-identical to RC8.6. A complete Astro production build and live browser/Supabase testing are not verified here: the available Node 22.16.0 is below the locked Astro requirement of 22.23.4, and offline npm installation failed on missing cached dependencies.
+```powershell
+npm test
+npm run test:content
+npm run build
+npm run preview
+```
 
 - Check Home, Courses, Topics and Tutorials as a guest. Dashboard must not appear.
-- Open DevOps and Python coursebooks, test chapter navigation and reading mode. Try the interactive knowledge checks and independent practice checklists.
-- Sign in with an approved account, verify Dashboard appears and notes/completion save correctly. Complete one active course lesson, save, return to Dashboard and check the matching course and part progress; uncheck and save to test reversal. Confirm the reference totals do not change.
-- Reopen a previous note and archived DevOps chapter; check favorites, history and existing exams.
-- Compare the public and approved-user Home pages: the hero and featured sections should match. Personal study records appear only in the dashboard and existing lesson tools.
-- Navigate all six dashboard tabs, use browser Back/Forward, and test the old `#my-library` link. Verify activity shows only recorded days.
-- Sign out and open each dashboard subroute directly. Confirm private records are not accessible.
+- Open coursebooks and reference readers; test navigation, diagrams, quizzes and checklists.
+- Check light/dark mode and mobile layout.
+- Verify sign-up, confirmation, sign-in, recovery and sign-out.
+- Verify pending, rejected and suspended membership cannot read/write private records; verify ordinary members cannot promote themselves or administer other accounts.
+- Verify owner administration requires MFA; verify an enrolled member requires MFA for private records. Use two separate test accounts to verify cross-account isolation with actual Supabase API calls.
+- Save a completed course lesson and note, then check course and part progress; confirm reference totals do not change. Test reversing completion, notes, favorites, bookmarks, saved exams and activity.
+- Check all six dashboard tabs and direct guest access to private routes. Explicitly sign out on shared devices.
+- Verify the production build and authentication redirect URLs before publishing.
 
-`npm run test:content` is an optional full disk scan. No content generation occurs at normal startup. If development file watching stalls on Windows, use `ACADEMY_NO_WATCH=1 npm run dev` in Git Bash and restart after edits.
+See [LAZY-LOADING.md](LAZY-LOADING.md) for content authoring and loading details.
