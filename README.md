@@ -1,144 +1,178 @@
-> **RC8.7 — Consistent Home and private study workspace:** The homepage keeps the same original hero, pictures and three featured sections for visitors and approved users. Dashboard now has six hash-linked views: Overview, My courses, My tutorials, My library, Assessments and Activity. Existing course content, progress keys, authentication, notes, saved resources and SQL migrations are unchanged. See [START-HERE.md](START-HERE.md).
+<div align="center">
+  <img src="public/favicon.svg" alt="FullStack Academy logo" width="84" />
+  <h1>FullStack Academy</h1>
+  <h3>Learn. Build. Master.</h3>
+  <p>A self-paced software engineering learning platform.<br />Academic coursebooks, practical engineering exercises and a personal study workspace.</p>
 
-> **RC8.6 — Illustrated DevOps and course progress:** See [START-HERE.md](START-HERE.md). All 76 active DevOps lessons now have applied cases, interactive knowledge checks and practice checklists, with the original 35 illustrations retained. The private dashboard emphasizes university course progress, with per-part completion, resume links and separate reference-library statistics. Existing lesson IDs, authentication and Supabase migrations are unchanged.
+  <p>
+    <img alt="Version" src="https://img.shields.io/badge/version-1.0.0--rc.8.7-4054C7?style=flat-square" />
+    <img alt="Astro" src="https://img.shields.io/badge/Astro-7.5.1-FF5D01?style=flat-square&logo=astro&logoColor=white" />
+    <img alt="React" src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" />
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    <img alt="Supabase" src="https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-24-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+    <img alt="Release candidate" src="https://img.shields.io/badge/status-release%20candidate-D97706?style=flat-square" />
+  </p>
+  <p><a href="#quick-start">Quick start</a> · <a href="#learning-experience">Learning experience</a> · <a href="#architecture">Architecture</a> · <a href="#security">Security</a> · <a href="#deployment">Deployment</a></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/images/home-dark.webp" />
+    <img src="public/images/home-light.webp" alt="FullStack Academy original homepage illustration: laptop, programming books and study workspace" width="100%" />
+  </picture>
+</div>
 
-> **RC8.5 — University coursebooks:** See [START-HERE.md](START-HERE.md) for current installation instructions. The original reference library is preserved, Topics replaces the previous subject catalogue, Courses contains 13 academic coursebooks, and Dashboard requires an approved signed-in account. Historical release notes below describe older versions.
+## About
 
-> **RC8.3 — DevOps professional course and reading mode:** 11 expanded DevOps lessons, with original practical labs and independent assignments. The shared tutorial reader has a collapsible outline. Existing lesson IDs and database setup remain unchanged. See [START-HERE.md](START-HERE.md).
+FullStack Academy brings structured software engineering education and a technical reference library together in a single application. It is designed for independent study, conceptual understanding, practical problem-solving and professional skill development, rather than memorizing isolated tools or syntax.
 
-> **RC8.2 — Guided foundations and session-only authentication:** See [START-HERE.md](START-HERE.md). All 12 professional courses now begin with ordered foundations. There are 551 resources and 14,309 lesson records. No new database migration beyond RC8.1 is needed. Normal startup does not scan all lesson files. Older release notes below are historical.
+The platform separates academic coursebooks from specialist reference tutorials. Public learning materials are accessible without an account; approved members can maintain a private study workspace, track their progress and save learning records.
 
-> **RC8.1 — Course structure integration:** Start with [START-HERE.md](START-HERE.md). The Dashboard, signed-in Home, Courses, Roadmap and assessments now use the 12 professional courses. Existing installations must run `supabase/rc8_1_upgrade.sql` after the original schema/MFA/membership setup. The original 16-module curriculum and older release documentation below are retained for historical reference; the RC8.1 setup instructions take priority.
+| Academic coursebooks | Active course lessons | Reference topics | Knowledge categories |
+| :---: | :---: | :---: | :---: |
+| **13** | **152** | **539** | **40** |
 
-# FullStack Academy
+> Coursebooks are developing educational materials. Reference topics contain planned outlines and starter material, not 539 completed textbooks. The platform is an independent learning resource, not an accredited university or certification service.
 
-**A personal learning platform for becoming a professional full-stack developer.**
+## Learning experience
 
-![Version](https://img.shields.io/badge/version-1.0.0--rc.8.1-blue)
-![Astro](https://img.shields.io/badge/Astro-7.5.1-FF5D01)
-![React](https://img.shields.io/badge/React-Frontend-61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-Language-3178C6)
-![Supabase](https://img.shields.io/badge/Supabase-Backend-3ECF8E)
-![Status](https://img.shields.io/badge/status-Release%20Candidate-orange)
+| Area | Purpose |
+| --- | --- |
+| **Home** | Discover featured courses, topics and tutorials in a consistent public and authenticated layout. |
+| **Courses** | Study academic material organized into parts, chapters and lessons. |
+| **Topics** | Explore 12 expandable software engineering subject areas with grouped reference tutorials. |
+| **Tutorials** | Search the technical reference library, browse subjects and use alphabetical language and technology directories. |
+| **Dashboard** | Manage personal learning records after approval and authentication. |
+| **Learning tools** | Follow curated learning paths, review practice assessments and experiment with HTML, CSS and JavaScript. |
 
-## Overview
+### Academic curriculum
 
-FullStack Academy is a structured, self-paced educational platform combining computer science, frontend and backend development, databases, software engineering, security, cloud computing and artificial intelligence. It emphasizes fundamental knowledge, independent problem-solving, practical assignments and professional portfolio development.
+| Coursebook | Active lessons | Level / scope |
+| --- | ---: | --- |
+| DevOps & Software Delivery | 76 | Foundations to advanced practice |
+| Python Software Engineering | 10 | Foundations to intermediate practice |
+| Frontend Development | 6 | Introductory foundations |
+| Backend Development | 6 | Introductory foundations |
+| Database Engineering | 6 | Introductory foundations |
+| AI & Machine Learning | 6 | Introductory foundations |
+| Software Engineering | 6 | Introductory foundations |
+| Planning & UI/UX Design | 6 | Introductory foundations |
+| Software Testing | 6 | Introductory foundations |
+| Cybersecurity & Data Security | 6 | Introductory foundations |
+| Software Architecture | 6 | Introductory foundations |
+| Data Engineering | 6 | Introductory foundations |
+| Professional Development | 6 | Introductory foundations |
+| **Total** | **152** | |
 
-| Component | Description |
-|---|---|
-| Courses | 12 professional course areas, sharing 539 planned tutorials |
-| Lessons | 14,232 planned tutorial records; 96 archived module lessons |
-| Portfolio | 5 major projects |
-| Assessments | Quizzes and examinations for self-study |
-| Accounts | Supabase Auth with owner-approved membership |
-| Security | PostgreSQL Row-Level Security (RLS) and TOTP MFA |
-| Hosting | GitHub Pages (planned) |
-| Target cost | 0 SEK/month within applicable free-tier limits |
+### Illustrated DevOps coursebook
 
-## Original module curriculum (archived reference)
+The most developed coursebook combines theoretical explanations, technical diagrams, code examples, applied engineering cases, practical labs, independent exercises and interactive knowledge checks.
 
-The educational curriculum is independent of the technology used to build the platform.
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="public/images/devops/lifecycle.svg" alt="DevOps lifecycle illustration" width="100%" /><br /><b>Software delivery lifecycle</b></td>
+    <td align="center" width="50%"><img src="public/images/devops/capstone.svg" alt="DevOps capstone architecture illustration" width="100%" /><br /><b>Production architecture</b></td>
+  </tr>
+</table>
 
-| No. | Course | Main focus |
-|---:|---|---|
-| 01 | Computer Science Foundations | Algorithms, data structures and computational thinking |
-| 02 | HTML & CSS | Semantic markup, accessibility and responsive design |
-| 03 | JavaScript | Fundamentals, DOM, events and asynchronous programming |
-| 04 | TypeScript | Types, interfaces and generics |
-| 05 | Frontend Frameworks | React, components and state |
-| 06 | Python Programming | Programming, OOP and problem-solving |
-| 07 | Database Engineering | SQL, PostgreSQL, modelling and transactions |
-| 08 | Backend Development | FastAPI and REST APIs |
-| 09 | Software Engineering | Design principles, Git and maintainability |
-| 10 | Software Testing | Unit, integration and end-to-end testing |
-| 11 | Linux & Networking | Linux, Bash and networking |
-| 12 | DevOps & Cloud | Docker, CI/CD and deployment |
-| 13 | Web Security | Authentication, authorization and security |
-| 14 | AI Application Development | AI APIs, embeddings and RAG |
-| 15 | Full-Stack Architecture | System integration and design |
-| 16 | Professional Portfolio | Projects, documentation and presentation |
+| Part | Focus |
+| --- | --- |
+| I. Foundations | DevOps principles, study environment and application deployment |
+| II. Infrastructure and runtime | Infrastructure as code, containers and orchestration |
+| III. Delivery engineering | Version control, builds, tests, CI/CD and environments |
+| IV. Production systems | Networking, security, data services and recovery |
+| V. Reliability and advanced practice | Observability, incident response, GitOps and model delivery |
+| VI. Final project | Production-oriented application architecture and engineering capstone |
 
-### Portfolio projects
+The course includes **35 original SVG illustrations**, **95 quiz questions** and **228 independent practice activities**. Figures include captions and alternative text; lesson reading supports a collapsible outline.
 
-- **Developer Portfolio:** professional web presence.
-- **CodeShelf 2.0:** interactive catalogue.
-- **TechNest 2.0:** full-stack e-commerce.
-- **Mini ERP:** business applications and relational databases.
-- **AI Knowledge Assistant:** AI integration and information retrieval.
+### Technical reference library
 
-## Features
+<div align="center">
+  <img src="public/images/library-hero.webp" alt="Technical reference library illustration with programming languages and development tools" width="72%" />
+</div>
 
-Public visitors can browse courses, lessons, the roadmap, exercises, quizzes, exams, projects and resources without registering. Light and dark themes are available. Personal progress is not displayed to anonymous visitors.
+The library provides subject-based browsing, global search, featured resources, alphabetical indexes and an 18-stage software development roadmap. Coursebook progress and specialist tutorial progress are tracked separately.
 
-Authenticated, approved members can access a personal dashboard, track lesson completion, save notes and persist learning records through Supabase. Cross-device persistence is intended and requires live testing.
+### Personal dashboard
 
-The owner can review applications, approve or reject applicants, suspend or reactivate members and inspect audit records through Supabase. Administrative access requires MFA.
+| View | Learning records and tools |
+| --- | --- |
+| Overview | Overall course progress, resume link, active coursebooks and reference summary |
+| My courses | Completion percentages, lesson totals and progress by part |
+| My tutorials | Reference lesson progress and subject-area summaries |
+| My library | Saved notes, favorites and bookmarks |
+| Assessments | Saved subject examination results and links to practice assessments |
+| Activity | Study streak, seven-day visit activity and recently opened resources |
+
+Progress, notes, saved resources and subject exam attempts persist through Supabase. Coursebook quizzes and practical checklists are session-only self-study activities. Recorded visits are not a measure of study duration or lesson completion.
+
+## Design
+
+The responsive interface uses a consistent visual identity, original illustrations, technology icons and light/dark themes. Home remains a public learning catalogue; the dashboard is a separate private workspace.
+
+[Explore the editable Figma design reference](https://www.figma.com/design/MUHzITXpPXHHDE8EoQwh5n?node-id=36-2) · [Open the interactive design reference](https://www.figma.com/proto/MUHzITXpPXHHDE8EoQwh5n/FullStack-Academy?node-id=44-2&starting-point-node-id=44%3A2)
+
+The Figma reference illustrates the interface direction; it is not a fully synchronized prototype of every current feature. Images in this README are bundled application artwork and educational diagrams, not screenshots of a running release.
 
 ## Technology stack
 
-| Technology | Purpose |
-|---|---|
-| Astro | Static website generation |
-| React | Interactive workspace |
-| TypeScript | Type-safe application logic |
-| CSS | Responsive styling |
-| JSON | Independent curriculum content |
-| Vite | Development and bundling |
-| Node.js / npm | Runtime and dependency management |
-| Supabase Auth | Authentication and MFA |
-| PostgreSQL / RLS | Persistence and authorization |
-| Git / GitHub | Version control |
-| GitHub Actions / Pages | Build and static deployment |
-| Node.js Test Runner | Automated validation |
+| Layer | Technologies | Responsibility |
+| --- | --- | --- |
+| Web application | Astro, React, TypeScript, CSS | Static site, interactive UI, navigation and responsive themes |
+| Content | JSON, Markdown, SVG | Curriculum, lesson material, illustrations and generated indexes |
+| Authentication | Supabase Auth, TOTP | Registration, email verification, sign-in, recovery and MFA |
+| Data | PostgreSQL, Row-Level Security | Membership, progress, notes, saved resources and assessment history |
+| Development | Node.js 24, npm, Vite | Dependency management, local development and builds |
+| Quality assurance | Node.js test runner | Regression and content integrity checks |
+| Delivery | Git, GitHub Actions, GitHub Pages | Version control, CI/CD and static hosting |
+| Design | Figma | Interface design and prototyping |
 
-No dedicated backend server, Docker container or paid virtual machine is required to host the platform.
+The technologies taught by the curriculum are independent of the platform's implementation stack. A dedicated application server, container or virtual machine is not required for the website itself.
 
 ## Architecture
 
 ```mermaid
-flowchart TD
-    A[Visitor] --> B[Astro static website]
-    B --> C[React and TypeScript]
-    B --> D[Public JSON curriculum]
-    C --> E[Supabase Auth]
-    E --> F[Email verification]
-    F --> G{Membership approved?}
-    G -->|No| H[Public content only]
-    G -->|Yes| I[MFA when required]
-    I --> J[Personal dashboard]
-    J --> K[PostgreSQL with RLS]
-    L[Owner with MFA] --> M[Administration]
-    M --> G
+flowchart LR
+    U[Visitor or member] --> W[Astro static site / React UI]
+    W --> C[Local curriculum and lazy-loaded lesson JSON]
+    W --> A[Supabase Auth]
+    A --> G{Verified, approved and MFA satisfied?}
+    G -->|No| P[Public learning content]
+    G -->|Yes| D[Private dashboard]
+    D --> R[Supabase API / PostgreSQL RLS]
+    O[Owner with MFA] --> M[Membership management RPCs]
+    M --> R
+    R --> S[(Learning records and audit data)]
 ```
 
-Public content is statically hosted; private records are protected by database authorization, not merely by hiding frontend controls.
+Public content is served as static assets. Lesson content is loaded on demand, while authorized personal records are requested from Supabase. Database policies enforce access independently of the visible frontend navigation.
 
-## Project structure
+### Project structure
 
 ```text
 FullStackAcademy/
-├── .github/workflows/deploy.yml
-├── curriculum/
-│   ├── courses.json
-│   ├── lessons.json
-│   └── practice.json
+├── .github/workflows/       # Build and deployment workflow
+├── curriculum/              # Coursebooks, catalogue and lesson sources
+├── public/
+│   ├── images/              # Branding and educational illustrations
+│   ├── tutorial-content/    # Generated, lazy-loaded lesson content
+│   └── progress-index.json   # Stable lesson identifiers
+├── scripts/                 # Content generation and validation
 ├── src/
-│   ├── pages/index.astro
-│   ├── App.tsx
-│   ├── Admin.tsx
-│   ├── Security.tsx
-│   ├── curriculum.ts
-│   ├── db.ts
-│   └── styles.css
-├── supabase/
-│   ├── schema.sql
-│   ├── membership.sql
-│   └── mfa.sql
-├── tests/
-│   ├── curriculum.test.mjs
-│   └── render-config.test.mjs
-├── .env.example
+│   ├── pages/               # Astro entry point
+│   ├── App.tsx              # Application routing and authentication
+│   ├── Home.tsx             # Public learning catalogue
+│   ├── Coursebooks.tsx      # Academic coursebooks
+│   ├── Courses.tsx          # Subject/topic catalogue
+│   ├── Tutorials.tsx        # Reference library
+│   ├── TutorialTree.tsx     # Reference lesson reader
+│   ├── Dashboard.tsx        # Private study workspace
+│   ├── Admin.tsx            # Membership administration
+│   ├── Security.tsx         # MFA and account security
+│   ├── db.ts                # Supabase client
+│   └── styles.css           # Shared responsive design and themes
+├── supabase/                # Database schema and migration scripts
+├── tests/                   # Automated regression tests
+├── .env.example             # Public configuration template
 ├── .gitignore
 ├── astro.config.mjs
 ├── package.json
@@ -146,305 +180,115 @@ FullStackAcademy/
 └── README.md
 ```
 
-Commit the generated lockfile after successful installation. Exclude `node_modules/`, `dist/`, `.astro/` and private environment files from version control.
+## Quick start
 
-## Local installation
+**Prerequisites:** Node.js 24, npm and Git. A Supabase project is only required for account and persistence features.
 
-The observed local development baseline is Node.js 24.14.1, npm 11.11.0 and Astro 7.5.1. The original RC4.1 archive targeted Astro 5.15.x; use the updated repository and synchronized lockfile for Astro 7.
-
-```bash
-node -v
-npm -v
-git --version
-ssh -T git@github.com
+```powershell
 git clone git@github.com:barbabarbara/FullStackAcademy.git
 cd FullStackAcademy
-code .
-```
-
-Install dependencies with `npm ci` when a synchronized lockfile exists, otherwise use `npm install` and commit the resulting lockfile.
-
-```bash
 npm ci
 npm test
+npm run dev
+```
+
+Open the local address displayed by Astro (normally <http://localhost:4321/>). To preview the production build:
+
+```powershell
 npm run build
-npm run preview -- --host 127.0.0.1 --port 4321
+npm run preview
 ```
 
-Open <http://127.0.0.1:4321/>. Production preview has successfully rendered the homepage on the local Windows installation.
+### Configure Supabase
 
-For development, stop preview with Ctrl+C and run:
+For a new dedicated Supabase database, run [`supabase/schema.sql`](supabase/schema.sql), then [`supabase/rc8_1_upgrade.sql`](supabase/rc8_1_upgrade.sql) in the SQL Editor. The first script establishes the base schema, membership and MFA policies; the second adds the personal library, tutorial progress and subject exam records. For an existing installation, inspect the database and back up data before applying any missing migrations. Do not reset a working database.
 
-```bash
-npm run dev -- --host 127.0.0.1 --port 4321
+Create a local `.env` only if one does not already exist:
+
+```powershell
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 ```
 
-Development server stability remains under investigation. If the server exits unexpectedly, inspect the terminal output; if the page loads but navigation fails, inspect the first red error in Chrome DevTools Console (F12).
-
-| Command | Purpose |
-|---|---|
-| `npm ci` | Reproducible dependency installation |
-| `npm install` | Install or intentionally update dependencies |
-| `npm test` | Run automated tests |
-| `npm run dev` | Development server |
-| `npm run build` | Generate `dist/` |
-| `npm run preview` | Preview compiled website |
-| `npm audit` | Inspect dependency vulnerabilities |
-| `npm outdated` | Inspect available updates |
-| `npx astro --version` | Display Astro version |
-
-## Supabase configuration
-
-Supabase is optional for public browsing but required for accounts and saved learning records.
-
-### 1. Create a project
-
-Visit <https://supabase.com/dashboard>, choose the Free plan and a suitable European region. Keep the database password private.
-
-### 2. Initialize the database
-
-For a fresh, dedicated database, execute `supabase/schema.sql` in SQL Editor. Do not disable RLS. Back up existing data and inspect the database state before applying migrations.
-
-| Existing installation | Migration |
-|---|---|
-| New database | `schema.sql` |
-| RC2 | `mfa.sql`, then `membership.sql` |
-| RC3 | `membership.sql` |
-| RC4 | No migration required for rendering repair |
-
-### 3. Configure environment variables
-
-```bash
-cp .env.example .env
-code .env
-```
-
-Do not overwrite an existing configured `.env`. Set:
+Set your own public project URL and publishable (or legacy anon) key:
 
 ```dotenv
 PUBLIC_SUPABASE_URL=https://YOUR_PROJECT_ID.supabase.co
-PUBLIC_SUPABASE_ANON_KEY=YOUR_PUBLISHABLE_KEY
+PUBLIC_SUPABASE_ANON_KEY=YOUR_PUBLIC_KEY
 ```
 
-The legacy variable name is retained for compatibility; use the current publishable key. Never expose secret keys, service-role credentials, database passwords or authentication tokens. Publishable keys are visible to the frontend, so correct RLS policies are essential.
+Keep email confirmation enabled. Configure the local and deployed Site URL and permitted authentication redirect URLs, including the corresponding `?reset=1` password-recovery URLs. Restart the development server or rebuild after editing environment values.
 
-```bash
-git check-ignore .env
-```
-
-### 4. Configure authentication
-
-In Authentication → URL Configuration, set the local Site URL to `http://127.0.0.1:4321/` and allow the relevant redirect URLs:
-
-```text
-http://127.0.0.1:4321/
-http://127.0.0.1:4321/?reset=1
-http://localhost:4321/
-http://localhost:4321/?reset=1
-https://barbabarbara.github.io/FullStackAcademy/
-https://barbabarbara.github.io/FullStackAcademy/?reset=1
-```
-
-Keep email confirmation enabled. Update Site URL to the deployed website when publishing. Default email delivery may be restricted or rate limited; external registration may require custom SMTP.
-
-### 5. Rebuild
-
-```bash
-npm run build
-npm run preview -- --host 127.0.0.1 --port 4321
-```
-
-## Owner-approved membership
-
-Registration does not automatically grant private access. New accounts are pending until the owner approves them.
-
-```mermaid
-flowchart TD
-    A[Register] --> B[Verify email]
-    B --> C[Pending]
-    C --> D{Owner review}
-    D -->|Approve| E[Approved]
-    D -->|Reject| F[Rejected]
-    E -->|Suspend| G[Suspended]
-    G -->|Reactivate| E
-    E --> H[MFA when required]
-    H --> I[Private learning workspace]
-```
-
-| Access | Guest | Pending | Approved | Owner |
-|---|:---:|:---:|:---:|:---:|
-| Public lessons | Yes | Yes | Yes | Yes |
-| Private dashboard | No | No | Yes | Yes |
-| Save progress and notes | No | No | Yes | Yes |
-| Manage membership | No | No | No | Yes |
-
-Private access is subject to required MFA verification. Rejected and suspended members cannot access protected learning records.
-
-### Bootstrap the owner account
-
-Register and confirm your own email. In Supabase Authentication → Users, copy your verified user UUID. Run in SQL Editor:
-
-```sql
-UPDATE public.memberships
-SET role = 'owner', status = 'approved'
-WHERE user_id = 'YOUR-VERIFIED-USER-UUID'::uuid;
-```
-
-Verify exactly one intended row was updated. Only one owner is permitted by the intended design. Sign in, open Account and enrol an authenticator before using administration. Never grant ordinary users permission to modify their own role or membership status.
-
-## Two-factor authentication
-
-Google Authenticator and other compatible TOTP applications are supported. Enrolment is optional for ordinary approved members; once a verified factor exists, MFA is required for protected records. Owner administration requires MFA.
-
-1. Sign in and open Account Security.
-2. Add an authenticator and scan the QR code.
-3. Enter the six-digit verification code.
-4. Sign out and sign back in to test the challenge.
-
-A second authenticator can be enrolled. Keep recovery material offline and never share QR codes or TOTP secrets. Custom recovery codes and automatic lost-device bypass are not implemented. Recovery requires trusted administration and verified identity.
+To bootstrap ownership, register and confirm the intended owner account, then use the Supabase SQL Editor to set that verified user's membership to `owner` and `approved`. Verify the UUID and the affected row before confirming the change. Enrol and verify a TOTP authenticator before entering administration. Do not expose service-role keys, database passwords or user credentials.
 
 ## Security
 
-The intended database policies restrict private records to their owners, require approved membership, enforce MFA where applicable and prevent self-promotion or self-approval. Administrative actions are audited. Membership is checked at the database level; previously displayed information cannot be remotely erased. These controls must be verified against a live project.
-
-Review dependency vulnerabilities with `npm audit`. Do not blindly run `npm audit fix --force`, which may introduce breaking changes or downgrade Astro. Review compatible fixes, retest and commit the lockfile. Four moderate vulnerabilities were reported after the Astro 7 upgrade; their current status must be checked before deployment.
-
-## Testing and release checklist
-
-```bash
-npm test
-npm run build
-npm audit
+```mermaid
+flowchart LR
+    A[Register] --> B[Verify email] --> C[Pending membership]
+    C --> D{Owner review}
+    D -->|Reject| E[Rejected]
+    D -->|Approve| F[Approved]
+    F --> G[MFA if required] --> H[Private workspace]
+    F -->|Suspend| I[Suspended]
+    I -->|Reactivate| F
 ```
 
-- [x] Curriculum integrity test passed in the observed run.
-- [x] Astro 7.5.1 production build and homepage preview succeeded locally.
-- [ ] Verify updated rendering test and complete automated test suite.
-- [ ] Verify development server stability, navigation, quizzes, themes and mobile layout.
-- [ ] Verify registration, email confirmation, sign-in/out and password recovery.
-- [ ] Verify pending, approved, rejected and suspended membership flows.
-- [ ] Verify owner-only administration and mandatory owner MFA.
-- [ ] Test valid and invalid TOTP, second factor, removal and recovery.
-- [ ] Verify anonymous access denial and two-account data isolation via direct API requests.
-- [ ] Verify pending/suspended access denial and inability to change one's own role.
-- [ ] Verify AAL1 tokens cannot access protected records when MFA is required; verify AAL2 access.
-- [ ] Verify progress and notes persistence across sessions and devices.
-- [ ] Verify audit entries, dependency review and deployed authentication redirects.
-- [ ] Complete production security and deployment review.
+| Capability | Guest | Pending member | Approved member | Owner |
+| --- | :---: | :---: | :---: | :---: |
+| Browse public learning content | Yes | Yes | Yes | Yes |
+| Access personal dashboard | — | — | Yes | Yes |
+| Save personal learning records | — | — | Yes | Yes |
+| Manage membership | — | — | — | Yes |
 
-## Git and GitHub
+Protected access is conditional on email verification, approved membership and the applicable MFA requirements. Ordinary members may enrol TOTP; once enrolled, protected access requires MFA. Owner administration requires MFA. PostgreSQL RLS policies enforce per-user access, while restricted database functions manage membership and audit changes.
 
-Repository: <https://github.com/barbabarbara/FullStackAcademy>
+The frontend uses tab-session storage for authentication. Explicit sign-out is important on shared devices, since browser session restoration may restore tab storage. The public Supabase key is intended for frontend use; RLS is essential. Never commit `.env` files or secrets.
 
-For an existing local repository, inspect `git remote -v` and `git status` before making changes. For a new repository, initialize Git and add the SSH remote once:
+## Testing and quality
 
-```bash
-git init -b main
-git remote add origin git@github.com:barbabarbara/FullStackAcademy.git
-```
+| Command | Purpose |
+| --- | --- |
+| `npm test` | Run the automated regression suite |
+| `npm run test:content` | Validate the complete generated lesson library |
+| `npm run build` | Create the static production build in `dist/` |
+| `npm run preview` | Preview the production build |
+| `npm run tutorials:generate` | Regenerate tutorial content after source changes |
+| `npm run progress:generate` | Refresh the progress index when needed |
+| `npm audit` | Review dependency security findings |
 
-Standard workflow:
+**Source validation:** 40 automated tests pass for the supplied RC8.7 source. The indexed content comprises 14,395 lesson records, including academic coursebooks and planned reference material; this is not a count of fully authored lessons.
 
-```bash
-npm test
-npm run build
-git check-ignore .env
-git add .
-git status
-git commit -m "feat: describe the implemented feature"
-git push -u origin main
-```
+Before a production release, validate the deployed site, account approval, MFA, direct API authorization and isolation between two user accounts, progress persistence, mobile navigation, accessibility and both themes. Automated content tests alone do not establish production security or accessibility compliance.
 
-Check that no private credentials or personal data are staged or present in Git history. Use descriptive commit prefixes such as `feat:`, `fix:`, `docs:`, `test:`, `refactor:` and `chore:`.
+## Deployment
 
-## GitHub Pages deployment
+**Hosting:** GitHub Pages with Supabase for authentication and data. Intended deployment address: `https://barbabarbara.github.io/FullStackAcademy/`.
 
-Intended production URL: <https://barbabarbara.github.io/FullStackAcademy/>
+The [GitHub Actions workflow](.github/workflows/deploy.yml) uses Node.js 24 to install locked dependencies, run tests, build Astro, upload `dist/` and deploy to GitHub Pages.
 
-Keep the repository private during development. For the intended free public Pages deployment, review the entire source and Git history before making it public.
+1. In GitHub, configure **Settings → Pages → Source → GitHub Actions**.
+2. Under **Settings → Secrets and variables → Actions → Variables**, set `PUBLIC_SUPABASE_URL` and `PUBLIC_SUPABASE_ANON_KEY` to the intended public project values.
+3. Push the `main` branch or run the workflow manually. The workflow supplies `SITE_URL` and `SITE_BASE` for the repository path.
+4. Check the Actions result and configure matching production authentication redirects in Supabase.
 
-In Settings → Secrets and variables → Actions → Variables, configure `PUBLIC_SUPABASE_URL` and `PUBLIC_SUPABASE_ANON_KEY` using public project values. In Settings → Pages, select GitHub Actions.
+The target hosting cost is **0 SEK/month** within the providers' applicable free-tier limits. This is a cost target, not a guarantee of unlimited usage or permanent free hosting.
 
-Review `.github/workflows/deploy.yml` before deployment. Update the original Node 22 configuration to a compatible tested runtime (Node 24 for the observed local baseline), and use `npm ci` once the lockfile is committed. Verify the Astro site URL and repository base path, then run tests, build, upload `dist/` and deploy. Verify navigation, authentication and private data access on the deployed website.
+## Documentation and development
 
-## Costs and limitations
+- [Start here](START-HERE.md) — local configuration and acceptance checks.
+- [Content loading and authoring](LAZY-LOADING.md) — generated assets and on-demand loading.
+- [GitHub Issues](https://github.com/barbabarbara/FullStackAcademy/issues) — requirements, defects and development tasks.
 
-The target operating cost is **0 SEK/month**, using open-source development tools, GitHub Pages and Supabase Free within applicable limits. Provider policies may change; inactive Supabase projects may be paused, and custom SMTP, domains or additional resources may cost money.
+Upcoming priorities are deeper academic coursebooks, completed reference tutorials, formal requirements traceability, a synchronized Figma prototype and production acceptance testing. Practice assessments are self-study tools, not secure certification exams. The web playground runs HTML, CSS and JavaScript in a sandboxed preview; Python and SQL exercises require an appropriate external environment.
 
-The curriculum contains concise guides rather than full textbooks. Quiz and exam scoring is client-side and unsuitable for secure certification. Python and SQL assignments run locally. Browser-based Python/SQL execution, advanced grading, bookmarks, automatic approval notifications and custom MFA recovery codes are not implemented.
+## Author and license
 
-## Roadmap
+**Baiba** — creator and developer of FullStack Academy. [GitHub profile](https://github.com/barbabarbara).
 
-| Phase | Status |
-|---|---|
-| Platform foundation and curriculum | Implemented in release candidate |
-| Accounts, membership and MFA | Source implementation; live testing pending |
-| Astro 7 upgrade and local preview | Local build and homepage confirmed |
-| Security validation and GitHub Pages | Pending |
-| Stable 1.0.0 release | Planned |
-| Enhanced learning experience | Browser labs, bookmarks, analytics and expanded content |
-
-## Release history
-
-| Version | Description |
-|---|---|
-| RC1 | Initial application architecture |
-| RC2 | Free hosting architecture and persistent accounts |
-| RC3 | TOTP MFA support |
-| RC4 | Owner-approved membership |
-| RC4.1 | Rendering repair and subsequent local Astro 7 upgrade |
-| 1.0.0 | Planned stable release |
-
-**Current status:** 1.0.0-rc.4.1 — active development. Local production rendering is confirmed; live Supabase authorization, full browser testing and deployment are not yet verified.
-
-## Author
-
-**Baiba** — project creator, developer and administrator.
-
-GitHub: <https://github.com/barbabarbara>
-
-## License
-
-A license has not yet been selected. Public repository visibility does not automatically grant permission to redistribute or modify the software.
+A project license has not yet been selected. Public visibility does not grant general permission to redistribute or modify this project; third-party dependencies and assets remain subject to their own terms.
 
 ---
 
-*Learn systematically. Practise independently. Build professionally.*
-
-## RC5 — Professional tutorial library
-
-Open Tutorials in the navigation. The catalogue contains 40 categories and over 500 planned topics, with search, category filtering, individual topic pages and an 18-stage development lifecycle. Selected topics link to reference documentation. Technology logos use version-pinned Devicon CDN assets with text fallbacks; internet access is required for those images. Other topics use initials. These entries are a roadmap, not completed lessons or tracked assessments. The existing 16 courses and Supabase schema are unchanged. Edit `curriculum/tutorials.json` to expand the library.
-
-### RC5.1 — Tutorial Library redesign
-
-Responsive hero, featured cards, 15 broad subject landing pages covering all 40 knowledge categories, alphabetical language and technology directories, and global catalogue search. Theme uses the existing persistent light/dark switch. The hero illustration is bundled locally; technology logos retain CDN fallbacks. All tutorial content remains planned; existing course progress and Supabase policies are unchanged. Run `npm ci`, `npm test`, `npm run build`, and `npm run dev` using a Node version supported by the locked dependencies (at least 22.19, preferably current Node 24 LTS). 
-
-### RC5.2 — Homepage and visual identity
-
-Public and approved-member homepages share responsive photographic hero assets with separate light/dark images. Private learning statistics and notes use existing authorized course records; no database migration is needed. Tutorial bookmarks, history and streaks are not yet implemented. Run `npm ci`, `npm test`, `npm run build`, and `npm run dev` with Node 24 LTS. The supplied design images are references, not embedded screenshots of the interface.
-
-## RC5.3 personal library
-Run `supabase/personal_library.sql` in Supabase SQL Editor after existing membership and MFA migrations. Favorites save courses/tutorials; bookmarks save course lessons or tutorial overviews until tutorial lessons exist. History and streak record opening a lesson or tutorial, using Europe/Stockholm dates. No previous activity is backfilled.
-
-## RC5.4 — Modular tutorial outlines
-Every canonical catalogue entry has a folder under `curriculum/tutorials/`, with `tutorial.json` and numbered chapter folders containing Markdown outlines. Languages are grouped separately. Existing catalogue IDs remain unchanged. Add Markdown files inside an existing tutorial folder and restart/rebuild Astro to discover them. The initial renderer supports headings and plain paragraphs only; full Markdown rendering, quizzes and individual lesson persistence are future work. Outlines are not completed tutorials. No additional database migration is included.
-
-## RC5.5 tutorial authoring
-Each tutorial has numbered chapter folders and separate Markdown lesson files. Supporting examples, exercises, quizzes, projects and references have their own directories. Only numbered Markdown files directly inside numbered chapters appear in lesson navigation. The six expanded curricula are JavaScript, Python, PostgreSQL, Figma, GDPR and Docker; other tutorials retain their existing chapter plans with additional starter lesson outlines. All new material is planned, not complete. Existing tutorial IDs are unchanged. No database migration is needed for this content-only update.
-
-## RC6 integration preview
-Run `supabase/tutorial_progress.sql` after the previous migrations. Tutorial notes and completion use separate RLS-protected records. Markdown supports basic headings, lists, tables, links, images and fenced code with simple token highlighting; not full CommonMark. Playground runs web code in an opaque-origin sandbox; infinite loops may still freeze a tab. Starter assessment is local and not a technology exam engine. Learning paths are starter curated lists. Production release requires Node 24, npm ci, npm test, npm run build and live browser/Supabase verification. Do not rename numbered lesson files after recording progress.
-
-## RC6.3 — Startup repair
-
-Use Node.js 24 LTS. Copy `.env.example` to `.env` and set your existing Supabase public URL and anon/publishable key for account features. Run `npm ci`, `npm test`, `npm run dev -- --host 127.0.0.1 --port 4321`. For production run `npm run build` then `npm run preview -- --host 127.0.0.1 --port 4321`.
-
-Tutorial JSON assets are included and must be committed to Git. Normal builds do not regenerate them. After editing Markdown, run `npm run tutorials:generate` and commit the changed source and generated assets together. The generator reports progress and skips rewriting unchanged assets. If removing a tutorial, remove its obsolete generated JSON too. Existing lesson IDs and Supabase migrations are unchanged. GitHub Actions uses the included assets and tests their consistency.
-
-## RC8.1 progress and assessment integration
-
-`src/courseAreas.ts` builds the common course view. `public/progress-index.json` maps tutorial IDs to existing lesson IDs; it is fetched only by signed-in learning views. Normal startup does not regenerate content. When changing the tutorial outlines, use `npm run tutorials:generate` (which also refreshes this index), or `npm run progress:generate` after the outlines already exist. Course-area exam results are starter self-assessments, scored on the client and stored separately from historical module scores. See START-HERE for migration and acceptance checks.
-
-## RC8.4 — Illustrated DevOps
-
-All 11 guided DevOps lessons include original vector diagrams, loaded only when the corresponding lesson is opened. Figures can be opened full-size, include captions and alternative text, and work under the configured Astro base path. The existing curriculum IDs and SQL migrations are unchanged.
+<div align="center">
+  <b>Learn systematically. Practise independently. Build professionally.</b>
+</div>
