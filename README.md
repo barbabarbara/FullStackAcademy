@@ -13,6 +13,16 @@
     <img alt="Node.js" src="https://img.shields.io/badge/Node.js-24-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
     <img alt="Release candidate" src="https://img.shields.io/badge/status-release%20candidate-D97706?style=flat-square" />
   </p>
+
+  [![Interactive Figma Prototype](https://img.shields.io/badge/Figma-Interactive_Prototype-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/proto/MUHzITXpPXHHDE8EoQwh5n/FullStack-Academy?page-id=83%3A1805&node-id=83-1806&starting-point-node-id=83%3A1806)
+
+  ## User interface and design
+
+[Interactive Figma prototype](https://www.figma.com/proto/MUHzITXpPXHHDE8EoQwh5n/FullStack-Academy?page-id=83%3A1805&node-id=83-1806)
+[Design documentation](docs/design/figma-prototype.md)
+[Software requirements](docs/requirements/README.md)
+
+
   <p><a href="#quick-start">Quick start</a> · <a href="#learning-experience">Learning experience</a> · <a href="#architecture">Architecture</a> · <a href="#security">Security</a> · <a href="#deployment">Deployment</a></p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="public/images/home-dark.webp" />
